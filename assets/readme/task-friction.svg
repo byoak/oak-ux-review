@@ -1,87 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
-  <title id="title">压缩一张商品图，三处容易犹豫的地方</title>
-  <desc id="desc">选参数时看不懂质量系数，分享前不知道 EXIF 会保留位置，完成后只看到输出大小，无法直接比较。</desc>
-  <defs>
-    <pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#af8244" opacity=".23"/>
-    </pattern>
-    <g id="land">
-      <rect width="180" height="116" fill="#ffe8ad"/>
-      <circle cx="119" cy="47" r="27" fill="#ef7940"/>
-      <path fill="#fff7db" d="M81 39h33l22-4 24 4h-14l-22 3zM8 24h21l18-3 31 4H36z"/>
-      <path fill="#e8b65c" d="M0 79l39-36 12 7 20-15 36 33 38-17 35 6v59H0z"/>
-      <path fill="#95ab6d" d="M0 65q54-11 91 7 45 4 89-27v71H0z"/>
-      <path fill="#36745a" d="M0 71q41 0 80 14 52 3 100-21v52H0z"/>
-      <path fill="#0c493e" d="M0 86q36-5 86 9 39 7 94-15v36H0z"/>
-      <path fill="#ffe0a1" d="M125 78q-42 7-20 12 28 7-11 26H59q46-16 39-21-23-10 27-17"/>
-      <path fill="#104c40" d="M20 90l11-20h-6l8-15h-4l9-20 9 20h-4l8 15h-6l11 20H40v5h-5v-5zM144 90l8-16h-4l7-12h-3l7-14 7 14h-3l6 12h-3l8 16z"/>
-      <path fill="none" stroke="#184e42" stroke-width="2.5" stroke-linecap="round" d="M71 18q6 0 9 5 2-5 9-6m3 11q4 0 6 4 2-4 6-4"/>
-      <rect width="180" height="116" fill="url(#dots)"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+  <title id="title">Oak UX Review 解决的四个产品体验问题</title>
+  <desc id="desc">反馈笼统时定位具体步骤，文案难懂时给出改写建议，意见过多时按影响排序，改版后用同一任务验证效果。</desc>
+  <rect width="1200" height="440" rx="24" fill="#fcf7e9"/>
+  <path d="M600 32v376M32 220h1136" stroke="#daccae" stroke-width="2"/>
+  <g fill="#f8e6be">
+    <circle cx="100" cy="110" r="70"/>
+    <circle cx="700" cy="110" r="70"/>
+    <circle cx="100" cy="330" r="70"/>
+    <circle cx="700" cy="330" r="70"/>
+  </g>
+  <g stroke="#12493d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="#fffdf5">
+    <g transform="translate(42 53)">
+      <rect x="1" y="8" width="97" height="79" rx="10"/>
+      <path d="M1 30V18Q1 8 11 8H88Q98 8 98 18V30Z" fill="#9fbc85"/>
+      <path d="M14 19h1m10 0h1M15 47h25M15 60h13"/>
+      <path d="M90 85l24 24" stroke-width="18"/>
+      <path d="M90 85l24 24" stroke="#ed8148" stroke-width="10"/>
+      <circle cx="71" cy="66" r="31" fill="#3f8268"/>
+      <circle cx="71" cy="66" r="23" fill="#fff9e5" stroke-width="3"/>
+      <path d="M71 54v14m0 9v1" stroke="#d9572f" stroke-width="6"/>
     </g>
-    <g id="photo">
-      <rect x="-10" y="-10" width="200" height="150" rx="7" fill="#fffef5" stroke="#164c40" stroke-width="4"/>
-      <use xlink:href="#land"/>
-    </g>
-    <g id="base">
-      <circle cy="148" r="107" fill="#f7e7c4"/>
-      <circle cy="148" r="107" fill="url(#dots)"/>
-      <ellipse cy="235" rx="125" ry="10" fill="#deccaa" opacity=".68"/>
-      <path fill="#de713b" d="M-137 152l4 12 11 4-11 4-4 13-4-13-11-4 11-4zm256-86 3 9 8 3-8 3-3 9-3-9-8-3 8-3z"/>
-    </g>
-  </defs>
-  <rect width="1200" height="400" rx="24" fill="#fcf7e9"/>
-  <path d="M400 43v314m400-314v314" stroke="#daccae" stroke-width="2" stroke-dasharray="5 7"/>
-  <g stroke-linecap="round" stroke-linejoin="round">
-    <!-- The same landscape follows the photo through all three steps. -->
-    <g transform="translate(200 0)">
-      <use xlink:href="#base"/>
-      <use xlink:href="#photo" transform="translate(-120 83) rotate(-12) scale(.93)"/>
-      <g transform="translate(-38 112) rotate(6)" stroke="#104b40" stroke-width="4">
-        <rect x="4" y="6" width="156" height="112" rx="12" fill="#104b40"/>
-        <rect width="156" height="112" rx="12" fill="#fffdf2"/>
-        <path d="M22 27h112M22 56h112M22 85h112"/>
-        <circle cx="51" cy="27" r="10" fill="#ff9952"/>
-        <circle cx="108" cy="56" r="10" fill="#9ebb88"/>
-        <circle cx="74" cy="85" r="10" fill="#ffca67"/>
+    <g transform="translate(642 53)">
+      <path d="M32 39h71q12 0 12 12v34q0 12-12 12h-5v14L76 97H32Q20 97 20 85V51q0-12 12-12Z" fill="#78a583"/>
+      <path d="M12 9h68q12 0 12 12v38q0 12-12 12H39L16 87V71h-4Q0 71 0 59V21Q0 9 12 9Z"/>
+      <path d="M17 29h52M17 44h32" stroke-width="6"/>
+      <g transform="translate(104 19) rotate(39)">
+        <path d="M-9 0Q-9-6-4-6H4Q9-6 9 0V68L0 86-9 68Z" fill="#f58a44"/>
+        <path d="M-9 68H9L0 86Z" fill="#fff0bd"/>
+        <path d="M-9 10H9"/>
       </g>
-      <path d="M70 76l7-21m8 30 16-14m-7 28 21-4" stroke="#db5831" stroke-width="5"/>
     </g>
-    <g transform="translate(600 0)">
-      <use xlink:href="#base"/>
-      <use xlink:href="#photo" transform="translate(-107 81) rotate(6)"/>
-      <ellipse cx="57" cy="184" rx="37" ry="9" stroke="#fff5cc" stroke-width="3" fill="#153e34" opacity=".86"/>
-      <path d="M61 184C42 159 9 125 9 96a52 52 0 0 1 104 0c0 29-32 63-52 88Z" fill="#104b40"/>
-      <path d="M56 179C37 154 4 120 4 91a52 52 0 0 1 104 0c0 29-32 63-52 88Z" fill="#f5733b" stroke="#143f37" stroke-width="4"/>
-      <path d="M15 87q3-28 32-37" stroke="#ffcb82" stroke-width="5" fill="none"/>
-      <circle cx="56" cy="91" r="21" fill="#fffae8" stroke="#143f37" stroke-width="4"/>
-      <path d="M-95 67l-13-14m30 8-5-18" stroke="#dc6035" stroke-width="5"/>
+    <g transform="translate(42 273)">
+      <rect x="4" y="12" width="104" height="92" rx="10"/>
+      <path d="M20 34h46" stroke="#e87138" stroke-width="12"/>
+      <path d="M20 58h31" stroke="#67936e" stroke-width="12"/>
+      <path d="M20 82h14" stroke="#dbb05c" stroke-width="12"/>
+      <path d="M96 16 70 48h16v38h20V48h16Z" fill="#fcac54"/>
     </g>
-    <g transform="translate(1000 0)">
-      <use xlink:href="#base"/>
-      <use xlink:href="#photo" transform="translate(-118 77) rotate(-7) scale(.88)"/>
-      <g transform="translate(24 132) rotate(-4)" stroke="#103f36" stroke-width="5">
-        <path d="M42 42l62 62" stroke-width="27"/>
-        <path d="M48 48l54 54" stroke="#ed8748" stroke-width="16"/>
-        <path d="M55 62l43 43" stroke="#ffbd68" stroke-width="4"/>
-        <circle r="66" fill="#2f7258"/>
-        <circle r="55" fill="#fffbeb"/>
-        <path d="M-30-14h60" stroke-width="15" stroke="#e4b552"/>
-        <path d="M-30 14h28" stroke-width="15" stroke="#21634e"/>
-        <path d="M12 14h18" stroke-dasharray="1 8" stroke="#98a386"/>
-        <path d="M-59-14q6-29 38-43" stroke="#c5d9a6" stroke-width="3" fill="none"/>
+    <g transform="translate(642 273)">
+      <g transform="rotate(-9 40 57)">
+        <rect x="3" y="8" width="71" height="88" rx="8"/>
+        <path d="M18 27h37M18 40h23" stroke="#749581" stroke-width="5"/>
+        <path d="M20 57l15 15m0-15L20 72" stroke="#d9572f" stroke-width="6"/>
+      </g>
+      <g transform="rotate(7 80 66)">
+        <rect x="44" y="20" width="71" height="88" rx="8" fill="#e2edcf"/>
+        <path d="M58 38h42M58 50h26" stroke-width="5"/>
+        <circle cx="80" cy="79" r="18" fill="#24664e" stroke="none"/>
+        <path d="M71 79l6 6 12-13" stroke="#fff9de" stroke-width="5" fill="none"/>
       </g>
     </g>
   </g>
-  <g text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
-    <g fill="#103f36" font-size="42" font-weight="700">
-      <text x="200" y="305">参数怎么选？</text>
-      <text x="600" y="305">会暴露位置吗？</text>
-      <text x="1000" y="305">到底小了多少？</text>
+  <g font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+    <g font-size="40" font-weight="700" fill="#103f36">
+      <text x="192" y="99">用户只说「不好用」</text>
+      <text x="792" y="99">界面文案看不懂</text>
+      <text x="192" y="319">意见太多，先改哪条？</text>
+      <text x="792" y="319">改完到底好没好？</text>
     </g>
-    <g fill="#455548" font-size="33">
-      <text x="200" y="358">质量系数 Q = 78</text>
-      <text x="600" y="358">默认保留拍摄信息</text>
-      <text x="1000" y="358">只显示压缩后大小</text>
+    <g font-size="33" fill="#40574b">
+      <text x="192" y="153">找出具体卡在哪一步</text>
+      <text x="792" y="153">逐页给出改写建议</text>
+      <text x="192" y="373">按对任务的影响排序</text>
+      <text x="792" y="373">用同一任务做前后对比</text>
     </g>
   </g>
 </svg>
