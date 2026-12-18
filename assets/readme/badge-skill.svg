@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="168" height="40" viewBox="0 0 168 40" role="img" aria-labelledby="badgeSkillTitle">
-  <title id="badgeSkillTitle">Agent Skill</title>
-  <rect x="1.5" y="1.5" width="165" height="37" rx="18.5" fill="#FBF8F1" stroke="#234B3A" stroke-width="2"/>
-  <circle cx="28" cy="20" r="6" fill="#D9483B"/>
-  <text x="96" y="26" text-anchor="middle" fill="#234B3A" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', 'WenQuanYi Micro Hei', sans-serif" font-size="18" font-weight="700">Agent Skill</text>
-</svg>
