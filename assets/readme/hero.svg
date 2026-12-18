@@ -1,0 +1,1253 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="416" viewBox="0 0 1200 416" role="img" aria-labelledby="title desc">
+<title id="title">Oak UX Review · 产品体验评审与改进</title>
+<desc id="desc">夕阳下，行者沿弯曲山路走向一棵枝叶舒展的橡树。标题中的 UX 用朱红铅笔圈出。</desc>
+<defs>
+<clipPath id="paper"><rect width="1200" height="416" rx="18"/></clipPath>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f9efd2"/><stop offset=".55" stop-color="#fff6d9"/><stop offset="1" stop-color="#ffde99"/></linearGradient>
+<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#e9562e"/><stop offset="1" stop-color="#ffb54a"/></linearGradient>
+<linearGradient id="field" x2=".3" y2="1"><stop stop-color="#f0bc52"/><stop offset=".55" stop-color="#91a249"/><stop offset="1" stop-color="#42754b"/></linearGradient>
+<pattern id="dots" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(22)"><circle r=".82" cx="2" cy="2" fill="#643616"/></pattern>
+<path id="fir" d="M0 0L-6 0L-3 -3L-5 -2L-2 -8L-4 -7L-1 -12L-2 -12L0 -20L2 -11L1 -12L4 -6L2 -7L6 -2L3 -3L7 0Z"/>
+<path id="grass" d="M0 1Q-2 -7 -9 -10Q-3 -9 -1 -6L-4 -16L1 -6Q1 -14 7 -20L3 -7L10 -12L5 -4L13 -5L4 1Z"/>
+<path id="bird" d="M-12 -5Q-4 -5 0 0Q4 -6 13 -4Q5 -4 0 3Q-6 -4 -12 -5"/>
+
+<path id="crown0" d="M55,0 55,2 51,5 47,6 51,9 52,12 48,13 44,15 44,17 39,18 36,19 33,20 37,25 36,28 31,28 33,34 28,33 24,33 17,27 14,27 11,29 9,30 7,35 3,34 0,32 -4,37 -7,37 -11,37 -13,34 -17,34 -21,35 -23,32 -21,25 -24,25 -30,26 -30,23 -34,23 -42,25 -44,23 -44,20 -46,18 -43,14 -44,12 -42,10 -49,9 -45,6 -41,4 -47,2 -51,0 -48,-2 -57,-5 -60,-8 -54,-10 -48,-11 -42,-12 -40,-14 -40,-16 -38,-17 -34,-18 -35,-21 -34,-23 -34,-26 -32,-28 -29,-29 -27,-32 -24,-34 -19,-31 -15,-29 -13,-33 -9,-31 -6,-32 -3,-34 0,-37 4,-39 8,-40 11,-36 13,-33 17,-33 20,-32 22,-30 22,-25 28,-29 31,-27 33,-26 37,-25 36,-22 45,-23 48,-22 48,-19 47,-16 44,-12 40,-9 38,-7 41,-6 43,-4 54,-2Z"/>
+<path id="leaves0" d="M-10 -1q0 -4 6 -5q-2 5 -6 5M-16 -3q0 -4 6 -5q-2 5 -6 5M6 4q0 -4 6 -5q-2 5 -6 5M-9 -3q0 -4 6 -5q-2 5 -6 5M8 -1q0 -4 6 -5q-2 5 -6 5M-20 -6q0 -4 6 -5q-2 5 -6 5M-2 2q0 -4 6 -5q-2 5 -6 5M-6 3q0 -4 6 -5q-2 5 -6 5M4 0q0 -4 6 -5q-2 5 -6 5M-14 -2q0 -4 6 -5q-2 5 -6 5M-4 3q0 -4 6 -5q-2 5 -6 5M0 -5q0 -4 6 -5q-2 5 -6 5M-1 4q0 -4 6 -5q-2 5 -6 5M-2 -6q0 -4 6 -5q-2 5 -6 5M-11 -1q0 -4 6 -5q-2 5 -6 5M5 -3q0 -4 6 -5q-2 5 -6 5M0 0q0 -4 6 -5q-2 5 -6 5M-10 -1q0 -4 6 -5q-2 5 -6 5"/>
+<path id="crown1" d="M56,0 57,3 47,4 47,6 51,9 44,10 42,12 47,16 41,16 34,16 39,20 36,21 35,24 34,27 35,31 28,28 22,26 21,29 15,25 16,32 12,30 10,33 6,34 3,35 0,33 -3,33 -7,34 -10,33 -14,37 -16,32 -16,27 -21,28 -21,25 -26,27 -29,26 -33,25 -38,26 -44,26 -41,22 -40,18 -38,15 -44,15 -43,12 -41,9 -43,8 -49,7 -46,4 -48,2 -49,0 -51,-2 -52,-5 -58,-8 -46,-8 -46,-11 -42,-12 -36,-12 -36,-14 -39,-18 -40,-21 -40,-24 -40,-27 -37,-29 -31,-27 -27,-28 -27,-32 -22,-31 -20,-33 -15,-30 -11,-28 -9,-30 -7,-34 -4,-36 0,-35 4,-41 8,-39 10,-35 11,-29 14,-27 19,-31 22,-30 24,-29 29,-30 29,-26 33,-25 38,-26 42,-25 40,-21 49,-22 47,-18 41,-14 45,-13 45,-10 40,-7 42,-6 56,-5 51,-2Z"/>
+<path id="leaves1" d="M-4 -3q0 -4 6 -5q-2 5 -6 5M-8 1q0 -4 6 -5q-2 5 -6 5M0 -3q0 -4 6 -5q-2 5 -6 5M15 -5q0 -4 6 -5q-2 5 -6 5M-15 3q0 -4 6 -5q-2 5 -6 5M10 -4q0 -4 6 -5q-2 5 -6 5M7 2q0 -4 6 -5q-2 5 -6 5M-13 -6q0 -4 6 -5q-2 5 -6 5M-18 3q0 -4 6 -5q-2 5 -6 5M15 -1q0 -4 6 -5q-2 5 -6 5M21 0q0 -4 6 -5q-2 5 -6 5M1 5q0 -4 6 -5q-2 5 -6 5M5 2q0 -4 6 -5q-2 5 -6 5M15 7q0 -4 6 -5q-2 5 -6 5M1 2q0 -4 6 -5q-2 5 -6 5M-11 2q0 -4 6 -5q-2 5 -6 5M-8 5q0 -4 6 -5q-2 5 -6 5M-13 2q0 -4 6 -5q-2 5 -6 5"/>
+<path id="crown2" d="M54,0 46,2 43,4 43,6 47,8 47,11 43,12 41,14 38,15 38,17 45,24 45,27 43,29 37,29 34,30 27,27 23,28 19,26 19,31 16,33 13,34 10,33 7,38 3,36 0,32 -3,33 -7,37 -9,31 -11,29 -16,31 -15,25 -19,27 -24,28 -28,29 -32,28 -36,28 -41,28 -37,22 -38,20 -40,18 -38,15 -42,14 -41,11 -48,11 -45,8 -48,6 -54,5 -56,3 -57,0 -54,-2 -57,-5 -48,-7 -41,-7 -45,-10 -41,-12 -46,-15 -47,-18 -44,-20 -45,-23 -43,-25 -37,-25 -30,-24 -33,-29 -25,-25 -25,-30 -20,-28 -16,-27 -13,-27 -13,-33 -10,-35 -7,-35 -4,-38 0,-41 3,-35 7,-35 8,-27 11,-29 15,-30 18,-29 20,-28 27,-31 28,-28 31,-27 38,-29 38,-26 38,-22 45,-23 38,-17 41,-16 42,-14 36,-10 43,-10 51,-9 48,-7 57,-5 59,-3Z"/>
+<path id="leaves2" d="M-2 3q0 -4 6 -5q-2 5 -6 5M-17 2q0 -4 6 -5q-2 5 -6 5M18 -3q0 -4 6 -5q-2 5 -6 5M16 -4q0 -4 6 -5q-2 5 -6 5M3 1q0 -4 6 -5q-2 5 -6 5M6 -4q0 -4 6 -5q-2 5 -6 5M7 -5q0 -4 6 -5q-2 5 -6 5M1 -6q0 -4 6 -5q-2 5 -6 5M-11 4q0 -4 6 -5q-2 5 -6 5M12 -1q0 -4 6 -5q-2 5 -6 5M-17 3q0 -4 6 -5q-2 5 -6 5M10 -6q0 -4 6 -5q-2 5 -6 5M-2 -5q0 -4 6 -5q-2 5 -6 5M-3 2q0 -4 6 -5q-2 5 -6 5M6 2q0 -4 6 -5q-2 5 -6 5M-14 0q0 -4 6 -5q-2 5 -6 5M-4 7q0 -4 6 -5q-2 5 -6 5M13 3q0 -4 6 -5q-2 5 -6 5"/>
+<path id="crown3" d="M53,0 45,2 48,4 43,6 43,8 43,10 49,14 44,15 43,17 41,18 43,22 38,23 35,24 33,26 30,26 24,24 24,28 22,31 21,35 16,32 15,37 10,36 7,37 4,36 0,33 -3,34 -6,33 -9,31 -11,28 -16,32 -16,27 -22,30 -28,33 -29,30 -32,28 -36,28 -34,23 -37,22 -35,18 -37,17 -39,15 -48,16 -43,12 -46,11 -46,8 -48,6 -52,5 -55,2 -49,0 -45,-2 -44,-4 -41,-6 -41,-7 -47,-11 -49,-14 -47,-16 -50,-20 -43,-20 -44,-23 -37,-22 -37,-25 -31,-24 -30,-27 -27,-27 -25,-29 -22,-31 -17,-28 -17,-33 -14,-36 -11,-37 -7,-36 -3,-35 0,-36 3,-30 6,-33 8,-26 13,-33 16,-31 20,-33 22,-31 24,-28 28,-28 33,-30 34,-26 38,-26 39,-24 40,-21 37,-17 41,-16 36,-12 40,-11 52,-12 58,-11 53,-7 53,-5 51,-2Z"/>
+<path id="leaves3" d="M-9 1q0 -4 6 -5q-2 5 -6 5M17 0q0 -4 6 -5q-2 5 -6 5M8 -2q0 -4 6 -5q-2 5 -6 5M-2 0q0 -4 6 -5q-2 5 -6 5M-4 -3q0 -4 6 -5q-2 5 -6 5M21 2q0 -4 6 -5q-2 5 -6 5M-17 -4q0 -4 6 -5q-2 5 -6 5M4 3q0 -4 6 -5q-2 5 -6 5M-9 -5q0 -4 6 -5q-2 5 -6 5M14 0q0 -4 6 -5q-2 5 -6 5M10 2q0 -4 6 -5q-2 5 -6 5M-2 -3q0 -4 6 -5q-2 5 -6 5M-4 -6q0 -4 6 -5q-2 5 -6 5M20 6q0 -4 6 -5q-2 5 -6 5M-2 6q0 -4 6 -5q-2 5 -6 5M11 7q0 -4 6 -5q-2 5 -6 5M20 -1q0 -4 6 -5q-2 5 -6 5M-10 -4q0 -4 6 -5q-2 5 -6 5"/>
+<path id="crown4" d="M42,0 42,2 50,4 53,7 44,8 48,11 46,13 45,15 46,18 49,22 46,24 37,22 30,20 26,21 27,24 27,27 24,28 24,32 23,37 19,38 14,35 9,31 7,36 3,36 0,33 -3,34 -6,31 -9,32 -11,29 -16,31 -20,33 -25,35 -28,34 -32,33 -33,29 -28,22 -30,20 -30,18 -39,21 -38,17 -44,17 -49,16 -52,15 -48,11 -48,9 -52,7 -54,5 -53,2 -45,0 -45,-2 -44,-4 -48,-6 -48,-9 -48,-11 -47,-13 -55,-18 -49,-19 -47,-21 -38,-20 -38,-23 -32,-22 -34,-26 -30,-26 -25,-26 -25,-30 -23,-32 -18,-29 -17,-33 -15,-37 -11,-37 -7,-34 -3,-35 0,-32 3,-28 6,-29 10,-35 13,-32 18,-35 19,-32 26,-35 27,-32 30,-31 30,-27 36,-28 35,-24 32,-19 32,-17 37,-17 39,-15 46,-15 46,-13 50,-12 58,-10 49,-7 52,-5 50,-2Z"/>
+<path id="leaves4" d="M16 3q0 -4 6 -5q-2 5 -6 5M-14 -3q0 -4 6 -5q-2 5 -6 5M5 7q0 -4 6 -5q-2 5 -6 5M15 6q0 -4 6 -5q-2 5 -6 5M13 -4q0 -4 6 -5q-2 5 -6 5M14 1q0 -4 6 -5q-2 5 -6 5M-14 2q0 -4 6 -5q-2 5 -6 5M8 -1q0 -4 6 -5q-2 5 -6 5M-11 -1q0 -4 6 -5q-2 5 -6 5M12 5q0 -4 6 -5q-2 5 -6 5M16 -1q0 -4 6 -5q-2 5 -6 5M-3 -4q0 -4 6 -5q-2 5 -6 5M-15 -5q0 -4 6 -5q-2 5 -6 5M-17 4q0 -4 6 -5q-2 5 -6 5M-18 -4q0 -4 6 -5q-2 5 -6 5M-3 -2q0 -4 6 -5q-2 5 -6 5M4 -5q0 -4 6 -5q-2 5 -6 5M-13 -4q0 -4 6 -5q-2 5 -6 5"/>
+</defs>
+<g clip-path="url(#paper)">
+<rect width="1200" height="416" fill="url(#sky)"/>
+<g id="last-light">
+<circle cx="773" cy="185" r="76" fill="url(#sun)"/>
+<circle cx="773" cy="185" r="76" fill="url(#dots)" opacity=".13"/>
+<path fill="#fff6d9" d="M551 126Q600 124 631 120Q659 119 665 115Q671 111 689 115Q709 115 726 119L800 124L694 124L743 127Z M632 136L761 133L732 137Z M630 203L781 199L726 204L837 207L687 210Z M757 175L932 166L903 177Z" />
+<path fill="#fff9e7" d="M21 322L244 316L350 321L544 320L229 327Z M397 295L605 289L688 293L610 295Z M356 67L480 63Q522 62 535 57Q551 54 596 60L667 62L583 66Z M548 74L651 70L621 74Z" />
+<use xlink:href="#bird" fill="#1d493e" transform="translate(625.0 124.0) rotate(-16) scale(0.78 0.78)"/>
+<use xlink:href="#bird" fill="#1d493e" transform="translate(677.0 80.0) rotate(13) scale(0.97 0.97)"/>
+<use xlink:href="#bird" fill="#1d493e" transform="translate(658.0 106.0) rotate(4) scale(0.52 0.52)"/>
+<use xlink:href="#bird" fill="#1d493e" transform="translate(701.0 97.0) rotate(-15) scale(0.49 0.49)"/>
+<use xlink:href="#bird" fill="#1d493e" transform="translate(597.0 108.0) rotate(9) scale(0.42 0.42)"/>
+</g><g id="ranges">
+<path fill="#efc278" d="M230,376 234,374 238,374 242,373 246,372 250,371 254,369 258,368 262,368 266,366 270,366 274,366 278,363 282,363 286,361 290,360 294,359 298,359 302,359 306,355 310,355 314,353 318,352 322,354 326,350 330,352 334,348 338,350 342,346 346,348 350,346 354,343 358,342 362,341 366,342 370,342 374,340 378,338 382,338 386,335 390,336 394,336 398,332 402,331 406,332 410,331 414,330 418,327 422,327 426,325 430,326 434,323 438,322 442,324 446,322 450,319 454,321 458,318 462,319 466,319 470,317 474,317 478,315 482,317 486,315 490,314 494,316 498,315 502,314 506,313 510,312 514,311 518,309 522,311 526,311 530,311 534,309 538,309 542,308 546,308 547,308 551,306 555,302 559,300 563,297 567,296 571,294 575,289 579,289 583,286 587,283 591,280 595,280 599,276 603,276 607,274 608,272 612,273 616,272 620,271 624,270 628,272 632,271 636,270 638,271 642,267 646,267 650,261 654,262 658,259 662,256 665,255 669,256 673,255 677,257 681,257 685,258 686,256 690,253 694,250 698,248 702,244 706,241 710,237 714,234 716,234 720,233 724,233 728,233 729,232 733,232 737,228 741,225 745,222 748,219 752,221 756,223 760,227 764,227 768,228 772,232 776,234 780,234 784,237 788,237 792,240 795,240 799,237 803,235 807,234 811,231 815,225 819,224 823,220 827,219 831,214 835,212 839,210 843,208 847,205 851,200 854,200 858,203 862,206 866,212 870,216 874,219 878,225 882,227 886,231 890,236 894,239 898,244 902,249 906,251 910,255 914,261 916,261 920,262 924,261 928,264 932,263 936,262 940,264 944,263 948,264 952,265 956,266 960,264 964,264 968,266 972,267 976,265 980,267 984,266 988,267 992,267 996,266 1000,267 1004,268 1008,269 1012,267 1016,268 1020,268 1024,269 1028,270 1032,268 1036,271 1040,268 1044,270 1048,271 1052,270 1056,272 1060,270 1064,272 1068,270 1072,270 1076,274 1080,273 1084,272 1088,272 1092,272 1096,274 1100,272 1104,274 1108,275 1112,274 1116,276 1120,274 1124,276 1128,276 1132,275 1136,275 1140,275 1144,275 1148,276 1152,276 1156,277 1160,277 1164,277 1168,279 1172,277 1176,278 1180,277 1184,279 1188,278 1192,278 1196,280 1200,281L1204 425H230Z" />
+<path fill="#ffdb8c" d="M633 290L716 233L729 234L748 220L721 247L725 239L688 270L691 262Z M760 259L854 199L835 223L812 231L782 259Z" />
+<path fill="#b6ba7a" d="M345,372 349,371 353,368 357,366 361,367 365,367 369,365 373,363 377,363 381,363 385,361 389,359 393,358 397,356 401,357 405,354 409,356 413,355 417,353 421,350 425,350 429,348 433,349 437,346 441,346 445,344 449,344 453,342 457,343 461,340 465,340 469,340 473,337 477,336 481,335 485,334 489,333 493,332 497,333 501,330 503,332 507,330 511,330 515,328 519,326 523,326 527,325 531,325 535,324 539,323 543,323 547,323 551,321 555,319 559,321 563,318 565,320 569,316 573,313 577,311 581,310 585,307 589,304 593,303 596,300 600,301 604,300 608,301 612,303 616,304 618,302 622,302 626,302 630,301 634,297 638,299 642,295 646,296 650,292 654,293 658,292 662,289 666,288 670,288 674,287 678,286 682,283 686,281 690,282 694,280 698,279 702,277 706,274 710,273 714,273 718,270 722,269 726,267 730,263 734,260 738,261 742,258 746,255 750,254 754,252 756,251 760,252 764,251 768,252 772,252 776,252 778,251 782,248 786,249 790,247 794,246 798,242 802,240 806,238 810,236 814,235 818,232 822,232 824,229 828,232 832,232 836,233 840,236 844,237 848,238 852,239 856,240 860,241 864,236 868,234 872,230 876,228 880,227 884,223 888,220 892,216 894,214 898,216 902,216 906,217 910,221 914,220 918,223 922,224 926,224 930,225 934,227 938,227 942,229 946,228 950,232 954,230 958,233 962,235 966,234 970,235 974,236 978,239 982,238 986,240 990,243 994,243 998,243 1000,243 1004,242 1008,242 1012,242 1016,243 1020,243 1024,242 1028,240 1032,241 1036,243 1040,239 1044,241 1048,239 1052,239 1056,240 1060,240 1064,238 1068,239 1072,238 1076,240 1080,237 1084,239 1088,239 1092,238 1096,238 1100,238 1104,236 1108,237 1112,234 1116,234 1120,235 1124,233 1128,234 1132,235 1136,233 1140,232 1144,233 1148,233 1152,232 1156,231 1160,232 1164,233 1168,230 1172,232 1176,229 1180,229 1184,230 1188,231 1192,230 1196,230L1200 425H345Z" />
+<use xlink:href="#fir" fill="#759477" transform="translate(392.0 413.8) rotate(4) scale(0.30 0.41)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(400.0 404.6) rotate(-4) scale(0.29 0.40)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(408.0 396.7) rotate(-3) scale(0.16 0.22)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(412.0 391.6) rotate(-2) scale(0.39 0.54)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(416.0 389.0) rotate(-0) scale(0.40 0.55)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(420.0 383.9) rotate(4) scale(0.38 0.52)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(424.0 379.0) rotate(-3) scale(0.25 0.35)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(428.0 375.6) rotate(5) scale(0.26 0.36)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(432.0 371.6) rotate(-4) scale(0.25 0.35)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(436.0 367.0) rotate(4) scale(0.17 0.24)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(444.0 357.4) rotate(5) scale(0.42 0.58)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(445.0 358.0) rotate(-0) scale(0.13 0.18)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(449.0 356.5) rotate(-0) scale(0.24 0.34)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(453.0 356.8) rotate(4) scale(0.39 0.54)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(457.0 355.4) rotate(2) scale(0.16 0.22)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(461.0 355.0) rotate(4) scale(0.34 0.48)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(465.0 353.8) rotate(4) scale(0.29 0.40)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(469.0 353.9) rotate(2) scale(0.40 0.56)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(477.0 351.6) rotate(-2) scale(0.26 0.36)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(481.0 351.7) rotate(3) scale(0.47 0.65)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(485.0 351.3) rotate(-4) scale(0.46 0.65)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(489.0 350.4) rotate(3) scale(0.25 0.35)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(493.0 349.8) rotate(1) scale(0.24 0.33)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(497.0 349.7) rotate(3) scale(0.24 0.33)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(501.0 349.8) rotate(-4) scale(0.31 0.43)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(505.0 348.9) rotate(1) scale(0.37 0.51)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(509.0 347.1) rotate(-4) scale(0.20 0.27)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(517.0 346.4) rotate(2) scale(0.41 0.57)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(525.0 346.4) rotate(2) scale(0.20 0.27)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(533.0 345.0) rotate(-4) scale(0.37 0.52)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(545.0 343.0) rotate(1) scale(0.14 0.19)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(549.0 342.0) rotate(-4) scale(0.26 0.36)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(559.0 338.8) rotate(-0) scale(0.31 0.44)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(563.0 338.3) rotate(4) scale(0.12 0.17)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(575.0 334.4) rotate(2) scale(0.30 0.41)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(583.0 331.5) rotate(-1) scale(0.12 0.17)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(587.0 330.4) rotate(-5) scale(0.20 0.27)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(595.0 327.3) rotate(-1) scale(0.38 0.53)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(599.0 325.9) rotate(5) scale(0.31 0.44)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(603.0 325.5) rotate(1) scale(0.17 0.23)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(611.0 322.0) rotate(2) scale(0.44 0.62)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(615.0 321.2) rotate(-3) scale(0.14 0.20)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(619.0 319.5) rotate(-2) scale(0.45 0.62)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(623.0 319.5) rotate(4) scale(0.45 0.62)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(627.0 317.5) rotate(0) scale(0.21 0.29)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(631.0 315.7) rotate(2) scale(0.15 0.20)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(635.0 314.8) rotate(-2) scale(0.25 0.35)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(637.0 313.1) rotate(3) scale(0.44 0.61)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(645.0 314.0) rotate(-0) scale(0.38 0.53)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(649.0 314.6) rotate(1) scale(0.15 0.20)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(653.0 315.9) rotate(-0) scale(0.24 0.33)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(661.0 316.3) rotate(1) scale(0.27 0.37)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(665.0 314.9) rotate(-5) scale(0.14 0.19)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(669.0 315.9) rotate(3) scale(0.40 0.56)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(693.0 317.5) rotate(5) scale(0.20 0.28)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(697.0 318.4) rotate(-3) scale(0.41 0.58)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(698.0 317.1) rotate(1) scale(0.38 0.53)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(702.0 316.5) rotate(-5) scale(0.42 0.58)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(706.0 314.5) rotate(3) scale(0.13 0.18)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(710.0 312.9) rotate(3) scale(0.34 0.47)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(714.0 311.3) rotate(-4) scale(0.43 0.60)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(718.0 311.0) rotate(1) scale(0.23 0.31)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(722.0 307.7) rotate(3) scale(0.30 0.42)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(726.0 307.1) rotate(3) scale(0.15 0.21)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(730.0 304.6) rotate(2) scale(0.15 0.22)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(734.0 303.1) rotate(-2) scale(0.39 0.54)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(742.0 300.4) rotate(-5) scale(0.31 0.43)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(750.0 298.2) rotate(1) scale(0.19 0.26)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(754.0 296.5) rotate(-4) scale(0.35 0.49)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(762.0 293.5) rotate(4) scale(0.22 0.31)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(766.0 291.8) rotate(-2) scale(0.23 0.32)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(770.0 288.6) rotate(-4) scale(0.32 0.44)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(774.0 288.6) rotate(2) scale(0.14 0.19)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(782.0 283.8) rotate(1) scale(0.20 0.27)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(786.0 283.6) rotate(5) scale(0.13 0.18)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(790.0 281.3) rotate(2) scale(0.34 0.47)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(794.0 279.0) rotate(-2) scale(0.30 0.41)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(798.0 279.0) rotate(-3) scale(0.36 0.50)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(799.0 278.5) rotate(2) scale(0.25 0.34)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(803.0 277.7) rotate(1) scale(0.27 0.37)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(807.0 275.9) rotate(1) scale(0.14 0.19)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(815.0 272.1) rotate(-2) scale(0.26 0.36)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(819.0 271.1) rotate(-3) scale(0.14 0.19)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(823.0 270.3) rotate(4) scale(0.22 0.30)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(827.0 269.7) rotate(-2) scale(0.18 0.26)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(831.0 268.7) rotate(3) scale(0.14 0.19)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(835.0 267.7) rotate(2) scale(0.12 0.17)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(839.0 264.7) rotate(-2) scale(0.24 0.33)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(843.0 264.7) rotate(4) scale(0.20 0.28)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(847.0 262.9) rotate(-0) scale(0.26 0.36)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(851.0 262.8) rotate(5) scale(0.39 0.55)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(855.0 260.6) rotate(1) scale(0.32 0.44)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(859.0 258.8) rotate(1) scale(0.34 0.47)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(863.0 258.0) rotate(4) scale(0.17 0.24)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(867.0 256.5) rotate(3) scale(0.47 0.65)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(871.0 256.6) rotate(3) scale(0.12 0.17)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(875.0 254.6) rotate(5) scale(0.40 0.56)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(879.0 252.8) rotate(5) scale(0.25 0.35)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(883.0 253.0) rotate(-4) scale(0.31 0.44)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(891.0 250.5) rotate(-4) scale(0.25 0.34)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(895.0 248.5) rotate(4) scale(0.45 0.63)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(911.0 243.9) rotate(0) scale(0.13 0.19)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(915.0 242.2) rotate(1) scale(0.28 0.38)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(919.0 240.4) rotate(-3) scale(0.15 0.21)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(923.0 243.8) rotate(0) scale(0.29 0.41)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(927.0 244.7) rotate(-4) scale(0.21 0.29)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(931.0 248.1) rotate(-3) scale(0.25 0.35)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(935.0 249.2) rotate(1) scale(0.44 0.61)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(939.0 251.2) rotate(-4) scale(0.35 0.49)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(943.0 255.1) rotate(4) scale(0.31 0.43)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(947.0 255.4) rotate(-5) scale(0.31 0.44)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(951.0 257.7) rotate(-4) scale(0.17 0.24)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(955.0 261.7) rotate(-1) scale(0.36 0.49)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(963.0 265.4) rotate(-2) scale(0.22 0.31)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(967.0 267.5) rotate(-4) scale(0.18 0.25)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(979.0 274.3) rotate(3) scale(0.34 0.47)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(987.0 278.6) rotate(0) scale(0.16 0.23)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(991.0 281.2) rotate(-1) scale(0.26 0.35)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(996.0 280.8) rotate(-3) scale(0.39 0.54)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(1000.0 280.0) rotate(4) scale(0.25 0.34)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(1004.0 278.2) rotate(-1) scale(0.40 0.56)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(1008.0 277.5) rotate(-1) scale(0.30 0.42)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(1012.0 278.7) rotate(3) scale(0.46 0.64)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(1016.0 276.9) rotate(-3) scale(0.13 0.18)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(1020.0 277.1) rotate(3) scale(0.42 0.58)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(1024.0 276.7) rotate(-2) scale(0.38 0.53)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(1028.0 275.6) rotate(-2) scale(0.40 0.56)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(1032.0 275.3) rotate(-3) scale(0.21 0.29)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(1036.0 274.6) rotate(-4) scale(0.39 0.54)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(1040.0 274.2) rotate(-0) scale(0.29 0.41)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(1044.0 272.3) rotate(-5) scale(0.43 0.59)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(1048.0 272.8) rotate(2) scale(0.44 0.61)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(1052.0 271.2) rotate(-3) scale(0.40 0.55)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(1056.0 270.0) rotate(2) scale(0.43 0.60)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(1060.0 270.4) rotate(2) scale(0.39 0.54)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(1076.0 266.9) rotate(-4) scale(0.30 0.41)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(1080.0 266.5) rotate(-3) scale(0.20 0.28)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(1084.0 265.9) rotate(2) scale(0.16 0.22)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(1088.0 265.3) rotate(-4) scale(0.32 0.45)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(1092.0 265.2) rotate(-2) scale(0.31 0.44)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(1096.0 264.5) rotate(-2) scale(0.46 0.63)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(1100.0 263.4) rotate(1) scale(0.35 0.48)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(1108.0 263.0) rotate(5) scale(0.27 0.37)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(1112.0 262.4) rotate(-4) scale(0.28 0.38)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(1132.0 259.2) rotate(-2) scale(0.44 0.61)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(1136.0 258.7) rotate(4) scale(0.27 0.37)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(1140.0 257.8) rotate(-5) scale(0.18 0.25)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(1148.0 255.5) rotate(-4) scale(0.22 0.30)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(1160.0 255.0) rotate(3) scale(0.19 0.26)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(1168.0 252.2) rotate(1) scale(0.41 0.58)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(1172.0 252.0) rotate(1) scale(0.12 0.17)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(1180.0 250.2) rotate(-2) scale(0.29 0.41)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(1188.0 250.5) rotate(3) scale(0.29 0.40)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(1192.0 248.4) rotate(1) scale(0.26 0.36)"/>
+<use xlink:href="#fir" fill="#759477" transform="translate(1200.0 248.6) rotate(3) scale(0.24 0.33)"/>
+<path fill="#759477" d="M392,410 396,406 400,401 404,396 408,393 412,388 416,385 420,380 424,375 428,372 432,368 436,363 440,359 444,353 445,354 449,352 453,353 457,351 461,351 465,350 469,350 473,348 477,348 481,348 485,347 489,346 493,346 497,346 501,346 505,345 509,343 513,343 517,342 521,342 525,342 529,340 533,341 537,339 541,340 545,339 549,338 551,339 555,336 559,335 563,334 567,332 571,332 575,330 579,330 583,328 587,326 591,325 595,323 599,322 603,321 607,320 611,318 615,317 619,316 623,315 627,313 631,312 635,311 637,309 641,311 645,310 649,311 653,312 657,311 661,312 665,311 669,312 673,312 677,312 681,313 685,312 689,314 693,313 697,314 698,313 702,312 706,311 710,309 714,307 718,307 722,304 726,303 730,301 734,299 738,297 742,296 746,294 750,294 754,293 758,290 762,290 766,288 770,285 774,285 778,283 782,280 786,280 790,277 794,275 798,275 799,274 803,274 807,272 811,270 815,268 819,267 823,266 827,266 831,265 835,264 839,261 843,261 847,259 851,259 855,257 859,255 863,254 867,253 871,253 875,251 879,249 883,249 887,247 891,246 895,245 899,243 903,243 907,240 911,240 915,238 919,236 923,240 927,241 931,244 935,245 939,247 943,251 947,251 951,254 955,258 959,260 963,261 967,263 971,265 975,269 979,270 983,273 987,275 991,277 992,278 996,277 1000,276 1004,274 1008,274 1012,275 1016,273 1020,273 1024,273 1028,272 1032,271 1036,271 1040,270 1044,268 1048,269 1052,267 1056,266 1060,266 1064,266 1068,265 1072,264 1076,263 1080,262 1084,262 1088,261 1092,261 1096,261 1100,259 1104,260 1108,259 1112,258 1116,257 1120,257 1124,256 1128,254 1132,255 1136,255 1140,254 1144,254 1148,251 1152,250 1156,251 1160,251 1164,250 1168,248 1172,248 1176,248 1180,246 1184,245 1188,247 1192,244 1196,244 1200,245L1204 425H392Z" />
+<path fill="#e7cc7a" d="M0 369Q140 347 325 364T667 317Q783 302 923 301V417H0Z" />
+<use xlink:href="#fir" fill="#356b5b" transform="translate(522.0 391.7) rotate(-4) scale(0.68 0.94)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(526.0 391.0) rotate(-3) scale(0.71 0.99)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(530.0 389.3) rotate(-3) scale(0.62 0.86)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(534.0 388.9) rotate(1) scale(0.70 0.97)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(538.0 389.0) rotate(4) scale(0.33 0.46)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(542.0 387.2) rotate(-0) scale(0.73 1.01)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(554.0 385.7) rotate(1) scale(0.37 0.52)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(558.0 384.3) rotate(-3) scale(0.56 0.78)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(562.0 381.8) rotate(4) scale(0.39 0.54)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(566.0 381.3) rotate(-3) scale(0.77 1.07)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(570.0 380.9) rotate(-1) scale(0.38 0.53)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(574.0 380.7) rotate(-1) scale(0.28 0.39)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(578.0 379.7) rotate(-4) scale(0.59 0.82)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(586.0 378.3) rotate(4) scale(0.44 0.62)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(590.0 376.9) rotate(0) scale(0.73 1.01)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(594.0 374.7) rotate(4) scale(0.41 0.58)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(598.0 375.5) rotate(-4) scale(0.72 1.00)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(602.0 372.5) rotate(0) scale(0.36 0.50)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(614.0 369.6) rotate(-1) scale(0.57 0.80)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(626.0 366.9) rotate(4) scale(0.77 1.08)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(630.0 367.4) rotate(2) scale(0.21 0.29)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(638.0 364.2) rotate(4) scale(0.64 0.89)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(642.0 363.8) rotate(1) scale(0.56 0.77)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(646.0 363.3) rotate(-3) scale(0.67 0.93)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(654.0 360.3) rotate(-2) scale(0.33 0.45)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(662.0 360.5) rotate(1) scale(0.49 0.68)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(666.0 358.5) rotate(5) scale(0.23 0.32)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(674.0 356.2) rotate(5) scale(0.65 0.90)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(678.0 354.9) rotate(-4) scale(0.48 0.66)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(690.0 351.6) rotate(2) scale(0.47 0.65)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(694.0 351.9) rotate(3) scale(0.56 0.78)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(698.0 349.7) rotate(4) scale(0.59 0.82)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(702.0 348.3) rotate(2) scale(0.65 0.91)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(706.0 346.3) rotate(3) scale(0.49 0.68)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(710.0 345.7) rotate(4) scale(0.70 0.97)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(718.0 341.8) rotate(5) scale(0.56 0.78)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(726.0 340.1) rotate(-2) scale(0.60 0.84)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(730.0 337.8) rotate(0) scale(0.54 0.75)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(734.0 337.1) rotate(0) scale(0.62 0.86)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(738.0 334.4) rotate(4) scale(0.28 0.39)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(742.0 333.1) rotate(-1) scale(0.42 0.58)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(746.0 331.1) rotate(3) scale(0.70 0.97)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(750.0 329.5) rotate(3) scale(0.41 0.56)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(758.0 327.2) rotate(2) scale(0.79 1.09)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(762.0 325.9) rotate(4) scale(0.34 0.47)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(774.0 320.8) rotate(1) scale(0.37 0.51)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(782.0 316.8) rotate(2) scale(0.54 0.75)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(786.0 315.7) rotate(1) scale(0.66 0.91)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(790.0 314.7) rotate(-1) scale(0.23 0.32)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(794.0 313.6) rotate(4) scale(0.67 0.94)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(798.0 312.2) rotate(2) scale(0.27 0.38)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(802.0 310.7) rotate(5) scale(0.38 0.52)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(806.0 308.7) rotate(-3) scale(0.34 0.47)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(810.0 307.4) rotate(3) scale(0.31 0.43)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(814.0 306.4) rotate(3) scale(0.76 1.05)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(818.0 304.3) rotate(2) scale(0.31 0.44)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(822.0 303.6) rotate(-4) scale(0.43 0.59)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(826.0 302.5) rotate(0) scale(0.27 0.37)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(830.0 301.9) rotate(2) scale(0.39 0.54)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(834.0 301.7) rotate(4) scale(0.53 0.73)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(842.0 301.4) rotate(-4) scale(0.50 0.69)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(846.0 302.5) rotate(-2) scale(0.26 0.36)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(850.0 300.8) rotate(-5) scale(0.67 0.93)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(854.0 301.7) rotate(1) scale(0.65 0.91)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(862.0 300.7) rotate(4) scale(0.58 0.81)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(866.0 300.1) rotate(-4) scale(0.67 0.94)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(874.0 299.7) rotate(5) scale(0.26 0.36)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(878.0 299.9) rotate(2) scale(0.49 0.68)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(882.0 298.3) rotate(-0) scale(0.50 0.70)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(888.0 297.2) rotate(4) scale(0.33 0.46)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(892.0 297.2) rotate(-1) scale(0.23 0.32)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(896.0 294.7) rotate(2) scale(0.57 0.80)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(900.0 295.1) rotate(-3) scale(0.64 0.89)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(904.0 293.6) rotate(4) scale(0.80 1.11)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(908.0 291.8) rotate(3) scale(0.27 0.37)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(912.0 292.2) rotate(4) scale(0.24 0.34)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(916.0 289.2) rotate(-2) scale(0.58 0.81)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(920.0 288.9) rotate(-5) scale(0.70 0.98)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(932.0 284.3) rotate(5) scale(0.62 0.86)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(936.0 285.4) rotate(5) scale(0.65 0.91)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(948.0 283.4) rotate(-1) scale(0.26 0.36)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(952.0 282.0) rotate(2) scale(0.24 0.33)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(956.0 282.4) rotate(1) scale(0.39 0.54)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(960.0 282.6) rotate(-2) scale(0.78 1.09)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(968.0 282.4) rotate(-1) scale(0.41 0.57)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(972.0 284.1) rotate(-4) scale(0.71 0.98)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(976.0 283.6) rotate(-2) scale(0.29 0.40)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(984.0 285.1) rotate(-3) scale(0.76 1.06)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(988.0 285.5) rotate(3) scale(0.72 1.01)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(992.0 285.1) rotate(4) scale(0.71 0.99)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(996.0 284.2) rotate(-5) scale(0.70 0.98)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(1000.0 285.1) rotate(-5) scale(0.33 0.46)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(1004.0 286.2) rotate(2) scale(0.52 0.72)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(1008.0 286.1) rotate(1) scale(0.65 0.90)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(1012.0 285.1) rotate(-2) scale(0.45 0.62)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(1016.0 282.7) rotate(-4) scale(0.30 0.41)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(1024.0 279.8) rotate(-4) scale(0.71 0.98)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(1028.0 279.4) rotate(2) scale(0.43 0.60)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(1036.0 276.3) rotate(1) scale(0.61 0.84)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(1040.0 273.9) rotate(2) scale(0.50 0.69)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(1048.0 270.2) rotate(4) scale(0.50 0.69)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(1052.0 269.4) rotate(3) scale(0.30 0.42)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(1056.0 268.6) rotate(3) scale(0.58 0.81)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(1060.0 267.2) rotate(-2) scale(0.52 0.72)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(1072.0 262.5) rotate(3) scale(0.54 0.75)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(1076.0 260.2) rotate(3) scale(0.26 0.36)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(1080.0 259.3) rotate(-5) scale(0.54 0.75)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(1088.0 256.2) rotate(-1) scale(0.63 0.87)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(1092.0 255.5) rotate(-4) scale(0.79 1.09)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(1096.0 252.5) rotate(0) scale(0.48 0.67)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(1100.0 253.0) rotate(5) scale(0.62 0.86)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(1112.0 247.9) rotate(-0) scale(0.37 0.51)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(1116.0 245.2) rotate(1) scale(0.49 0.68)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(1120.0 245.6) rotate(-4) scale(0.66 0.92)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(1124.0 242.4) rotate(4) scale(0.24 0.33)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(1128.0 242.6) rotate(4) scale(0.38 0.53)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(1132.0 241.3) rotate(5) scale(0.77 1.07)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(1136.0 238.8) rotate(4) scale(0.64 0.89)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(1140.0 239.4) rotate(-2) scale(0.63 0.87)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(1144.0 237.1) rotate(-5) scale(0.55 0.77)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(1148.0 236.4) rotate(-1) scale(0.38 0.53)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(1152.0 236.8) rotate(-3) scale(0.45 0.62)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(1156.0 235.2) rotate(5) scale(0.45 0.62)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(1168.0 230.6) rotate(-4) scale(0.38 0.53)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(1176.0 228.4) rotate(-2) scale(0.73 1.01)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(1180.0 228.9) rotate(-0) scale(0.40 0.56)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(1184.0 228.3) rotate(5) scale(0.59 0.82)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(1188.0 225.8) rotate(-2) scale(0.62 0.86)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(1192.0 225.2) rotate(-4) scale(0.37 0.51)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(1196.0 223.8) rotate(2) scale(0.41 0.57)"/>
+<use xlink:href="#fir" fill="#356b5b" transform="translate(1208.0 221.4) rotate(-2) scale(0.27 0.38)"/>
+<path fill="#356b5b" d="M522,388 526,387 530,385 534,385 538,385 542,383 546,383 550,382 554,382 558,380 562,378 566,377 570,377 574,377 578,376 582,373 586,374 590,373 594,371 598,372 602,369 606,368 610,368 614,366 618,367 622,365 626,363 630,363 634,361 638,360 642,360 646,359 650,357 654,356 658,356 662,357 666,355 670,354 674,352 678,351 682,351 686,349 690,348 694,348 698,346 702,344 706,342 710,342 714,340 718,338 722,336 726,336 730,334 734,333 738,330 742,329 746,327 750,326 754,325 758,323 762,322 766,320 770,319 774,317 778,317 782,313 786,312 790,311 794,310 798,308 802,307 806,305 810,303 814,302 818,300 822,300 826,299 830,298 834,298 838,299 842,297 846,299 850,297 854,298 858,297 862,297 866,296 870,296 874,296 878,296 882,294 884,295 888,293 892,293 896,291 900,291 904,290 908,288 912,288 916,285 920,285 924,284 928,284 932,280 936,281 940,279 944,278 948,279 952,278 956,278 960,279 964,278 968,278 972,280 976,280 980,280 984,281 988,281 992,281 996,280 1000,281 1004,282 1008,282 1012,281 1016,279 1020,277 1024,276 1028,275 1032,273 1036,272 1040,270 1044,269 1048,266 1052,265 1056,265 1060,263 1064,260 1068,260 1072,258 1076,256 1080,255 1084,253 1088,252 1092,251 1096,248 1100,249 1104,246 1108,245 1112,244 1116,241 1120,242 1124,238 1128,239 1132,237 1136,235 1140,235 1144,233 1148,232 1152,233 1156,231 1160,229 1164,229 1168,227 1172,227 1176,224 1180,225 1184,224 1188,222 1192,221 1196,220 1200,219 1204,218 1208,217L1212 425H522Z" />
+<path fill="#a5b55a" d="M0 356C189 313 347 411 616 352Q775 307 897 306L964 416H0Z" />
+<path fill="#719449" d="M0 373Q140 346 338 385T734 326L889 325L810 426H0Z" />
+<path fill="url(#field)" d="M0 406C284 350 383 457 690 353C881 285 1033 301 1200 249V416H0Z" />
+<path fill="#edbf5f" d="M530 416Q725 330 923 308L1114 277L940 318Q747 339 620 416Z" />
+<path fill="#517a42" d="M854 314Q1060 304 1200 235V420H885L973 365L1095 310Z" />
+<path fill="#fff1bc" d="M654 416Q701 371 843 355C931 341 960 327 857 319Q818 316 846 307Q797 320 849 324C949 339 781 348 742 352Q562 378 510 416Z" />
+<path fill="#eeb354" d="M550 416Q650 371 740 363Q620 389 596 416Z M866 322Q951 333 876 345Q918 334 866 322Z" />
+<path fill="#346e44" d="M1035 370l-17 4l6 0Z" />
+<path fill="#346e44" d="M326 410l-13 3l6 0Z" />
+<path fill="#b0b552" d="M67 403l-25 1l6 0Z" />
+<path fill="#e0c15d" d="M1192 399l-17 3l6 0Z" />
+<path fill="#e0c15d" d="M11 391l-21 2l6 0Z" />
+<path fill="#b0b552" d="M1109 356l-23 4l6 0Z" />
+<path fill="#346e44" d="M1028 375l-23 3l6 0Z" />
+<path fill="#e0c15d" d="M1191 417l-22 2l6 0Z" />
+<path fill="#e0c15d" d="M1126 375l-21 2l6 0Z" />
+<path fill="#e0c15d" d="M960 398l-12 1l6 0Z" />
+<path fill="#346e44" d="M1149 369l-13 3l6 0Z" />
+<path fill="#b0b552" d="M1127 412l-12 2l6 0Z" />
+<path fill="#b0b552" d="M140 400l-26 2l6 0Z" />
+<path fill="#b0b552" d="M986 419l-25 3l6 0Z" />
+<path fill="#346e44" d="M102 397l-17 1l6 0Z" />
+<path fill="#b0b552" d="M993 410l-15 2l6 0Z" />
+<path fill="#346e44" d="M1175 410l-16 1l6 0Z" />
+<path fill="#e0c15d" d="M76 387l-19 1l6 0Z" />
+<path fill="#346e44" d="M1132 397l-14 3l6 0Z" />
+<path fill="#b0b552" d="M1131 401l-24 3l6 0Z" />
+<path fill="#b0b552" d="M1131 357l-19 3l6 0Z" />
+<path fill="#346e44" d="M1148 364l-16 4l6 0Z" />
+<path fill="#b0b552" d="M176 405l-22 4l6 0Z" />
+<path fill="#b0b552" d="M30 408l-18 4l6 0Z" />
+<path fill="#346e44" d="M377 390l-12 3l6 0Z" />
+<path fill="#e0c15d" d="M286 387l-16 2l6 0Z" />
+<path fill="#e0c15d" d="M2 399l-9 1l6 0Z" />
+<path fill="#346e44" d="M960 402l-13 4l6 0Z" />
+<path fill="#e0c15d" d="M411 381l-10 2l6 0Z" />
+<path fill="#346e44" d="M207 413l-20 2l6 0Z" />
+<path fill="#346e44" d="M959 357l-17 3l6 0Z" />
+<path fill="#346e44" d="M1165 371l-23 2l6 0Z" />
+<path fill="#e0c15d" d="M381 392l-11 4l6 0Z" />
+<path fill="#e0c15d" d="M1071 416l-11 3l6 0Z" />
+<path fill="#e0c15d" d="M960 374l-20 2l6 0Z" />
+<path fill="#b0b552" d="M1169 397l-11 2l6 0Z" />
+<path fill="#b0b552" d="M427 412l-22 4l6 0Z" />
+<path fill="#346e44" d="M993 350l-19 3l6 0Z" />
+<path fill="#346e44" d="M1108 404l-17 3l6 0Z" />
+<path fill="#b0b552" d="M399 383l-13 1l6 0Z" />
+<path fill="#b0b552" d="M196 386l-24 2l6 0Z" />
+<path fill="#e0c15d" d="M98 386l-16 4l6 0Z" />
+<path fill="#346e44" d="M1161 375l-17 1l6 0Z" />
+<path fill="#e0c15d" d="M307 403l-17 3l6 0Z" />
+<path fill="#b0b552" d="M1060 341l-25 2l6 0Z" />
+<path fill="#b0b552" d="M177 391l-18 3l6 0Z" />
+<path fill="#346e44" d="M393 420l-24 3l6 0Z" />
+<path fill="#346e44" d="M955 360l-11 4l6 0Z" />
+<path fill="#346e44" d="M455 413l-17 2l6 0Z" />
+<path fill="#346e44" d="M488 403l-18 2l6 0Z" />
+</g>
+<g id="oak">
+<use xlink:href="#crown4" fill="#0a3832" transform="translate(816.0 121.0) rotate(0) scale(1.20 1.00)"/>
+<use xlink:href="#crown1" fill="#0a3832" transform="translate(880.0 68.0) rotate(0) scale(1.40 1.20)"/>
+<use xlink:href="#crown3" fill="#0a3832" transform="translate(970.0 60.0) rotate(0) scale(2.10 1.65)"/>
+<use xlink:href="#crown1" fill="#0a3832" transform="translate(1055.0 95.0) rotate(0) scale(2.20 1.40)"/>
+<use xlink:href="#crown3" fill="#0a3832" transform="translate(1180.0 89.0) rotate(0) scale(1.60 1.80)"/>
+<use xlink:href="#crown1" fill="#0a3832" transform="translate(1100.0 145.0) rotate(0) scale(1.05 0.80)"/>
+<use xlink:href="#crown1" fill="#0a3832" transform="translate(845.0 139.0) rotate(0) scale(1.00 0.65)"/>
+<use xlink:href="#crown2" fill="#0a3832" transform="translate(789.0 131.0) rotate(0) scale(0.98 0.81)"/>
+<use xlink:href="#crown2" fill="#0a3832" transform="translate(1162.0 157.0) rotate(0) scale(1.20 0.63)"/>
+<use xlink:href="#crown2" fill="#0a3832" transform="translate(934.0 124.0) rotate(0) scale(0.93 0.88)"/>
+<path fill="#0a3832" d="M929 318Q975 308 974 273Q970 248 947 231L925 220L895 212L870 202L824 198L798 188L762 189L796 185L824 194L855 193L832 170L837 167L872 191L912 202L893 177L866 169L842 139L872 163L899 171L916 190L951 212L970 221L964 194L940 163L928 125L897 92L931 111L950 154L978 177L986 149L973 118L968 78L981 91L984 115L1001 142L1026 111L1056 91L1072 63L1065 98L1037 125L1011 167L1003 211L1026 191L1048 165L1064 158L1082 120L1101 99L1091 126L1080 157L1123 139L1143 109L1132 145L1109 163L1064 178L1049 196L1083 194L1115 184L1161 183L1205 160L1196 174L1157 190L1116 192L1085 205L1040 212Q1002 242 1011 270Q1013 292 1044 296L1086 300L1047 308L1012 309L978 318Z" />
+<path fill="none" d="M864 195L822 176L804 158L770 149M827 180L791 171L779 155M838 172L826 149" stroke="#0a3832" stroke-width="3" stroke-linecap="round"/>
+<path fill="none" d="M940 216L937 194L923 160L924 128M931 184L915 177L894 153L878 145M961 185L950 138L962 110" stroke="#0a3832" stroke-width="4" stroke-linecap="round"/>
+<path fill="none" d="M993 178L1022 151L1049 148L1071 119M1033 207L1075 186L1107 182L1133 154M1092 196L1160 158L1176 115" stroke="#0a3832" stroke-width="3" stroke-linecap="round"/>
+<path fill="none" d="M1142 188L1170 179L1191 152M1110 157L1163 139L1188 116M908 209Q867 222 844 210L821 195M866 215L846 221M902 179L898 140" stroke="#0a3832" stroke-width="2" stroke-linecap="round"/>
+<path fill="#9d9349" d="M946 314Q990 301 980 257Q996 298 946 314M982 265L974 237L916 205L969 230L982 242Z M981 229L971 190L947 164L970 184L985 192Z M990 220L1000 165L980 122L994 163Z M987 301Q1009 281 996 239Q1020 276 987 301" />
+<path fill="#f1ae4f" d="M956 312Q990 290 966 246Q982 264 976 290ZM965 239L951 228L892 205L942 220Z M971 220L961 189L942 165L966 190Z M1004 217L1036 190L1013 214Z" />
+<path fill="none" d="M999.8 254.1q1.0 11 -1 22" stroke="#567044" stroke-width="0.6778491033936856" stroke-linecap="round"/>
+<path fill="none" d="M997.4 254.4q-2.6 11 -1 20" stroke="#163026" stroke-width="1.3910539180204262" stroke-linecap="round"/>
+<path fill="none" d="M998.9 231.6q1.2 11 -1 18" stroke="#163026" stroke-width="0.7743270970417103" stroke-linecap="round"/>
+<path fill="none" d="M991.0 248.8q1.7 11 -1 29" stroke="#567044" stroke-width="1.163887136808564" stroke-linecap="round"/>
+<path fill="none" d="M985.0 244.9q4.3 11 -1 14" stroke="#38543b" stroke-width="0.8921864550752888" stroke-linecap="round"/>
+<path fill="none" d="M1004.9 278.3q-0.7 11 -1 23" stroke="#163026" stroke-width="1.2526608045745422" stroke-linecap="round"/>
+<path fill="none" d="M997.3 234.2q-1.9 11 -1 18" stroke="#38543b" stroke-width="0.6646918738262759" stroke-linecap="round"/>
+<path fill="none" d="M1004.7 260.0q-2.0 11 -1 28" stroke="#163026" stroke-width="1.5615856439312388" stroke-linecap="round"/>
+<path fill="none" d="M1002.8 239.5q3.4 11 -1 23" stroke="#163026" stroke-width="1.4758109682179743" stroke-linecap="round"/>
+<path fill="none" d="M990.6 234.6q2.7 11 -1 14" stroke="#163026" stroke-width="0.9877493591290347" stroke-linecap="round"/>
+<path fill="none" d="M984.9 266.5q-5.1 11 -1 21" stroke="#38543b" stroke-width="1.4662730696762758" stroke-linecap="round"/>
+<path fill="none" d="M986.7 257.3q1.5 11 -1 18" stroke="#163026" stroke-width="0.8827535975831139" stroke-linecap="round"/>
+<path fill="none" d="M988.1 267.3q-3.4 11 -1 22" stroke="#163026" stroke-width="1.4924149017235968" stroke-linecap="round"/>
+<path fill="none" d="M991.6 269.8q1.9 11 -1 25" stroke="#38543b" stroke-width="1.5703133493803678" stroke-linecap="round"/>
+<path fill="none" d="M986.2 234.6q0.7 11 -1 15" stroke="#567044" stroke-width="1.3481285711206674" stroke-linecap="round"/>
+<path fill="none" d="M982.9 278.6q2.1 11 -1 17" stroke="#163026" stroke-width="1.5733241652107073" stroke-linecap="round"/>
+<path fill="none" d="M988.2 237.8q1.6 11 -1 21" stroke="#163026" stroke-width="1.2637752134405171" stroke-linecap="round"/>
+<path fill="none" d="M994.3 234.6q1.1 11 -1 14" stroke="#163026" stroke-width="1.3100840948807826" stroke-linecap="round"/>
+<path fill="none" d="M1000.7 275.4q-0.4 11 -1 20" stroke="#163026" stroke-width="0.9329481773187607" stroke-linecap="round"/>
+</g>
+<g id="boughs">
+<use xlink:href="#crown3" fill="#0c4539" transform="translate(780.8 143.0) rotate(11) scale(0.31 0.31)"/>
+<use xlink:href="#crown4" fill="#0c4539" transform="translate(772.4 151.0) rotate(-17) scale(0.31 0.39)"/>
+<use xlink:href="#crown3" fill="#0c4539" transform="translate(755.6 151.0) rotate(-17) scale(0.31 0.26)"/>
+<use xlink:href="#crown2" fill="#0c4539" transform="translate(747.2 143.0) rotate(0) scale(0.31 0.33)"/>
+<use xlink:href="#crown4" fill="#0c4539" transform="translate(755.6 135.0) rotate(-12) scale(0.31 0.31)"/>
+<use xlink:href="#crown4" fill="#0c4539" transform="translate(772.4 135.0) rotate(-5) scale(0.31 0.31)"/>
+<use xlink:href="#crown3" fill="#0c4539" transform="translate(780.8 143.0) rotate(-5) scale(0.31 0.35)"/>
+<use xlink:href="#crown1" fill="#0c4539" transform="translate(764.0 141.3) rotate(0) scale(0.58 0.52)"/>
+<use xlink:href="#crown0" fill="#276348" transform="translate(742.0 140.1) rotate(-13) scale(0.24 0.23)"/>
+<use xlink:href="#crown4" fill="#276348" transform="translate(744.3 134.6) rotate(-28) scale(0.24 0.16)"/>
+<use xlink:href="#crown2" fill="#276348" transform="translate(750.7 130.6) rotate(-26) scale(0.24 0.16)"/>
+<use xlink:href="#crown3" fill="#276348" transform="translate(759.4 129.1) rotate(-22) scale(0.24 0.18)"/>
+<use xlink:href="#crown0" fill="#276348" transform="translate(768.1 130.6) rotate(-2) scale(0.24 0.23)"/>
+<use xlink:href="#crown2" fill="#276348" transform="translate(774.4 134.6) rotate(-16) scale(0.24 0.19)"/>
+<use xlink:href="#leaves3" fill="#97a847" transform="translate(739.1 140.7) rotate(9) scale(0.46 0.48)"/>
+<use xlink:href="#leaves2" fill="#97a847" transform="translate(743.4 131.1) rotate(-3) scale(0.46 0.48)"/>
+<use xlink:href="#leaves2" fill="#97a847" transform="translate(754.7 125.2) rotate(-13) scale(0.46 0.48)"/>
+<use xlink:href="#leaves2" fill="#97a847" transform="translate(768.7 125.2) rotate(18) scale(0.46 0.48)"/>
+<use xlink:href="#leaves3" fill="#97a847" transform="translate(780.0 131.1) rotate(-6) scale(0.46 0.48)"/>
+<use xlink:href="#leaves4" fill="#276348" transform="translate(755.9 149.4) rotate(13) scale(0.41 0.41)"/>
+<use xlink:href="#leaves0" fill="#276348" transform="translate(774.3 146.8) rotate(19) scale(0.41 0.41)"/>
+<use xlink:href="#leaves0" fill="#276348" transform="translate(753.0 146.2) rotate(-3) scale(0.41 0.41)"/>
+<use xlink:href="#crown0" fill="#18563c" transform="translate(815.9 112.0) rotate(-5) scale(0.42 0.44)"/>
+<use xlink:href="#crown2" fill="#18563c" transform="translate(804.5 122.9) rotate(15) scale(0.42 0.37)"/>
+<use xlink:href="#crown3" fill="#18563c" transform="translate(781.5 122.9) rotate(5) scale(0.42 0.46)"/>
+<use xlink:href="#crown0" fill="#18563c" transform="translate(770.1 112.0) rotate(-2) scale(0.42 0.40)"/>
+<use xlink:href="#crown4" fill="#18563c" transform="translate(781.5 101.1) rotate(23) scale(0.42 0.41)"/>
+<use xlink:href="#crown4" fill="#18563c" transform="translate(804.5 101.1) rotate(-22) scale(0.42 0.39)"/>
+<use xlink:href="#crown4" fill="#18563c" transform="translate(815.9 112.0) rotate(17) scale(0.42 0.43)"/>
+<use xlink:href="#crown1" fill="#18563c" transform="translate(793.0 109.6) rotate(0) scale(0.79 0.71)"/>
+<use xlink:href="#crown0" fill="#749238" transform="translate(763.0 108.0) rotate(5) scale(0.32 0.29)"/>
+<use xlink:href="#crown4" fill="#749238" transform="translate(766.2 100.5) rotate(-5) scale(0.32 0.29)"/>
+<use xlink:href="#crown3" fill="#749238" transform="translate(774.8 95.1) rotate(-10) scale(0.32 0.20)"/>
+<use xlink:href="#crown4" fill="#749238" transform="translate(786.7 93.0) rotate(-22) scale(0.32 0.26)"/>
+<use xlink:href="#crown3" fill="#749238" transform="translate(798.5 95.1) rotate(-20) scale(0.32 0.32)"/>
+<use xlink:href="#crown4" fill="#749238" transform="translate(807.2 100.5) rotate(-17) scale(0.32 0.22)"/>
+<use xlink:href="#leaves0" fill="#eeb946" transform="translate(759.0 108.8) rotate(2) scale(0.63 0.66)"/>
+<use xlink:href="#leaves4" fill="#eeb946" transform="translate(764.9 95.8) rotate(-23) scale(0.63 0.66)"/>
+<use xlink:href="#leaves1" fill="#eeb946" transform="translate(780.3 87.8) rotate(5) scale(0.63 0.66)"/>
+<use xlink:href="#leaves0" fill="#eeb946" transform="translate(799.4 87.8) rotate(6) scale(0.63 0.66)"/>
+<use xlink:href="#leaves2" fill="#eeb946" transform="translate(814.8 95.8) rotate(18) scale(0.63 0.66)"/>
+<use xlink:href="#leaves1" fill="#749238" transform="translate(788.1 114.9) rotate(0) scale(0.55 0.55)"/>
+<use xlink:href="#leaves1" fill="#749238" transform="translate(810.5 129.3) rotate(-11) scale(0.55 0.55)"/>
+<use xlink:href="#leaves2" fill="#749238" transform="translate(775.9 118.2) rotate(-12) scale(0.55 0.55)"/>
+<use xlink:href="#crown2" fill="#0a3832" transform="translate(860.6 141.0) rotate(17) scale(0.45 0.48)"/>
+<use xlink:href="#crown4" fill="#0a3832" transform="translate(848.3 152.8) rotate(15) scale(0.45 0.59)"/>
+<use xlink:href="#crown2" fill="#0a3832" transform="translate(823.7 152.8) rotate(6) scale(0.45 0.41)"/>
+<use xlink:href="#crown1" fill="#0a3832" transform="translate(811.4 141.0) rotate(6) scale(0.45 0.57)"/>
+<use xlink:href="#crown2" fill="#0a3832" transform="translate(823.7 129.2) rotate(-12) scale(0.45 0.46)"/>
+<use xlink:href="#crown0" fill="#0a3832" transform="translate(848.3 129.2) rotate(-18) scale(0.45 0.57)"/>
+<use xlink:href="#crown4" fill="#0a3832" transform="translate(860.6 141.0) rotate(-21) scale(0.45 0.55)"/>
+<use xlink:href="#crown1" fill="#0a3832" transform="translate(836.0 138.4) rotate(0) scale(0.85 0.77)"/>
+<use xlink:href="#crown1" fill="#165346" transform="translate(803.7 136.8) rotate(-18) scale(0.35 0.34)"/>
+<use xlink:href="#crown1" fill="#165346" transform="translate(807.1 128.7) rotate(-19) scale(0.35 0.24)"/>
+<use xlink:href="#crown3" fill="#165346" transform="translate(816.5 122.8) rotate(-7) scale(0.35 0.34)"/>
+<use xlink:href="#crown0" fill="#165346" transform="translate(829.2 120.6) rotate(-26) scale(0.35 0.27)"/>
+<use xlink:href="#crown4" fill="#165346" transform="translate(842.0 122.8) rotate(-18) scale(0.35 0.34)"/>
+<use xlink:href="#crown1" fill="#165346" transform="translate(851.3 128.7) rotate(9) scale(0.35 0.30)"/>
+<use xlink:href="#leaves4" fill="#537b45" transform="translate(799.5 137.6) rotate(14) scale(0.68 0.71)"/>
+<use xlink:href="#leaves2" fill="#537b45" transform="translate(805.8 123.6) rotate(6) scale(0.68 0.71)"/>
+<use xlink:href="#leaves4" fill="#537b45" transform="translate(822.4 115.0) rotate(-18) scale(0.68 0.71)"/>
+<use xlink:href="#leaves1" fill="#537b45" transform="translate(842.8 115.0) rotate(-1) scale(0.68 0.71)"/>
+<use xlink:href="#leaves4" fill="#537b45" transform="translate(859.4 123.6) rotate(7) scale(0.68 0.71)"/>
+<use xlink:href="#leaves2" fill="#165346" transform="translate(852.7 150.5) rotate(-10) scale(0.59 0.59)"/>
+<use xlink:href="#leaves1" fill="#165346" transform="translate(808.8 154.4) rotate(19) scale(0.59 0.59)"/>
+<use xlink:href="#leaves1" fill="#165346" transform="translate(819.4 143.8) rotate(17) scale(0.59 0.59)"/>
+<use xlink:href="#crown1" fill="#0c4539" transform="translate(849.1 81.0) rotate(-17) scale(0.48 0.39)"/>
+<use xlink:href="#crown3" fill="#0c4539" transform="translate(836.0 93.5) rotate(-9) scale(0.48 0.64)"/>
+<use xlink:href="#crown0" fill="#0c4539" transform="translate(810.0 93.5) rotate(-20) scale(0.48 0.42)"/>
+<use xlink:href="#crown1" fill="#0c4539" transform="translate(796.9 81.0) rotate(25) scale(0.48 0.50)"/>
+<use xlink:href="#crown4" fill="#0c4539" transform="translate(810.0 68.5) rotate(5) scale(0.48 0.40)"/>
+<use xlink:href="#crown4" fill="#0c4539" transform="translate(836.0 68.5) rotate(-14) scale(0.48 0.41)"/>
+<use xlink:href="#crown0" fill="#0c4539" transform="translate(849.1 81.0) rotate(7) scale(0.48 0.53)"/>
+<use xlink:href="#crown1" fill="#0c4539" transform="translate(823.0 78.3) rotate(0) scale(0.90 0.81)"/>
+<use xlink:href="#crown4" fill="#276348" transform="translate(788.8 76.5) rotate(10) scale(0.37 0.38)"/>
+<use xlink:href="#crown0" fill="#276348" transform="translate(792.4 68.0) rotate(-2) scale(0.37 0.38)"/>
+<use xlink:href="#crown3" fill="#276348" transform="translate(802.3 61.7) rotate(1) scale(0.37 0.34)"/>
+<use xlink:href="#crown1" fill="#276348" transform="translate(815.8 59.4) rotate(-7) scale(0.37 0.32)"/>
+<use xlink:href="#crown4" fill="#276348" transform="translate(829.3 61.7) rotate(-18) scale(0.37 0.33)"/>
+<use xlink:href="#crown3" fill="#276348" transform="translate(839.2 68.0) rotate(-23) scale(0.37 0.33)"/>
+<use xlink:href="#leaves3" fill="#97a847" transform="translate(784.3 77.4) rotate(-6) scale(0.72 0.75)"/>
+<use xlink:href="#leaves4" fill="#97a847" transform="translate(791.0 62.6) rotate(-22) scale(0.72 0.75)"/>
+<use xlink:href="#leaves2" fill="#97a847" transform="translate(808.6 53.4) rotate(-21) scale(0.72 0.75)"/>
+<use xlink:href="#leaves2" fill="#97a847" transform="translate(830.2 53.4) rotate(5) scale(0.72 0.75)"/>
+<use xlink:href="#leaves4" fill="#97a847" transform="translate(847.8 62.6) rotate(18) scale(0.72 0.75)"/>
+<use xlink:href="#leaves3" fill="#276348" transform="translate(811.4 89.1) rotate(4) scale(0.63 0.63)"/>
+<use xlink:href="#leaves2" fill="#276348" transform="translate(817.4 93.1) rotate(1) scale(0.63 0.63)"/>
+<use xlink:href="#leaves1" fill="#276348" transform="translate(820.3 95.5) rotate(-0) scale(0.63 0.63)"/>
+<use xlink:href="#crown3" fill="#18563c" transform="translate(895.2 54.0) rotate(1) scale(0.46 0.51)"/>
+<use xlink:href="#crown0" fill="#18563c" transform="translate(882.6 66.1) rotate(13) scale(0.46 0.44)"/>
+<use xlink:href="#crown4" fill="#18563c" transform="translate(857.4 66.1) rotate(-1) scale(0.46 0.54)"/>
+<use xlink:href="#crown3" fill="#18563c" transform="translate(844.8 54.0) rotate(25) scale(0.46 0.51)"/>
+<use xlink:href="#crown4" fill="#18563c" transform="translate(857.4 41.9) rotate(-0) scale(0.46 0.54)"/>
+<use xlink:href="#crown3" fill="#18563c" transform="translate(882.6 41.9) rotate(-4) scale(0.46 0.49)"/>
+<use xlink:href="#crown3" fill="#18563c" transform="translate(895.2 54.0) rotate(15) scale(0.46 0.58)"/>
+<use xlink:href="#crown1" fill="#18563c" transform="translate(870.0 51.4) rotate(0) scale(0.87 0.78)"/>
+<use xlink:href="#crown3" fill="#749238" transform="translate(836.9 49.7) rotate(-29) scale(0.36 0.38)"/>
+<use xlink:href="#crown0" fill="#749238" transform="translate(840.4 41.4) rotate(-14) scale(0.36 0.36)"/>
+<use xlink:href="#crown1" fill="#749238" transform="translate(850.0 35.3) rotate(-6) scale(0.36 0.31)"/>
+<use xlink:href="#crown4" fill="#749238" transform="translate(863.0 33.1) rotate(5) scale(0.36 0.33)"/>
+<use xlink:href="#crown0" fill="#749238" transform="translate(876.1 35.3) rotate(8) scale(0.36 0.36)"/>
+<use xlink:href="#crown4" fill="#749238" transform="translate(885.6 41.4) rotate(6) scale(0.36 0.39)"/>
+<use xlink:href="#leaves4" fill="#eeb946" transform="translate(832.6 50.5) rotate(2) scale(0.70 0.72)"/>
+<use xlink:href="#leaves2" fill="#eeb946" transform="translate(839.1 36.2) rotate(3) scale(0.70 0.72)"/>
+<use xlink:href="#leaves1" fill="#eeb946" transform="translate(856.0 27.4) rotate(9) scale(0.70 0.72)"/>
+<use xlink:href="#leaves2" fill="#eeb946" transform="translate(877.0 27.4) rotate(1) scale(0.70 0.72)"/>
+<use xlink:href="#leaves4" fill="#eeb946" transform="translate(894.0 36.2) rotate(18) scale(0.70 0.72)"/>
+<use xlink:href="#leaves4" fill="#749238" transform="translate(886.6 62.6) rotate(1) scale(0.61 0.61)"/>
+<use xlink:href="#leaves3" fill="#749238" transform="translate(866.2 62.1) rotate(-8) scale(0.61 0.61)"/>
+<use xlink:href="#leaves2" fill="#749238" transform="translate(887.6 58.9) rotate(5) scale(0.61 0.61)"/>
+<use xlink:href="#crown2" fill="#0a3832" transform="translate(953.7 88.0) rotate(-23) scale(0.56 0.54)"/>
+<use xlink:href="#crown1" fill="#0a3832" transform="translate(938.4 102.7) rotate(6) scale(0.56 0.58)"/>
+<use xlink:href="#crown4" fill="#0a3832" transform="translate(907.6 102.7) rotate(11) scale(0.56 0.59)"/>
+<use xlink:href="#crown1" fill="#0a3832" transform="translate(892.3 88.0) rotate(-20) scale(0.56 0.46)"/>
+<use xlink:href="#crown0" fill="#0a3832" transform="translate(907.6 73.3) rotate(-4) scale(0.56 0.61)"/>
+<use xlink:href="#crown1" fill="#0a3832" transform="translate(938.4 73.3) rotate(22) scale(0.56 0.70)"/>
+<use xlink:href="#crown1" fill="#0a3832" transform="translate(953.7 88.0) rotate(-12) scale(0.56 0.63)"/>
+<use xlink:href="#crown1" fill="#0a3832" transform="translate(923.0 84.8) rotate(0) scale(1.06 0.95)"/>
+<use xlink:href="#crown1" fill="#165346" transform="translate(882.7 82.7) rotate(-20) scale(0.43 0.28)"/>
+<use xlink:href="#crown1" fill="#165346" transform="translate(887.0 72.6) rotate(6) scale(0.43 0.27)"/>
+<use xlink:href="#crown3" fill="#165346" transform="translate(898.6 65.3) rotate(-3) scale(0.43 0.39)"/>
+<use xlink:href="#crown1" fill="#165346" transform="translate(914.5 62.6) rotate(-27) scale(0.43 0.36)"/>
+<use xlink:href="#crown1" fill="#165346" transform="translate(930.4 65.3) rotate(-19) scale(0.43 0.30)"/>
+<use xlink:href="#crown1" fill="#165346" transform="translate(942.1 72.6) rotate(3) scale(0.43 0.27)"/>
+<use xlink:href="#leaves2" fill="#537b45" transform="translate(877.4 83.8) rotate(12) scale(0.85 0.88)"/>
+<use xlink:href="#leaves2" fill="#537b45" transform="translate(885.3 66.3) rotate(-7) scale(0.85 0.88)"/>
+<use xlink:href="#leaves4" fill="#537b45" transform="translate(906.0 55.5) rotate(-14) scale(0.85 0.88)"/>
+<use xlink:href="#leaves0" fill="#537b45" transform="translate(931.5 55.5) rotate(-13) scale(0.85 0.88)"/>
+<use xlink:href="#leaves1" fill="#537b45" transform="translate(952.2 66.3) rotate(-10) scale(0.85 0.88)"/>
+<use xlink:href="#leaves0" fill="#165346" transform="translate(917.5 105.5) rotate(-3) scale(0.74 0.74)"/>
+<use xlink:href="#leaves2" fill="#165346" transform="translate(924.2 112.8) rotate(14) scale(0.74 0.74)"/>
+<use xlink:href="#leaves2" fill="#165346" transform="translate(954.9 105.3) rotate(10) scale(0.74 0.74)"/>
+<use xlink:href="#crown1" fill="#0c4539" transform="translate(1008.9 28.0) rotate(17) scale(0.71 0.73)"/>
+<use xlink:href="#crown0" fill="#0c4539" transform="translate(989.4 46.6) rotate(-6) scale(0.71 0.95)"/>
+<use xlink:href="#crown0" fill="#0c4539" transform="translate(950.6 46.6) rotate(-24) scale(0.71 0.78)"/>
+<use xlink:href="#crown3" fill="#0c4539" transform="translate(931.1 28.0) rotate(12) scale(0.71 0.60)"/>
+<use xlink:href="#crown2" fill="#0c4539" transform="translate(950.6 9.4) rotate(-1) scale(0.71 0.89)"/>
+<use xlink:href="#crown1" fill="#0c4539" transform="translate(989.4 9.4) rotate(21) scale(0.71 0.65)"/>
+<use xlink:href="#crown2" fill="#0c4539" transform="translate(1008.9 28.0) rotate(-22) scale(0.71 0.88)"/>
+<use xlink:href="#crown1" fill="#0c4539" transform="translate(970.0 24.0) rotate(0) scale(1.34 1.21)"/>
+<use xlink:href="#crown1" fill="#276348" transform="translate(919.1 21.3) rotate(-0) scale(0.55 0.38)"/>
+<use xlink:href="#crown3" fill="#276348" transform="translate(924.5 8.6) rotate(-9) scale(0.55 0.42)"/>
+<use xlink:href="#crown1" fill="#276348" transform="translate(939.2 -0.7) rotate(-8) scale(0.55 0.59)"/>
+<use xlink:href="#crown2" fill="#276348" transform="translate(959.3 -4.2) rotate(-4) scale(0.55 0.57)"/>
+<use xlink:href="#crown0" fill="#276348" transform="translate(979.4 -0.7) rotate(4) scale(0.55 0.43)"/>
+<use xlink:href="#crown1" fill="#276348" transform="translate(994.1 8.6) rotate(-0) scale(0.55 0.57)"/>
+<use xlink:href="#leaves2" fill="#97a847" transform="translate(912.4 22.6) rotate(18) scale(1.07 1.11)"/>
+<use xlink:href="#leaves0" fill="#97a847" transform="translate(922.4 0.6) rotate(7) scale(1.07 1.11)"/>
+<use xlink:href="#leaves2" fill="#97a847" transform="translate(948.5 -13.0) rotate(18) scale(1.07 1.11)"/>
+<use xlink:href="#leaves1" fill="#97a847" transform="translate(980.8 -13.0) rotate(-2) scale(1.07 1.11)"/>
+<use xlink:href="#leaves1" fill="#97a847" transform="translate(1006.9 0.6) rotate(-14) scale(1.07 1.11)"/>
+<use xlink:href="#leaves1" fill="#276348" transform="translate(930.8 48.9) rotate(-12) scale(0.94 0.94)"/>
+<use xlink:href="#leaves2" fill="#276348" transform="translate(937.2 56.0) rotate(4) scale(0.94 0.94)"/>
+<use xlink:href="#leaves3" fill="#276348" transform="translate(966.0 34.4) rotate(2) scale(0.94 0.94)"/>
+<use xlink:href="#crown0" fill="#0c4539" transform="translate(937.5 11.0) rotate(-4) scale(0.50 0.62)"/>
+<use xlink:href="#crown2" fill="#0c4539" transform="translate(923.8 24.2) rotate(24) scale(0.50 0.68)"/>
+<use xlink:href="#crown0" fill="#0c4539" transform="translate(896.2 24.2) rotate(-17) scale(0.50 0.64)"/>
+<use xlink:href="#crown2" fill="#0c4539" transform="translate(882.5 11.0) rotate(-2) scale(0.50 0.63)"/>
+<use xlink:href="#crown1" fill="#0c4539" transform="translate(896.2 -2.2) rotate(2) scale(0.50 0.57)"/>
+<use xlink:href="#crown2" fill="#0c4539" transform="translate(923.8 -2.2) rotate(2) scale(0.50 0.40)"/>
+<use xlink:href="#crown2" fill="#0c4539" transform="translate(937.5 11.0) rotate(-17) scale(0.50 0.42)"/>
+<use xlink:href="#crown1" fill="#0c4539" transform="translate(910.0 8.2) rotate(0) scale(0.95 0.85)"/>
+<use xlink:href="#crown1" fill="#276348" transform="translate(873.9 6.3) rotate(-6) scale(0.39 0.30)"/>
+<use xlink:href="#crown1" fill="#276348" transform="translate(877.7 -2.8) rotate(9) scale(0.39 0.26)"/>
+<use xlink:href="#crown1" fill="#276348" transform="translate(888.1 -9.4) rotate(-26) scale(0.39 0.39)"/>
+<use xlink:href="#crown2" fill="#276348" transform="translate(902.4 -11.8) rotate(-6) scale(0.39 0.37)"/>
+<use xlink:href="#crown0" fill="#276348" transform="translate(916.6 -9.4) rotate(0) scale(0.39 0.26)"/>
+<use xlink:href="#crown2" fill="#276348" transform="translate(927.1 -2.8) rotate(-27) scale(0.39 0.32)"/>
+<use xlink:href="#leaves2" fill="#97a847" transform="translate(869.2 7.2) rotate(17) scale(0.76 0.79)"/>
+<use xlink:href="#leaves0" fill="#97a847" transform="translate(876.2 -8.4) rotate(-22) scale(0.76 0.79)"/>
+<use xlink:href="#leaves0" fill="#97a847" transform="translate(894.8 -18.1) rotate(-25) scale(0.76 0.79)"/>
+<use xlink:href="#leaves4" fill="#97a847" transform="translate(917.6 -18.1) rotate(16) scale(0.76 0.79)"/>
+<use xlink:href="#leaves1" fill="#97a847" transform="translate(936.2 -8.4) rotate(-20) scale(0.76 0.79)"/>
+<use xlink:href="#leaves4" fill="#276348" transform="translate(881.5 28.4) rotate(-10) scale(0.66 0.66)"/>
+<use xlink:href="#leaves3" fill="#276348" transform="translate(879.0 16.1) rotate(-3) scale(0.66 0.66)"/>
+<use xlink:href="#leaves0" fill="#276348" transform="translate(917.4 32.1) rotate(-2) scale(0.66 0.66)"/>
+<use xlink:href="#crown2" fill="#0a3832" transform="translate(1107.5 2.0) rotate(-17) scale(0.80 0.99)"/>
+<use xlink:href="#crown2" fill="#0a3832" transform="translate(1085.8 22.8) rotate(3) scale(0.80 0.87)"/>
+<use xlink:href="#crown2" fill="#0a3832" transform="translate(1042.2 22.8) rotate(-0) scale(0.80 0.99)"/>
+<use xlink:href="#crown1" fill="#0a3832" transform="translate(1020.5 2.0) rotate(-1) scale(0.80 0.76)"/>
+<use xlink:href="#crown2" fill="#0a3832" transform="translate(1042.2 -18.8) rotate(14) scale(0.80 0.99)"/>
+<use xlink:href="#crown1" fill="#0a3832" transform="translate(1085.8 -18.8) rotate(-9) scale(0.80 0.65)"/>
+<use xlink:href="#crown3" fill="#0a3832" transform="translate(1107.5 2.0) rotate(19) scale(0.80 0.83)"/>
+<use xlink:href="#crown1" fill="#0a3832" transform="translate(1064.0 -2.5) rotate(0) scale(1.50 1.35)"/>
+<use xlink:href="#crown0" fill="#165346" transform="translate(1007.0 -5.5) rotate(2) scale(0.61 0.59)"/>
+<use xlink:href="#crown4" fill="#165346" transform="translate(1013.0 -19.7) rotate(-16) scale(0.61 0.54)"/>
+<use xlink:href="#crown1" fill="#165346" transform="translate(1029.5 -30.2) rotate(4) scale(0.61 0.42)"/>
+<use xlink:href="#crown2" fill="#165346" transform="translate(1052.0 -34.0) rotate(-2) scale(0.61 0.67)"/>
+<use xlink:href="#crown4" fill="#165346" transform="translate(1074.5 -30.2) rotate(5) scale(0.61 0.41)"/>
+<use xlink:href="#crown1" fill="#165346" transform="translate(1091.0 -19.7) rotate(-6) scale(0.61 0.60)"/>
+<use xlink:href="#leaves4" fill="#537b45" transform="translate(999.5 -4.0) rotate(19) scale(1.20 1.24)"/>
+<use xlink:href="#leaves3" fill="#537b45" transform="translate(1010.7 -28.7) rotate(-12) scale(1.20 1.24)"/>
+<use xlink:href="#leaves0" fill="#537b45" transform="translate(1039.9 -43.9) rotate(-1) scale(1.20 1.24)"/>
+<use xlink:href="#leaves2" fill="#537b45" transform="translate(1076.1 -43.9) rotate(11) scale(1.20 1.24)"/>
+<use xlink:href="#leaves1" fill="#537b45" transform="translate(1105.3 -28.7) rotate(-9) scale(1.20 1.24)"/>
+<use xlink:href="#leaves2" fill="#165346" transform="translate(1097.7 10.9) rotate(-0) scale(1.05 1.05)"/>
+<use xlink:href="#leaves2" fill="#165346" transform="translate(1028.5 16.5) rotate(6) scale(1.05 1.05)"/>
+<use xlink:href="#leaves4" fill="#165346" transform="translate(1048.9 21.0) rotate(-0) scale(1.05 1.05)"/>
+<use xlink:href="#crown3" fill="#0c4539" transform="translate(1204.6 50.0) rotate(10) scale(0.74 0.69)"/>
+<use xlink:href="#crown3" fill="#0c4539" transform="translate(1184.3 69.4) rotate(-17) scale(0.74 0.68)"/>
+<use xlink:href="#crown3" fill="#0c4539" transform="translate(1143.7 69.4) rotate(12) scale(0.74 0.71)"/>
+<use xlink:href="#crown1" fill="#0c4539" transform="translate(1123.4 50.0) rotate(-2) scale(0.74 0.82)"/>
+<use xlink:href="#crown2" fill="#0c4539" transform="translate(1143.7 30.6) rotate(23) scale(0.74 0.79)"/>
+<use xlink:href="#crown3" fill="#0c4539" transform="translate(1184.3 30.6) rotate(-21) scale(0.74 0.59)"/>
+<use xlink:href="#crown4" fill="#0c4539" transform="translate(1204.6 50.0) rotate(-1) scale(0.74 0.72)"/>
+<use xlink:href="#crown1" fill="#0c4539" transform="translate(1164.0 45.8) rotate(0) scale(1.40 1.26)"/>
+<use xlink:href="#crown3" fill="#276348" transform="translate(1110.8 43.0) rotate(9) scale(0.57 0.53)"/>
+<use xlink:href="#crown0" fill="#276348" transform="translate(1116.4 29.7) rotate(-11) scale(0.57 0.35)"/>
+<use xlink:href="#crown0" fill="#276348" transform="translate(1131.8 20.0) rotate(4) scale(0.57 0.52)"/>
+<use xlink:href="#crown2" fill="#276348" transform="translate(1152.8 16.4) rotate(-26) scale(0.57 0.54)"/>
+<use xlink:href="#crown3" fill="#276348" transform="translate(1173.8 20.0) rotate(-28) scale(0.57 0.52)"/>
+<use xlink:href="#crown4" fill="#276348" transform="translate(1189.2 29.7) rotate(-4) scale(0.57 0.62)"/>
+<use xlink:href="#leaves2" fill="#97a847" transform="translate(1103.8 44.4) rotate(-2) scale(1.12 1.16)"/>
+<use xlink:href="#leaves2" fill="#97a847" transform="translate(1114.2 21.4) rotate(-14) scale(1.12 1.16)"/>
+<use xlink:href="#leaves2" fill="#97a847" transform="translate(1141.5 7.1) rotate(-21) scale(1.12 1.16)"/>
+<use xlink:href="#leaves0" fill="#97a847" transform="translate(1175.3 7.1) rotate(-17) scale(1.12 1.16)"/>
+<use xlink:href="#leaves3" fill="#97a847" transform="translate(1202.6 21.4) rotate(14) scale(1.12 1.16)"/>
+<use xlink:href="#leaves0" fill="#276348" transform="translate(1127.7 71.9) rotate(16) scale(0.98 0.98)"/>
+<use xlink:href="#leaves2" fill="#276348" transform="translate(1151.2 74.2) rotate(-0) scale(0.98 0.98)"/>
+<use xlink:href="#leaves4" fill="#276348" transform="translate(1147.1 53.4) rotate(17) scale(0.98 0.98)"/>
+<use xlink:href="#crown4" fill="#0a3832" transform="translate(1079.1 93.0) rotate(-7) scale(0.60 0.49)"/>
+<use xlink:href="#crown0" fill="#0a3832" transform="translate(1062.5 108.8) rotate(-24) scale(0.60 0.72)"/>
+<use xlink:href="#crown4" fill="#0a3832" transform="translate(1029.5 108.8) rotate(-8) scale(0.60 0.71)"/>
+<use xlink:href="#crown2" fill="#0a3832" transform="translate(1012.9 93.0) rotate(-14) scale(0.60 0.74)"/>
+<use xlink:href="#crown3" fill="#0a3832" transform="translate(1029.5 77.2) rotate(-7) scale(0.60 0.60)"/>
+<use xlink:href="#crown0" fill="#0a3832" transform="translate(1062.5 77.2) rotate(-9) scale(0.60 0.79)"/>
+<use xlink:href="#crown3" fill="#0a3832" transform="translate(1079.1 93.0) rotate(-14) scale(0.60 0.60)"/>
+<use xlink:href="#crown1" fill="#0a3832" transform="translate(1046.0 89.6) rotate(0) scale(1.14 1.03)"/>
+<use xlink:href="#crown1" fill="#165346" transform="translate(1002.7 87.3) rotate(-24) scale(0.47 0.50)"/>
+<use xlink:href="#crown2" fill="#165346" transform="translate(1007.3 76.5) rotate(-3) scale(0.47 0.33)"/>
+<use xlink:href="#crown0" fill="#165346" transform="translate(1019.8 68.5) rotate(2) scale(0.47 0.40)"/>
+<use xlink:href="#crown0" fill="#165346" transform="translate(1036.9 65.6) rotate(2) scale(0.47 0.47)"/>
+<use xlink:href="#crown0" fill="#165346" transform="translate(1054.0 68.5) rotate(-16) scale(0.47 0.35)"/>
+<use xlink:href="#crown0" fill="#165346" transform="translate(1066.5 76.5) rotate(-2) scale(0.47 0.40)"/>
+<use xlink:href="#leaves3" fill="#537b45" transform="translate(997.0 88.4) rotate(7) scale(0.91 0.95)"/>
+<use xlink:href="#leaves2" fill="#537b45" transform="translate(1005.5 69.7) rotate(2) scale(0.91 0.95)"/>
+<use xlink:href="#leaves2" fill="#537b45" transform="translate(1027.7 58.1) rotate(-6) scale(0.91 0.95)"/>
+<use xlink:href="#leaves1" fill="#537b45" transform="translate(1055.2 58.1) rotate(15) scale(0.91 0.95)"/>
+<use xlink:href="#leaves0" fill="#537b45" transform="translate(1077.4 69.7) rotate(-21) scale(0.91 0.95)"/>
+<use xlink:href="#leaves2" fill="#165346" transform="translate(1067.0 106.7) rotate(19) scale(0.80 0.80)"/>
+<use xlink:href="#leaves0" fill="#165346" transform="translate(1049.3 102.7) rotate(-6) scale(0.80 0.80)"/>
+<use xlink:href="#leaves2" fill="#165346" transform="translate(1016.6 98.7) rotate(-2) scale(0.80 0.80)"/>
+<use xlink:href="#crown1" fill="#0c4539" transform="translate(1094.8 49.0) rotate(24) scale(0.64 0.68)"/>
+<use xlink:href="#crown0" fill="#0c4539" transform="translate(1077.4 65.6) rotate(-17) scale(0.64 0.84)"/>
+<use xlink:href="#crown1" fill="#0c4539" transform="translate(1042.6 65.6) rotate(-15) scale(0.64 0.70)"/>
+<use xlink:href="#crown3" fill="#0c4539" transform="translate(1025.2 49.0) rotate(-14) scale(0.64 0.76)"/>
+<use xlink:href="#crown3" fill="#0c4539" transform="translate(1042.6 32.4) rotate(4) scale(0.64 0.63)"/>
+<use xlink:href="#crown1" fill="#0c4539" transform="translate(1077.4 32.4) rotate(-13) scale(0.64 0.58)"/>
+<use xlink:href="#crown3" fill="#0c4539" transform="translate(1094.8 49.0) rotate(16) scale(0.64 0.51)"/>
+<use xlink:href="#crown1" fill="#0c4539" transform="translate(1060.0 45.4) rotate(0) scale(1.20 1.08)"/>
+<use xlink:href="#crown3" fill="#276348" transform="translate(1014.4 43.0) rotate(-20) scale(0.49 0.45)"/>
+<use xlink:href="#crown2" fill="#276348" transform="translate(1019.2 31.6) rotate(0) scale(0.49 0.33)"/>
+<use xlink:href="#crown4" fill="#276348" transform="translate(1032.4 23.3) rotate(-29) scale(0.49 0.46)"/>
+<use xlink:href="#crown4" fill="#276348" transform="translate(1050.4 20.2) rotate(-20) scale(0.49 0.51)"/>
+<use xlink:href="#crown1" fill="#276348" transform="translate(1068.4 23.3) rotate(-22) scale(0.49 0.32)"/>
+<use xlink:href="#crown4" fill="#276348" transform="translate(1081.6 31.6) rotate(-3) scale(0.49 0.49)"/>
+<use xlink:href="#leaves1" fill="#97a847" transform="translate(1008.4 44.2) rotate(-15) scale(0.96 1.00)"/>
+<use xlink:href="#leaves0" fill="#97a847" transform="translate(1017.3 24.5) rotate(-13) scale(0.96 1.00)"/>
+<use xlink:href="#leaves4" fill="#97a847" transform="translate(1040.7 12.2) rotate(19) scale(0.96 1.00)"/>
+<use xlink:href="#leaves4" fill="#97a847" transform="translate(1069.7 12.2) rotate(-20) scale(0.96 1.00)"/>
+<use xlink:href="#leaves3" fill="#97a847" transform="translate(1093.1 24.5) rotate(-1) scale(0.96 1.00)"/>
+<use xlink:href="#leaves2" fill="#276348" transform="translate(1069.4 57.5) rotate(4) scale(0.84 0.84)"/>
+<use xlink:href="#leaves3" fill="#276348" transform="translate(1020.0 52.6) rotate(-7) scale(0.84 0.84)"/>
+<use xlink:href="#leaves0" fill="#276348" transform="translate(1090.2 73.6) rotate(16) scale(0.84 0.84)"/>
+<use xlink:href="#crown0" fill="#0a3832" transform="translate(1164.9 111.0) rotate(18) scale(0.58 0.45)"/>
+<use xlink:href="#crown1" fill="#0a3832" transform="translate(1149.0 126.2) rotate(1) scale(0.58 0.55)"/>
+<use xlink:href="#crown1" fill="#0a3832" transform="translate(1117.0 126.2) rotate(21) scale(0.58 0.70)"/>
+<use xlink:href="#crown2" fill="#0a3832" transform="translate(1101.1 111.0) rotate(-7) scale(0.58 0.62)"/>
+<use xlink:href="#crown3" fill="#0a3832" transform="translate(1117.0 95.8) rotate(16) scale(0.58 0.76)"/>
+<use xlink:href="#crown1" fill="#0a3832" transform="translate(1149.0 95.8) rotate(15) scale(0.58 0.70)"/>
+<use xlink:href="#crown2" fill="#0a3832" transform="translate(1164.9 111.0) rotate(3) scale(0.58 0.74)"/>
+<use xlink:href="#crown1" fill="#0a3832" transform="translate(1133.0 107.7) rotate(0) scale(1.10 0.99)"/>
+<use xlink:href="#crown0" fill="#165346" transform="translate(1091.2 105.5) rotate(-5) scale(0.45 0.28)"/>
+<use xlink:href="#crown4" fill="#165346" transform="translate(1095.6 95.1) rotate(-9) scale(0.45 0.28)"/>
+<use xlink:href="#crown0" fill="#165346" transform="translate(1107.7 87.4) rotate(-8) scale(0.45 0.38)"/>
+<use xlink:href="#crown4" fill="#165346" transform="translate(1124.2 84.6) rotate(6) scale(0.45 0.37)"/>
+<use xlink:href="#crown1" fill="#165346" transform="translate(1140.7 87.4) rotate(5) scale(0.45 0.29)"/>
+<use xlink:href="#crown4" fill="#165346" transform="translate(1152.8 95.1) rotate(-11) scale(0.45 0.33)"/>
+<use xlink:href="#leaves3" fill="#537b45" transform="translate(1085.7 106.6) rotate(-25) scale(0.88 0.91)"/>
+<use xlink:href="#leaves1" fill="#537b45" transform="translate(1093.9 88.5) rotate(6) scale(0.88 0.91)"/>
+<use xlink:href="#leaves2" fill="#537b45" transform="translate(1115.3 77.3) rotate(4) scale(0.88 0.91)"/>
+<use xlink:href="#leaves4" fill="#537b45" transform="translate(1141.9 77.3) rotate(-18) scale(0.88 0.91)"/>
+<use xlink:href="#leaves3" fill="#537b45" transform="translate(1163.3 88.5) rotate(-16) scale(0.88 0.91)"/>
+<use xlink:href="#leaves1" fill="#165346" transform="translate(1103.7 124.7) rotate(13) scale(0.77 0.77)"/>
+<use xlink:href="#leaves1" fill="#165346" transform="translate(1122.2 124.9) rotate(16) scale(0.77 0.77)"/>
+<use xlink:href="#leaves1" fill="#165346" transform="translate(1108.2 121.6) rotate(-7) scale(0.77 0.77)"/>
+<use xlink:href="#crown0" fill="#0a3832" transform="translate(1226.7 117.0) rotate(-25) scale(0.49 0.48)"/>
+<use xlink:href="#crown4" fill="#0a3832" transform="translate(1213.3 129.7) rotate(-9) scale(0.49 0.54)"/>
+<use xlink:href="#crown3" fill="#0a3832" transform="translate(1186.7 129.7) rotate(2) scale(0.49 0.57)"/>
+<use xlink:href="#crown1" fill="#0a3832" transform="translate(1173.3 117.0) rotate(-25) scale(0.49 0.37)"/>
+<use xlink:href="#crown4" fill="#0a3832" transform="translate(1186.7 104.3) rotate(-15) scale(0.49 0.48)"/>
+<use xlink:href="#crown0" fill="#0a3832" transform="translate(1213.3 104.3) rotate(12) scale(0.49 0.40)"/>
+<use xlink:href="#crown1" fill="#0a3832" transform="translate(1226.7 117.0) rotate(-4) scale(0.49 0.55)"/>
+<use xlink:href="#crown1" fill="#0a3832" transform="translate(1200.0 114.2) rotate(0) scale(0.92 0.83)"/>
+<use xlink:href="#crown3" fill="#165346" transform="translate(1165.0 112.4) rotate(-25) scale(0.38 0.40)"/>
+<use xlink:href="#crown2" fill="#165346" transform="translate(1168.7 103.7) rotate(-11) scale(0.38 0.26)"/>
+<use xlink:href="#crown1" fill="#165346" transform="translate(1178.8 97.3) rotate(-4) scale(0.38 0.24)"/>
+<use xlink:href="#crown2" fill="#165346" transform="translate(1192.6 94.9) rotate(-3) scale(0.38 0.27)"/>
+<use xlink:href="#crown0" fill="#165346" transform="translate(1206.4 97.3) rotate(7) scale(0.38 0.28)"/>
+<use xlink:href="#crown3" fill="#165346" transform="translate(1216.5 103.7) rotate(1) scale(0.38 0.36)"/>
+<use xlink:href="#leaves4" fill="#537b45" transform="translate(1160.4 113.3) rotate(2) scale(0.74 0.76)"/>
+<use xlink:href="#leaves3" fill="#537b45" transform="translate(1167.3 98.2) rotate(17) scale(0.74 0.76)"/>
+<use xlink:href="#leaves1" fill="#537b45" transform="translate(1185.2 88.8) rotate(1) scale(0.74 0.76)"/>
+<use xlink:href="#leaves4" fill="#537b45" transform="translate(1207.4 88.8) rotate(0) scale(0.74 0.76)"/>
+<use xlink:href="#leaves0" fill="#537b45" transform="translate(1225.3 98.2) rotate(-13) scale(0.74 0.76)"/>
+<use xlink:href="#leaves1" fill="#165346" transform="translate(1197.2 127.2) rotate(-11) scale(0.64 0.64)"/>
+<use xlink:href="#leaves3" fill="#165346" transform="translate(1211.4 135.9) rotate(11) scale(0.64 0.64)"/>
+<use xlink:href="#leaves3" fill="#165346" transform="translate(1172.8 122.3) rotate(-10) scale(0.64 0.64)"/>
+<use xlink:href="#crown1" fill="#0c4539" transform="translate(1190.4 155.0) rotate(-3) scale(0.36 0.28)"/>
+<use xlink:href="#crown1" fill="#0c4539" transform="translate(1180.7 164.3) rotate(24) scale(0.36 0.41)"/>
+<use xlink:href="#crown4" fill="#0c4539" transform="translate(1161.3 164.3) rotate(-21) scale(0.36 0.33)"/>
+<use xlink:href="#crown2" fill="#0c4539" transform="translate(1151.6 155.0) rotate(22) scale(0.36 0.33)"/>
+<use xlink:href="#crown3" fill="#0c4539" transform="translate(1161.3 145.7) rotate(20) scale(0.36 0.34)"/>
+<use xlink:href="#crown3" fill="#0c4539" transform="translate(1180.7 145.7) rotate(-23) scale(0.36 0.39)"/>
+<use xlink:href="#crown0" fill="#0c4539" transform="translate(1190.4 155.0) rotate(4) scale(0.36 0.38)"/>
+<use xlink:href="#crown1" fill="#0c4539" transform="translate(1171.0 153.0) rotate(0) scale(0.67 0.60)"/>
+<use xlink:href="#crown4" fill="#276348" transform="translate(1145.5 151.7) rotate(-7) scale(0.27 0.28)"/>
+<use xlink:href="#crown4" fill="#276348" transform="translate(1148.2 145.3) rotate(-13) scale(0.27 0.24)"/>
+<use xlink:href="#crown4" fill="#276348" transform="translate(1155.6 140.6) rotate(5) scale(0.27 0.29)"/>
+<use xlink:href="#crown2" fill="#276348" transform="translate(1165.6 138.9) rotate(-15) scale(0.27 0.28)"/>
+<use xlink:href="#crown2" fill="#276348" transform="translate(1175.7 140.6) rotate(6) scale(0.27 0.29)"/>
+<use xlink:href="#crown1" fill="#276348" transform="translate(1183.0 145.3) rotate(-4) scale(0.27 0.22)"/>
+<use xlink:href="#leaves3" fill="#97a847" transform="translate(1142.2 152.3) rotate(-13) scale(0.54 0.56)"/>
+<use xlink:href="#leaves4" fill="#97a847" transform="translate(1147.2 141.3) rotate(-23) scale(0.54 0.56)"/>
+<use xlink:href="#leaves1" fill="#97a847" transform="translate(1160.2 134.5) rotate(4) scale(0.54 0.56)"/>
+<use xlink:href="#leaves1" fill="#97a847" transform="translate(1176.4 134.5) rotate(13) scale(0.54 0.56)"/>
+<use xlink:href="#leaves3" fill="#97a847" transform="translate(1189.5 141.3) rotate(-15) scale(0.54 0.56)"/>
+<use xlink:href="#leaves1" fill="#276348" transform="translate(1174.6 156.7) rotate(9) scale(0.47 0.47)"/>
+<use xlink:href="#leaves3" fill="#276348" transform="translate(1184.0 168.2) rotate(-5) scale(0.47 0.47)"/>
+<use xlink:href="#leaves1" fill="#276348" transform="translate(1155.6 160.9) rotate(12) scale(0.47 0.47)"/>
+<use xlink:href="#crown2" fill="#0c4539" transform="translate(1120.5 135.0) rotate(11) scale(0.30 0.38)"/>
+<use xlink:href="#crown1" fill="#0c4539" transform="translate(1112.3 142.9) rotate(-15) scale(0.30 0.31)"/>
+<use xlink:href="#crown4" fill="#0c4539" transform="translate(1095.7 142.9) rotate(-3) scale(0.30 0.39)"/>
+<use xlink:href="#crown1" fill="#0c4539" transform="translate(1087.5 135.0) rotate(-25) scale(0.30 0.39)"/>
+<use xlink:href="#crown2" fill="#0c4539" transform="translate(1095.7 127.1) rotate(-4) scale(0.30 0.30)"/>
+<use xlink:href="#crown3" fill="#0c4539" transform="translate(1112.3 127.1) rotate(-7) scale(0.30 0.28)"/>
+<use xlink:href="#crown3" fill="#0c4539" transform="translate(1120.5 135.0) rotate(8) scale(0.30 0.37)"/>
+<use xlink:href="#crown1" fill="#0c4539" transform="translate(1104.0 133.3) rotate(0) scale(0.57 0.51)"/>
+<use xlink:href="#crown2" fill="#276348" transform="translate(1082.3 132.2) rotate(-5) scale(0.23 0.18)"/>
+<use xlink:href="#crown3" fill="#276348" transform="translate(1084.6 126.7) rotate(-10) scale(0.23 0.15)"/>
+<use xlink:href="#crown1" fill="#276348" transform="translate(1090.9 122.8) rotate(-25) scale(0.23 0.22)"/>
+<use xlink:href="#crown4" fill="#276348" transform="translate(1099.4 121.3) rotate(-2) scale(0.23 0.16)"/>
+<use xlink:href="#crown4" fill="#276348" transform="translate(1108.0 122.8) rotate(-20) scale(0.23 0.17)"/>
+<use xlink:href="#crown2" fill="#276348" transform="translate(1114.2 126.7) rotate(8) scale(0.23 0.20)"/>
+<use xlink:href="#leaves1" fill="#97a847" transform="translate(1079.5 132.7) rotate(3) scale(0.46 0.47)"/>
+<use xlink:href="#leaves3" fill="#97a847" transform="translate(1083.7 123.3) rotate(19) scale(0.46 0.47)"/>
+<use xlink:href="#leaves1" fill="#97a847" transform="translate(1094.9 117.5) rotate(-21) scale(0.46 0.47)"/>
+<use xlink:href="#leaves4" fill="#97a847" transform="translate(1108.6 117.5) rotate(-1) scale(0.46 0.47)"/>
+<use xlink:href="#leaves0" fill="#97a847" transform="translate(1119.7 123.3) rotate(-0) scale(0.46 0.47)"/>
+<use xlink:href="#leaves1" fill="#276348" transform="translate(1087.9 144.4) rotate(-10) scale(0.40 0.40)"/>
+<use xlink:href="#leaves3" fill="#276348" transform="translate(1092.1 137.4) rotate(-3) scale(0.40 0.40)"/>
+<use xlink:href="#leaves3" fill="#276348" transform="translate(1105.5 139.2) rotate(-6) scale(0.40 0.40)"/>
+<use xlink:href="#crown2" fill="#0c4539" transform="translate(1020.0 99.0) rotate(-13) scale(0.37 0.28)"/>
+<use xlink:href="#crown2" fill="#0c4539" transform="translate(1010.0 108.6) rotate(-5) scale(0.37 0.39)"/>
+<use xlink:href="#crown2" fill="#0c4539" transform="translate(990.0 108.6) rotate(12) scale(0.37 0.43)"/>
+<use xlink:href="#crown3" fill="#0c4539" transform="translate(980.0 99.0) rotate(-2) scale(0.37 0.47)"/>
+<use xlink:href="#crown0" fill="#0c4539" transform="translate(990.0 89.4) rotate(9) scale(0.37 0.29)"/>
+<use xlink:href="#crown3" fill="#0c4539" transform="translate(1010.0 89.4) rotate(9) scale(0.37 0.47)"/>
+<use xlink:href="#crown4" fill="#0c4539" transform="translate(1020.0 99.0) rotate(-13) scale(0.37 0.35)"/>
+<use xlink:href="#crown1" fill="#0c4539" transform="translate(1000.0 96.9) rotate(0) scale(0.69 0.62)"/>
+<use xlink:href="#crown2" fill="#276348" transform="translate(973.8 95.5) rotate(-21) scale(0.28 0.24)"/>
+<use xlink:href="#crown1" fill="#276348" transform="translate(976.6 89.0) rotate(1) scale(0.28 0.17)"/>
+<use xlink:href="#crown3" fill="#276348" transform="translate(984.1 84.2) rotate(-2) scale(0.28 0.25)"/>
+<use xlink:href="#crown3" fill="#276348" transform="translate(994.5 82.4) rotate(3) scale(0.28 0.26)"/>
+<use xlink:href="#crown4" fill="#276348" transform="translate(1004.8 84.2) rotate(-14) scale(0.28 0.22)"/>
+<use xlink:href="#crown4" fill="#276348" transform="translate(1012.4 89.0) rotate(9) scale(0.28 0.24)"/>
+<use xlink:href="#leaves2" fill="#97a847" transform="translate(970.3 96.2) rotate(-12) scale(0.55 0.57)"/>
+<use xlink:href="#leaves1" fill="#97a847" transform="translate(975.5 84.9) rotate(-5) scale(0.55 0.57)"/>
+<use xlink:href="#leaves3" fill="#97a847" transform="translate(988.9 77.9) rotate(14) scale(0.55 0.57)"/>
+<use xlink:href="#leaves1" fill="#97a847" transform="translate(1005.6 77.9) rotate(18) scale(0.55 0.57)"/>
+<use xlink:href="#leaves3" fill="#97a847" transform="translate(1019.0 84.9) rotate(8) scale(0.55 0.57)"/>
+<use xlink:href="#leaves0" fill="#276348" transform="translate(996.3 103.7) rotate(4) scale(0.48 0.48)"/>
+<use xlink:href="#leaves2" fill="#276348" transform="translate(982.3 109.7) rotate(18) scale(0.48 0.48)"/>
+<use xlink:href="#leaves4" fill="#276348" transform="translate(979.9 105.8) rotate(4) scale(0.48 0.48)"/>
+<use xlink:href="#crown2" fill="#0c4539" transform="translate(981.6 73.0) rotate(10) scale(0.38 0.30)"/>
+<use xlink:href="#crown3" fill="#0c4539" transform="translate(971.3 82.8) rotate(10) scale(0.38 0.36)"/>
+<use xlink:href="#crown4" fill="#0c4539" transform="translate(950.7 82.8) rotate(17) scale(0.38 0.35)"/>
+<use xlink:href="#crown3" fill="#0c4539" transform="translate(940.4 73.0) rotate(17) scale(0.38 0.43)"/>
+<use xlink:href="#crown2" fill="#0c4539" transform="translate(950.7 63.2) rotate(22) scale(0.38 0.49)"/>
+<use xlink:href="#crown3" fill="#0c4539" transform="translate(971.3 63.2) rotate(20) scale(0.38 0.33)"/>
+<use xlink:href="#crown1" fill="#0c4539" transform="translate(981.6 73.0) rotate(2) scale(0.38 0.40)"/>
+<use xlink:href="#crown1" fill="#0c4539" transform="translate(961.0 70.9) rotate(0) scale(0.71 0.64)"/>
+<use xlink:href="#crown4" fill="#276348" transform="translate(934.0 69.5) rotate(-28) scale(0.29 0.18)"/>
+<use xlink:href="#crown2" fill="#276348" transform="translate(936.9 62.7) rotate(6) scale(0.29 0.19)"/>
+<use xlink:href="#crown1" fill="#276348" transform="translate(944.7 57.8) rotate(-13) scale(0.29 0.21)"/>
+<use xlink:href="#crown0" fill="#276348" transform="translate(955.3 56.0) rotate(-28) scale(0.29 0.24)"/>
+<use xlink:href="#crown4" fill="#276348" transform="translate(966.0 57.8) rotate(3) scale(0.29 0.23)"/>
+<use xlink:href="#crown0" fill="#276348" transform="translate(973.8 62.7) rotate(-28) scale(0.29 0.28)"/>
+<use xlink:href="#leaves4" fill="#97a847" transform="translate(930.5 70.2) rotate(-6) scale(0.57 0.59)"/>
+<use xlink:href="#leaves2" fill="#97a847" transform="translate(935.8 58.5) rotate(-20) scale(0.57 0.59)"/>
+<use xlink:href="#leaves3" fill="#97a847" transform="translate(949.6 51.3) rotate(-16) scale(0.57 0.59)"/>
+<use xlink:href="#leaves0" fill="#97a847" transform="translate(966.7 51.3) rotate(-23) scale(0.57 0.59)"/>
+<use xlink:href="#leaves4" fill="#97a847" transform="translate(980.6 58.5) rotate(-1) scale(0.57 0.59)"/>
+<use xlink:href="#leaves2" fill="#276348" transform="translate(946.3 84.4) rotate(15) scale(0.50 0.50)"/>
+<use xlink:href="#leaves4" fill="#276348" transform="translate(969.3 79.6) rotate(6) scale(0.50 0.50)"/>
+<use xlink:href="#leaves1" fill="#276348" transform="translate(963.2 78.8) rotate(2) scale(0.50 0.50)"/>
+<use xlink:href="#crown2" fill="#0c4539" transform="translate(901.5 112.0) rotate(-1) scale(0.43 0.56)"/>
+<use xlink:href="#crown0" fill="#0c4539" transform="translate(889.7 123.2) rotate(-18) scale(0.43 0.39)"/>
+<use xlink:href="#crown0" fill="#0c4539" transform="translate(866.3 123.2) rotate(19) scale(0.43 0.53)"/>
+<use xlink:href="#crown0" fill="#0c4539" transform="translate(854.5 112.0) rotate(-15) scale(0.43 0.41)"/>
+<use xlink:href="#crown1" fill="#0c4539" transform="translate(866.3 100.8) rotate(-14) scale(0.43 0.35)"/>
+<use xlink:href="#crown1" fill="#0c4539" transform="translate(889.7 100.8) rotate(8) scale(0.43 0.38)"/>
+<use xlink:href="#crown1" fill="#0c4539" transform="translate(901.5 112.0) rotate(13) scale(0.43 0.35)"/>
+<use xlink:href="#crown1" fill="#0c4539" transform="translate(878.0 109.6) rotate(0) scale(0.81 0.73)"/>
+<use xlink:href="#crown1" fill="#276348" transform="translate(847.2 108.0) rotate(-23) scale(0.33 0.26)"/>
+<use xlink:href="#crown0" fill="#276348" transform="translate(850.5 100.3) rotate(-23) scale(0.33 0.22)"/>
+<use xlink:href="#crown2" fill="#276348" transform="translate(859.4 94.6) rotate(4) scale(0.33 0.27)"/>
+<use xlink:href="#crown0" fill="#276348" transform="translate(871.5 92.6) rotate(-27) scale(0.33 0.33)"/>
+<use xlink:href="#crown0" fill="#276348" transform="translate(883.7 94.6) rotate(-11) scale(0.33 0.29)"/>
+<use xlink:href="#crown4" fill="#276348" transform="translate(892.6 100.3) rotate(9) scale(0.33 0.35)"/>
+<use xlink:href="#leaves0" fill="#97a847" transform="translate(843.2 108.8) rotate(7) scale(0.65 0.67)"/>
+<use xlink:href="#leaves0" fill="#97a847" transform="translate(849.2 95.4) rotate(-17) scale(0.65 0.67)"/>
+<use xlink:href="#leaves1" fill="#97a847" transform="translate(865.0 87.2) rotate(13) scale(0.65 0.67)"/>
+<use xlink:href="#leaves3" fill="#97a847" transform="translate(884.5 87.2) rotate(13) scale(0.65 0.67)"/>
+<use xlink:href="#leaves4" fill="#97a847" transform="translate(900.3 95.4) rotate(-14) scale(0.65 0.67)"/>
+<use xlink:href="#leaves3" fill="#276348" transform="translate(856.2 128.2) rotate(12) scale(0.57 0.57)"/>
+<use xlink:href="#leaves4" fill="#276348" transform="translate(860.4 129.8) rotate(-8) scale(0.57 0.57)"/>
+<use xlink:href="#leaves2" fill="#276348" transform="translate(866.7 115.9) rotate(-1) scale(0.57 0.57)"/>
+<use xlink:href="#crown2" fill="#18563c" transform="translate(862.9 95.0) rotate(25) scale(0.38 0.34)"/>
+<use xlink:href="#crown2" fill="#18563c" transform="translate(852.4 105.0) rotate(9) scale(0.38 0.46)"/>
+<use xlink:href="#crown0" fill="#18563c" transform="translate(831.6 105.0) rotate(-6) scale(0.38 0.32)"/>
+<use xlink:href="#crown0" fill="#18563c" transform="translate(821.1 95.0) rotate(-3) scale(0.38 0.44)"/>
+<use xlink:href="#crown1" fill="#18563c" transform="translate(831.6 85.0) rotate(16) scale(0.38 0.31)"/>
+<use xlink:href="#crown1" fill="#18563c" transform="translate(852.4 85.0) rotate(-17) scale(0.38 0.48)"/>
+<use xlink:href="#crown1" fill="#18563c" transform="translate(862.9 95.0) rotate(21) scale(0.38 0.39)"/>
+<use xlink:href="#crown1" fill="#18563c" transform="translate(842.0 92.8) rotate(0) scale(0.72 0.65)"/>
+<use xlink:href="#crown3" fill="#749238" transform="translate(814.6 91.4) rotate(-23) scale(0.30 0.28)"/>
+<use xlink:href="#crown3" fill="#749238" transform="translate(817.5 84.6) rotate(9) scale(0.30 0.21)"/>
+<use xlink:href="#crown3" fill="#749238" transform="translate(825.4 79.6) rotate(-11) scale(0.30 0.27)"/>
+<use xlink:href="#crown3" fill="#749238" transform="translate(836.2 77.7) rotate(-4) scale(0.30 0.24)"/>
+<use xlink:href="#crown1" fill="#749238" transform="translate(847.0 79.6) rotate(-8) scale(0.30 0.23)"/>
+<use xlink:href="#crown0" fill="#749238" transform="translate(854.9 84.6) rotate(-2) scale(0.30 0.29)"/>
+<use xlink:href="#leaves4" fill="#eeb946" transform="translate(811.0 92.1) rotate(-14) scale(0.58 0.60)"/>
+<use xlink:href="#leaves4" fill="#eeb946" transform="translate(816.4 80.3) rotate(6) scale(0.58 0.60)"/>
+<use xlink:href="#leaves3" fill="#eeb946" transform="translate(830.4 72.9) rotate(-14) scale(0.58 0.60)"/>
+<use xlink:href="#leaves3" fill="#eeb946" transform="translate(847.8 72.9) rotate(3) scale(0.58 0.60)"/>
+<use xlink:href="#leaves0" fill="#eeb946" transform="translate(861.8 80.3) rotate(2) scale(0.58 0.60)"/>
+<use xlink:href="#leaves1" fill="#749238" transform="translate(831.3 108.0) rotate(-11) scale(0.50 0.50)"/>
+<use xlink:href="#leaves1" fill="#749238" transform="translate(862.4 110.2) rotate(-5) scale(0.50 0.50)"/>
+<use xlink:href="#leaves3" fill="#749238" transform="translate(848.2 102.9) rotate(1) scale(0.50 0.50)"/>
+<use xlink:href="#crown3" fill="#0a3832" transform="translate(919.0 141.0) rotate(-24) scale(0.24 0.21)"/>
+<use xlink:href="#crown0" fill="#0a3832" transform="translate(912.5 147.2) rotate(14) scale(0.24 0.32)"/>
+<use xlink:href="#crown2" fill="#0a3832" transform="translate(899.5 147.2) rotate(-3) scale(0.24 0.23)"/>
+<use xlink:href="#crown2" fill="#0a3832" transform="translate(893.0 141.0) rotate(-15) scale(0.24 0.27)"/>
+<use xlink:href="#crown1" fill="#0a3832" transform="translate(899.5 134.8) rotate(25) scale(0.24 0.32)"/>
+<use xlink:href="#crown3" fill="#0a3832" transform="translate(912.5 134.8) rotate(-17) scale(0.24 0.20)"/>
+<use xlink:href="#crown2" fill="#0a3832" transform="translate(919.0 141.0) rotate(17) scale(0.24 0.25)"/>
+<use xlink:href="#crown1" fill="#0a3832" transform="translate(906.0 139.7) rotate(0) scale(0.45 0.41)"/>
+<use xlink:href="#crown2" fill="#165346" transform="translate(888.9 138.8) rotate(-22) scale(0.18 0.20)"/>
+<use xlink:href="#crown1" fill="#165346" transform="translate(890.7 134.5) rotate(-29) scale(0.18 0.18)"/>
+<use xlink:href="#crown0" fill="#165346" transform="translate(895.6 131.3) rotate(-20) scale(0.18 0.12)"/>
+<use xlink:href="#crown4" fill="#165346" transform="translate(902.4 130.2) rotate(1) scale(0.18 0.19)"/>
+<use xlink:href="#crown2" fill="#165346" transform="translate(909.1 131.3) rotate(-29) scale(0.18 0.17)"/>
+<use xlink:href="#crown4" fill="#165346" transform="translate(914.1 134.5) rotate(-3) scale(0.18 0.12)"/>
+<use xlink:href="#leaves4" fill="#537b45" transform="translate(886.7 139.2) rotate(-13) scale(0.36 0.37)"/>
+<use xlink:href="#leaves0" fill="#537b45" transform="translate(890.0 131.8) rotate(1) scale(0.36 0.37)"/>
+<use xlink:href="#leaves0" fill="#537b45" transform="translate(898.8 127.2) rotate(19) scale(0.36 0.37)"/>
+<use xlink:href="#leaves4" fill="#537b45" transform="translate(909.6 127.2) rotate(17) scale(0.36 0.37)"/>
+<use xlink:href="#leaves3" fill="#537b45" transform="translate(918.4 131.8) rotate(-15) scale(0.36 0.37)"/>
+<use xlink:href="#leaves4" fill="#165346" transform="translate(911.5 148.3) rotate(1) scale(0.32 0.32)"/>
+<use xlink:href="#leaves3" fill="#165346" transform="translate(894.2 144.1) rotate(11) scale(0.32 0.32)"/>
+<use xlink:href="#leaves1" fill="#165346" transform="translate(907.7 145.7) rotate(-3) scale(0.32 0.32)"/>
+<use xlink:href="#crown0" fill="#0c4539" transform="translate(800.7 170.0) rotate(6) scale(0.20 0.26)"/>
+<use xlink:href="#crown0" fill="#0c4539" transform="translate(795.4 175.1) rotate(-9) scale(0.20 0.24)"/>
+<use xlink:href="#crown0" fill="#0c4539" transform="translate(784.6 175.1) rotate(-10) scale(0.20 0.25)"/>
+<use xlink:href="#crown0" fill="#0c4539" transform="translate(779.3 170.0) rotate(10) scale(0.20 0.19)"/>
+<use xlink:href="#crown2" fill="#0c4539" transform="translate(784.6 164.9) rotate(18) scale(0.20 0.20)"/>
+<use xlink:href="#crown3" fill="#0c4539" transform="translate(795.4 164.9) rotate(1) scale(0.20 0.24)"/>
+<use xlink:href="#crown1" fill="#0c4539" transform="translate(800.7 170.0) rotate(11) scale(0.20 0.22)"/>
+<use xlink:href="#crown1" fill="#0c4539" transform="translate(790.0 168.9) rotate(0) scale(0.37 0.33)"/>
+<use xlink:href="#crown1" fill="#276348" transform="translate(775.9 168.2) rotate(-17) scale(0.15 0.09)"/>
+<use xlink:href="#crown1" fill="#276348" transform="translate(777.4 164.6) rotate(-24) scale(0.15 0.13)"/>
+<use xlink:href="#crown0" fill="#276348" transform="translate(781.5 162.1) rotate(-28) scale(0.15 0.09)"/>
+<use xlink:href="#crown1" fill="#276348" transform="translate(787.0 161.1) rotate(-23) scale(0.15 0.12)"/>
+<use xlink:href="#crown0" fill="#276348" transform="translate(792.6 162.1) rotate(-6) scale(0.15 0.11)"/>
+<use xlink:href="#crown4" fill="#276348" transform="translate(796.7 164.6) rotate(5) scale(0.15 0.15)"/>
+<use xlink:href="#leaves2" fill="#97a847" transform="translate(774.1 168.5) rotate(-15) scale(0.30 0.31)"/>
+<use xlink:href="#leaves4" fill="#97a847" transform="translate(776.8 162.4) rotate(17) scale(0.30 0.31)"/>
+<use xlink:href="#leaves3" fill="#97a847" transform="translate(784.1 158.7) rotate(-1) scale(0.30 0.31)"/>
+<use xlink:href="#leaves2" fill="#97a847" transform="translate(793.0 158.7) rotate(0) scale(0.30 0.31)"/>
+<use xlink:href="#leaves4" fill="#97a847" transform="translate(800.2 162.4) rotate(-14) scale(0.30 0.31)"/>
+<use xlink:href="#leaves4" fill="#276348" transform="translate(786.6 173.8) rotate(-5) scale(0.26 0.26)"/>
+<use xlink:href="#leaves2" fill="#276348" transform="translate(798.1 172.1) rotate(-4) scale(0.26 0.26)"/>
+<use xlink:href="#leaves2" fill="#276348" transform="translate(789.4 175.6) rotate(17) scale(0.26 0.26)"/>
+<use xlink:href="#crown3" fill="#0c4539" transform="translate(885.0 176.0) rotate(16) scale(0.16 0.18)"/>
+<use xlink:href="#crown0" fill="#0c4539" transform="translate(880.5 180.3) rotate(22) scale(0.16 0.19)"/>
+<use xlink:href="#crown4" fill="#0c4539" transform="translate(871.5 180.3) rotate(9) scale(0.16 0.18)"/>
+<use xlink:href="#crown3" fill="#0c4539" transform="translate(867.0 176.0) rotate(-11) scale(0.16 0.16)"/>
+<use xlink:href="#crown1" fill="#0c4539" transform="translate(871.5 171.7) rotate(-8) scale(0.16 0.14)"/>
+<use xlink:href="#crown4" fill="#0c4539" transform="translate(880.5 171.7) rotate(-17) scale(0.16 0.22)"/>
+<use xlink:href="#crown2" fill="#0c4539" transform="translate(885.0 176.0) rotate(-16) scale(0.16 0.14)"/>
+<use xlink:href="#crown1" fill="#0c4539" transform="translate(876.0 175.1) rotate(0) scale(0.31 0.28)"/>
+<use xlink:href="#crown1" fill="#276348" transform="translate(864.2 174.4) rotate(-16) scale(0.13 0.09)"/>
+<use xlink:href="#crown3" fill="#276348" transform="translate(865.5 171.5) rotate(6) scale(0.13 0.10)"/>
+<use xlink:href="#crown4" fill="#276348" transform="translate(868.9 169.3) rotate(-24) scale(0.13 0.10)"/>
+<use xlink:href="#crown0" fill="#276348" transform="translate(873.5 168.6) rotate(1) scale(0.13 0.08)"/>
+<use xlink:href="#crown2" fill="#276348" transform="translate(878.2 169.3) rotate(4) scale(0.13 0.10)"/>
+<use xlink:href="#crown2" fill="#276348" transform="translate(881.6 171.5) rotate(-17) scale(0.13 0.08)"/>
+<use xlink:href="#leaves1" fill="#97a847" transform="translate(862.7 174.8) rotate(-13) scale(0.25 0.26)"/>
+<use xlink:href="#leaves2" fill="#97a847" transform="translate(865.0 169.7) rotate(-3) scale(0.25 0.26)"/>
+<use xlink:href="#leaves2" fill="#97a847" transform="translate(871.0 166.5) rotate(-11) scale(0.25 0.26)"/>
+<use xlink:href="#leaves4" fill="#97a847" transform="translate(878.5 166.5) rotate(10) scale(0.25 0.26)"/>
+<use xlink:href="#leaves4" fill="#97a847" transform="translate(884.5 169.7) rotate(-4) scale(0.25 0.26)"/>
+<use xlink:href="#leaves4" fill="#276348" transform="translate(876.6 181.0) rotate(-4) scale(0.22 0.22)"/>
+<use xlink:href="#leaves0" fill="#276348" transform="translate(866.1 180.4) rotate(14) scale(0.22 0.22)"/>
+<use xlink:href="#leaves4" fill="#276348" transform="translate(868.7 180.0) rotate(14) scale(0.22 0.22)"/>
+<use xlink:href="#crown1" fill="#0c4539" transform="translate(848.4 208.0) rotate(1) scale(0.15 0.13)"/>
+<use xlink:href="#crown2" fill="#0c4539" transform="translate(844.2 212.0) rotate(-5) scale(0.15 0.20)"/>
+<use xlink:href="#crown1" fill="#0c4539" transform="translate(835.8 212.0) rotate(-12) scale(0.15 0.20)"/>
+<use xlink:href="#crown1" fill="#0c4539" transform="translate(831.6 208.0) rotate(-6) scale(0.15 0.15)"/>
+<use xlink:href="#crown0" fill="#0c4539" transform="translate(835.8 204.0) rotate(2) scale(0.15 0.20)"/>
+<use xlink:href="#crown4" fill="#0c4539" transform="translate(844.2 204.0) rotate(-20) scale(0.15 0.18)"/>
+<use xlink:href="#crown3" fill="#0c4539" transform="translate(848.4 208.0) rotate(3) scale(0.15 0.15)"/>
+<use xlink:href="#crown1" fill="#0c4539" transform="translate(840.0 207.1) rotate(0) scale(0.29 0.26)"/>
+<use xlink:href="#crown4" fill="#276348" transform="translate(829.0 206.6) rotate(2) scale(0.12 0.10)"/>
+<use xlink:href="#crown2" fill="#276348" transform="translate(830.1 203.8) rotate(-23) scale(0.12 0.08)"/>
+<use xlink:href="#crown2" fill="#276348" transform="translate(833.3 201.8) rotate(-1) scale(0.12 0.11)"/>
+<use xlink:href="#crown4" fill="#276348" transform="translate(837.7 201.0) rotate(-21) scale(0.12 0.11)"/>
+<use xlink:href="#crown0" fill="#276348" transform="translate(842.0 201.8) rotate(-1) scale(0.12 0.08)"/>
+<use xlink:href="#crown2" fill="#276348" transform="translate(845.2 203.8) rotate(-19) scale(0.12 0.09)"/>
+<use xlink:href="#leaves1" fill="#97a847" transform="translate(827.5 206.8) rotate(6) scale(0.23 0.24)"/>
+<use xlink:href="#leaves3" fill="#97a847" transform="translate(829.7 202.1) rotate(4) scale(0.23 0.24)"/>
+<use xlink:href="#leaves3" fill="#97a847" transform="translate(835.3 199.1) rotate(18) scale(0.23 0.24)"/>
+<use xlink:href="#leaves2" fill="#97a847" transform="translate(842.3 199.1) rotate(-11) scale(0.23 0.24)"/>
+<use xlink:href="#leaves1" fill="#97a847" transform="translate(848.0 202.1) rotate(1) scale(0.23 0.24)"/>
+<use xlink:href="#leaves0" fill="#276348" transform="translate(845.6 209.6) rotate(19) scale(0.20 0.20)"/>
+<use xlink:href="#leaves0" fill="#276348" transform="translate(832.9 210.8) rotate(11) scale(0.20 0.20)"/>
+<use xlink:href="#leaves3" fill="#276348" transform="translate(846.5 214.2) rotate(2) scale(0.20 0.20)"/>
+<use xlink:href="#crown1" fill="#0c4539" transform="translate(778.4 187.0) rotate(13) scale(0.19 0.15)"/>
+<use xlink:href="#crown4" fill="#0c4539" transform="translate(773.2 192.0) rotate(1) scale(0.19 0.20)"/>
+<use xlink:href="#crown1" fill="#0c4539" transform="translate(762.8 192.0) rotate(23) scale(0.19 0.17)"/>
+<use xlink:href="#crown1" fill="#0c4539" transform="translate(757.6 187.0) rotate(8) scale(0.19 0.22)"/>
+<use xlink:href="#crown1" fill="#0c4539" transform="translate(762.8 182.0) rotate(-18) scale(0.19 0.26)"/>
+<use xlink:href="#crown0" fill="#0c4539" transform="translate(773.2 182.0) rotate(19) scale(0.19 0.25)"/>
+<use xlink:href="#crown1" fill="#0c4539" transform="translate(778.4 187.0) rotate(6) scale(0.19 0.25)"/>
+<use xlink:href="#crown1" fill="#0c4539" transform="translate(768.0 185.9) rotate(0) scale(0.36 0.32)"/>
+<use xlink:href="#crown2" fill="#276348" transform="translate(754.3 185.2) rotate(8) scale(0.15 0.14)"/>
+<use xlink:href="#crown3" fill="#276348" transform="translate(755.8 181.8) rotate(-22) scale(0.15 0.14)"/>
+<use xlink:href="#crown2" fill="#276348" transform="translate(759.7 179.3) rotate(-19) scale(0.15 0.11)"/>
+<use xlink:href="#crown0" fill="#276348" transform="translate(765.1 178.4) rotate(-10) scale(0.15 0.15)"/>
+<use xlink:href="#crown2" fill="#276348" transform="translate(770.5 179.3) rotate(8) scale(0.15 0.14)"/>
+<use xlink:href="#crown1" fill="#276348" transform="translate(774.5 181.8) rotate(3) scale(0.15 0.12)"/>
+<use xlink:href="#leaves1" fill="#97a847" transform="translate(752.5 185.6) rotate(-23) scale(0.29 0.30)"/>
+<use xlink:href="#leaves3" fill="#97a847" transform="translate(755.2 179.6) rotate(7) scale(0.29 0.30)"/>
+<use xlink:href="#leaves2" fill="#97a847" transform="translate(762.2 176.0) rotate(-22) scale(0.29 0.30)"/>
+<use xlink:href="#leaves4" fill="#97a847" transform="translate(770.9 176.0) rotate(-2) scale(0.29 0.30)"/>
+<use xlink:href="#leaves4" fill="#97a847" transform="translate(777.9 179.6) rotate(-21) scale(0.29 0.30)"/>
+<use xlink:href="#leaves1" fill="#276348" transform="translate(769.2 194.5) rotate(10) scale(0.25 0.25)"/>
+<use xlink:href="#leaves2" fill="#276348" transform="translate(759.8 189.2) rotate(4) scale(0.25 0.25)"/>
+<use xlink:href="#leaves2" fill="#276348" transform="translate(768.8 194.8) rotate(10) scale(0.25 0.25)"/>
+<use xlink:href="#crown2" fill="#0a3832" transform="translate(1152.2 183.0) rotate(17) scale(0.22 0.23)"/>
+<use xlink:href="#crown4" fill="#0a3832" transform="translate(1146.1 188.8) rotate(-4) scale(0.22 0.23)"/>
+<use xlink:href="#crown3" fill="#0a3832" transform="translate(1133.9 188.8) rotate(-3) scale(0.22 0.19)"/>
+<use xlink:href="#crown0" fill="#0a3832" transform="translate(1127.8 183.0) rotate(-22) scale(0.22 0.24)"/>
+<use xlink:href="#crown2" fill="#0a3832" transform="translate(1133.9 177.2) rotate(-24) scale(0.22 0.24)"/>
+<use xlink:href="#crown3" fill="#0a3832" transform="translate(1146.1 177.2) rotate(-16) scale(0.22 0.26)"/>
+<use xlink:href="#crown4" fill="#0a3832" transform="translate(1152.2 183.0) rotate(-1) scale(0.22 0.19)"/>
+<use xlink:href="#crown1" fill="#0a3832" transform="translate(1140.0 181.7) rotate(0) scale(0.42 0.38)"/>
+<use xlink:href="#crown1" fill="#165346" transform="translate(1124.0 180.9) rotate(-4) scale(0.17 0.12)"/>
+<use xlink:href="#crown2" fill="#165346" transform="translate(1125.7 176.9) rotate(7) scale(0.17 0.14)"/>
+<use xlink:href="#crown1" fill="#165346" transform="translate(1130.3 174.0) rotate(-23) scale(0.17 0.15)"/>
+<use xlink:href="#crown1" fill="#165346" transform="translate(1136.6 172.9) rotate(-12) scale(0.17 0.11)"/>
+<use xlink:href="#crown2" fill="#165346" transform="translate(1142.9 174.0) rotate(-5) scale(0.17 0.11)"/>
+<use xlink:href="#crown0" fill="#165346" transform="translate(1147.6 176.9) rotate(-14) scale(0.17 0.18)"/>
+<use xlink:href="#leaves0" fill="#537b45" transform="translate(1121.9 181.3) rotate(4) scale(0.34 0.35)"/>
+<use xlink:href="#leaves1" fill="#537b45" transform="translate(1125.1 174.4) rotate(-15) scale(0.34 0.35)"/>
+<use xlink:href="#leaves2" fill="#537b45" transform="translate(1133.3 170.1) rotate(-10) scale(0.34 0.35)"/>
+<use xlink:href="#leaves1" fill="#537b45" transform="translate(1143.4 170.1) rotate(-14) scale(0.34 0.35)"/>
+<use xlink:href="#leaves2" fill="#537b45" transform="translate(1151.6 174.4) rotate(6) scale(0.34 0.35)"/>
+<use xlink:href="#leaves0" fill="#165346" transform="translate(1126.0 187.0) rotate(-11) scale(0.29 0.29)"/>
+<use xlink:href="#leaves1" fill="#165346" transform="translate(1133.8 187.9) rotate(20) scale(0.29 0.29)"/>
+<use xlink:href="#leaves1" fill="#165346" transform="translate(1129.0 185.0) rotate(12) scale(0.29 0.29)"/>
+<use xlink:href="#crown1" fill="#0c4539" transform="translate(1208.2 178.0) rotate(21) scale(0.26 0.29)"/>
+<use xlink:href="#crown1" fill="#0c4539" transform="translate(1201.1 184.8) rotate(12) scale(0.26 0.23)"/>
+<use xlink:href="#crown1" fill="#0c4539" transform="translate(1186.9 184.8) rotate(18) scale(0.26 0.29)"/>
+<use xlink:href="#crown2" fill="#0c4539" transform="translate(1179.8 178.0) rotate(22) scale(0.26 0.27)"/>
+<use xlink:href="#crown0" fill="#0c4539" transform="translate(1186.9 171.2) rotate(10) scale(0.26 0.25)"/>
+<use xlink:href="#crown3" fill="#0c4539" transform="translate(1201.1 171.2) rotate(23) scale(0.26 0.22)"/>
+<use xlink:href="#crown2" fill="#0c4539" transform="translate(1208.2 178.0) rotate(11) scale(0.26 0.26)"/>
+<use xlink:href="#crown1" fill="#0c4539" transform="translate(1194.0 176.5) rotate(0) scale(0.49 0.44)"/>
+<use xlink:href="#crown0" fill="#276348" transform="translate(1175.4 175.6) rotate(-14) scale(0.20 0.12)"/>
+<use xlink:href="#crown4" fill="#276348" transform="translate(1177.3 170.9) rotate(-10) scale(0.20 0.16)"/>
+<use xlink:href="#crown1" fill="#276348" transform="translate(1182.7 167.5) rotate(-5) scale(0.20 0.20)"/>
+<use xlink:href="#crown3" fill="#276348" transform="translate(1190.1 166.2) rotate(-18) scale(0.20 0.12)"/>
+<use xlink:href="#crown2" fill="#276348" transform="translate(1197.4 167.5) rotate(5) scale(0.20 0.18)"/>
+<use xlink:href="#crown4" fill="#276348" transform="translate(1202.8 170.9) rotate(-22) scale(0.20 0.15)"/>
+<use xlink:href="#leaves4" fill="#97a847" transform="translate(1172.9 176.0) rotate(-12) scale(0.39 0.41)"/>
+<use xlink:href="#leaves2" fill="#97a847" transform="translate(1176.6 168.0) rotate(18) scale(0.39 0.41)"/>
+<use xlink:href="#leaves0" fill="#97a847" transform="translate(1186.1 163.0) rotate(3) scale(0.39 0.41)"/>
+<use xlink:href="#leaves0" fill="#97a847" transform="translate(1197.9 163.0) rotate(-3) scale(0.39 0.41)"/>
+<use xlink:href="#leaves0" fill="#97a847" transform="translate(1207.5 168.0) rotate(-21) scale(0.39 0.41)"/>
+<use xlink:href="#leaves1" fill="#276348" transform="translate(1184.2 181.2) rotate(-1) scale(0.34 0.34)"/>
+<use xlink:href="#leaves0" fill="#276348" transform="translate(1194.6 186.3) rotate(4) scale(0.34 0.34)"/>
+<use xlink:href="#leaves4" fill="#276348" transform="translate(1189.5 184.8) rotate(18) scale(0.34 0.34)"/>
+</g><g id="meadow">
+<path fill="#214f3a" d="M1200 265L1130 295L1031 294L930 317L1030 306L1113 311L918 352L1042 340L806 393L709 416H1200Z" />
+<path fill="#a6ad4b" d="M1023 316L924 339L1003 332L952 351L1047 333L1118 309Z M851 367L727 401L763 385Z" />
+<path fill="#0a3832" d="M1200 288Q1131 288 1078 334Q1038 366 928 376L773 420H1200Z M-5 368Q130 364 239 392L406 422H-5Z" />
+<use xlink:href="#grass" fill="#0a3832" transform="translate(961.8 369.1) rotate(19) scale(1.23 1.28)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(1122.3 313.9) rotate(7) scale(1.18 1.09)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(787.1 413.7) rotate(-4) scale(1.24 1.95)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(1197.9 300.4) rotate(-1) scale(1.15 1.74)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(1087.9 319.0) rotate(-7) scale(1.00 0.83)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(1002.9 353.0) rotate(-2) scale(1.00 1.34)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(851.1 387.2) rotate(3) scale(0.97 1.45)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(1167.0 308.5) rotate(6) scale(0.69 0.78)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(1215.8 293.4) rotate(14) scale(1.22 1.30)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(981.9 362.2) rotate(-6) scale(0.99 1.20)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(779.4 417.4) rotate(-6) scale(1.20 1.95)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(998.4 355.1) rotate(15) scale(0.89 0.94)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(1068.9 324.1) rotate(26) scale(0.68 1.07)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(877.6 381.7) rotate(-14) scale(0.88 0.83)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(1062.8 326.2) rotate(7) scale(1.09 1.24)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(954.8 371.0) rotate(18) scale(0.97 0.98)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(1211.2 295.3) rotate(-5) scale(0.88 1.06)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(1097.9 317.1) rotate(-3) scale(1.05 1.07)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(1094.8 317.6) rotate(-7) scale(0.60 0.92)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(766.0 423.5) rotate(22) scale(0.54 0.60)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(829.1 394.6) rotate(-9) scale(0.51 0.84)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(1009.4 349.9) rotate(3) scale(0.39 0.62)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(849.0 387.8) rotate(3) scale(0.68 1.01)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(994.9 356.7) rotate(-10) scale(0.76 0.61)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(804.3 405.4) rotate(23) scale(1.11 1.42)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(1105.6 315.9) rotate(6) scale(0.81 0.91)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(1164.6 308.9) rotate(14) scale(0.35 0.47)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(1091.7 318.2) rotate(-4) scale(0.39 0.62)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(782.2 416.0) rotate(-11) scale(0.40 0.45)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(976.4 364.3) rotate(4) scale(1.12 0.94)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(931.2 375.7) rotate(-10) scale(0.76 0.62)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(938.8 374.5) rotate(11) scale(1.14 1.09)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(1151.7 310.9) rotate(-13) scale(0.55 0.87)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(769.1 422.1) rotate(21) scale(0.59 0.87)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(996.4 356.0) rotate(-2) scale(1.28 2.15)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(808.5 403.4) rotate(-3) scale(1.23 1.13)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(962.4 369.0) rotate(19) scale(0.70 1.09)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(889.2 380.2) rotate(13) scale(0.65 0.97)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(1001.4 353.7) rotate(-12) scale(1.22 1.27)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(960.0 369.6) rotate(16) scale(0.60 0.99)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(884.0 380.9) rotate(-0) scale(0.47 0.72)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(917.5 377.4) rotate(19) scale(0.79 1.34)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(945.3 373.2) rotate(2) scale(1.21 1.17)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(1133.1 312.9) rotate(-12) scale(0.56 0.52)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(767.1 423.0) rotate(22) scale(1.05 1.17)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(1131.1 313.0) rotate(8) scale(0.89 1.43)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(1057.8 328.0) rotate(2) scale(1.25 1.26)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(1066.7 324.9) rotate(25) scale(0.90 0.80)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(1056.4 328.5) rotate(18) scale(0.87 1.47)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(1138.1 312.4) rotate(5) scale(0.59 0.52)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(1007.6 350.8) rotate(11) scale(0.85 1.36)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(973.3 365.4) rotate(3) scale(0.59 0.97)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(828.4 394.8) rotate(-10) scale(0.66 1.06)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(1141.2 312.0) rotate(8) scale(1.17 1.90)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(879.1 381.5) rotate(-2) scale(0.41 0.70)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(860.2 385.0) rotate(-5) scale(1.13 1.36)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(960.4 369.5) rotate(21) scale(0.49 0.48)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(933.4 375.4) rotate(20) scale(0.49 0.49)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(878.9 381.5) rotate(11) scale(0.94 1.15)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(773.9 419.9) rotate(2) scale(1.09 1.71)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(902.3 378.9) rotate(2) scale(1.14 1.72)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(824.7 396.3) rotate(11) scale(0.46 0.45)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(939.3 374.4) rotate(6) scale(0.55 0.53)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(853.7 386.6) rotate(-4) scale(0.60 0.64)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(1100.2 316.7) rotate(2) scale(0.82 0.82)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(1153.1 310.7) rotate(20) scale(0.73 1.06)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(931.3 375.7) rotate(14) scale(0.76 0.87)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(1126.8 313.5) rotate(-11) scale(0.95 1.27)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(817.8 399.2) rotate(12) scale(1.25 1.07)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(1129.7 313.2) rotate(8) scale(0.52 0.84)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(859.2 385.2) rotate(2) scale(0.76 0.89)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(1124.5 313.7) rotate(13) scale(1.13 1.59)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(143.9 395.3) rotate(-6) scale(0.89 1.13)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(268.7 410.2) rotate(20) scale(0.67 1.13)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(23.3 380.8) rotate(11) scale(0.80 0.84)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(182.4 399.9) rotate(-3) scale(0.80 1.10)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(318.4 416.2) rotate(3) scale(1.02 1.59)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(291.8 413.0) rotate(6) scale(0.65 0.70)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(63.9 385.7) rotate(24) scale(0.89 1.09)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(248.9 407.9) rotate(12) scale(1.00 1.35)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(192.6 401.1) rotate(14) scale(0.54 0.63)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(64.6 385.7) rotate(15) scale(0.95 1.35)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(304.8 414.6) rotate(-9) scale(0.63 0.61)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(174.7 399.0) rotate(4) scale(0.71 0.98)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(226.8 405.2) rotate(11) scale(0.48 0.71)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(145.6 395.5) rotate(11) scale(1.22 1.40)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(332.8 417.9) rotate(-7) scale(1.12 1.14)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(110.0 391.2) rotate(-4) scale(1.00 1.01)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(14.6 379.8) rotate(10) scale(0.45 0.42)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(85.0 388.2) rotate(16) scale(0.89 1.11)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(154.9 396.6) rotate(-1) scale(0.58 0.66)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(48.8 383.9) rotate(-6) scale(1.20 1.60)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(47.9 383.7) rotate(14) scale(0.51 0.83)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(238.6 406.6) rotate(-13) scale(1.17 1.94)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(75.5 387.1) rotate(22) scale(0.36 0.58)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(327.8 417.3) rotate(25) scale(1.01 1.10)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(126.6 393.2) rotate(21) scale(1.05 0.89)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(-5.7 377.3) rotate(18) scale(0.53 0.75)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(183.0 400.0) rotate(-6) scale(1.06 1.38)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(170.1 398.4) rotate(18) scale(1.28 1.66)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(223.6 404.8) rotate(22) scale(1.03 1.08)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(90.7 388.9) rotate(-2) scale(0.39 0.32)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(161.9 397.4) rotate(-14) scale(0.76 0.73)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(98.6 389.8) rotate(19) scale(0.64 0.90)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(118.0 392.2) rotate(0) scale(1.10 1.37)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(264.9 409.8) rotate(-12) scale(0.90 0.97)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(53.8 384.5) rotate(-11) scale(1.24 1.22)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(192.6 401.1) rotate(9) scale(0.41 0.45)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(314.3 415.7) rotate(8) scale(0.88 1.40)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(137.3 394.5) rotate(16) scale(0.65 0.99)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(182.2 399.9) rotate(3) scale(1.08 1.10)"/>
+<use xlink:href="#grass" fill="#0a3832" transform="translate(152.3 396.3) rotate(-3) scale(1.23 1.32)"/>
+<use xlink:href="#grass" fill="#175247" transform="translate(1029.9 378.6) rotate(-16) scale(1.09 1.09)"/>
+<use xlink:href="#grass" fill="#668643" transform="translate(967.1 402.6) rotate(-4) scale(1.05 1.05)"/>
+<use xlink:href="#grass" fill="#175247" transform="translate(1015.0 401.5) rotate(9) scale(1.32 1.32)"/>
+<use xlink:href="#grass" fill="#327158" transform="translate(915.7 403.8) rotate(18) scale(1.21 1.21)"/>
+<use xlink:href="#grass" fill="#668643" transform="translate(1106.9 342.2) rotate(13) scale(0.54 0.54)"/>
+<use xlink:href="#grass" fill="#327158" transform="translate(1042.0 403.0) rotate(-3) scale(0.98 0.98)"/>
+<use xlink:href="#grass" fill="#668643" transform="translate(920.8 402.9) rotate(-19) scale(0.63 0.63)"/>
+<use xlink:href="#grass" fill="#175247" transform="translate(1135.4 335.1) rotate(5) scale(1.06 1.06)"/>
+<use xlink:href="#grass" fill="#175247" transform="translate(1042.1 374.1) rotate(14) scale(1.31 1.31)"/>
+<use xlink:href="#grass" fill="#668643" transform="translate(938.3 386.3) rotate(6) scale(0.81 0.81)"/>
+<use xlink:href="#grass" fill="#327158" transform="translate(1156.4 327.8) rotate(-5) scale(0.95 0.95)"/>
+<use xlink:href="#grass" fill="#327158" transform="translate(1191.1 378.7) rotate(-18) scale(1.29 1.29)"/>
+<use xlink:href="#grass" fill="#327158" transform="translate(1144.7 396.1) rotate(-18) scale(1.35 1.35)"/>
+<use xlink:href="#grass" fill="#327158" transform="translate(1130.2 394.4) rotate(-22) scale(0.62 0.62)"/>
+<use xlink:href="#grass" fill="#327158" transform="translate(1174.1 330.0) rotate(13) scale(1.33 1.33)"/>
+<use xlink:href="#grass" fill="#668643" transform="translate(980.5 383.9) rotate(11) scale(1.32 1.32)"/>
+<use xlink:href="#grass" fill="#668643" transform="translate(1185.3 344.1) rotate(-16) scale(1.34 1.34)"/>
+<use xlink:href="#grass" fill="#327158" transform="translate(954.1 414.8) rotate(21) scale(0.89 0.89)"/>
+<use xlink:href="#grass" fill="#668643" transform="translate(936.1 416.3) rotate(-20) scale(0.81 0.81)"/>
+<use xlink:href="#grass" fill="#327158" transform="translate(1014.2 374.4) rotate(-18) scale(0.71 0.71)"/>
+<use xlink:href="#grass" fill="#327158" transform="translate(958.3 418.4) rotate(7) scale(0.83 0.83)"/>
+<use xlink:href="#grass" fill="#175247" transform="translate(954.2 398.6) rotate(-11) scale(1.23 1.23)"/>
+<use xlink:href="#grass" fill="#175247" transform="translate(943.4 419.0) rotate(-16) scale(1.35 1.35)"/>
+<use xlink:href="#grass" fill="#327158" transform="translate(937.5 418.8) rotate(-22) scale(0.83 0.83)"/>
+<use xlink:href="#grass" fill="#668643" transform="translate(967.3 397.7) rotate(21) scale(1.14 1.14)"/>
+<use xlink:href="#grass" fill="#175247" transform="translate(1127.9 377.9) rotate(-5) scale(0.62 0.62)"/>
+<use xlink:href="#grass" fill="#668643" transform="translate(1185.8 326.1) rotate(-7) scale(1.12 1.12)"/>
+<use xlink:href="#grass" fill="#175247" transform="translate(979.5 408.4) rotate(-11) scale(1.33 1.33)"/>
+<use xlink:href="#grass" fill="#175247" transform="translate(1022.1 360.1) rotate(-0) scale(1.11 1.11)"/>
+<use xlink:href="#grass" fill="#668643" transform="translate(1147.4 364.9) rotate(-2) scale(1.21 1.21)"/>
+<use xlink:href="#grass" fill="#327158" transform="translate(973.3 393.5) rotate(-8) scale(1.12 1.12)"/>
+<use xlink:href="#grass" fill="#668643" transform="translate(1162.9 401.6) rotate(-5) scale(0.58 0.58)"/>
+<use xlink:href="#grass" fill="#327158" transform="translate(1140.0 411.6) rotate(-2) scale(0.73 0.73)"/>
+<use xlink:href="#grass" fill="#668643" transform="translate(989.6 396.5) rotate(13) scale(1.35 1.35)"/>
+<use xlink:href="#grass" fill="#668643" transform="translate(1014.3 393.2) rotate(13) scale(0.80 0.80)"/>
+<use xlink:href="#grass" fill="#327158" transform="translate(953.6 404.7) rotate(7) scale(1.32 1.32)"/>
+<use xlink:href="#grass" fill="#175247" transform="translate(173.0 421.5) rotate(-3) scale(0.74 0.74)"/>
+<use xlink:href="#grass" fill="#327158" transform="translate(34.8 408.4) rotate(-1) scale(1.00 1.00)"/>
+<use xlink:href="#grass" fill="#327158" transform="translate(151.3 422.4) rotate(17) scale(0.74 0.74)"/>
+<use xlink:href="#grass" fill="#175247" transform="translate(54.4 403.7) rotate(16) scale(0.53 0.53)"/>
+<use xlink:href="#grass" fill="#668643" transform="translate(137.7 415.5) rotate(7) scale(1.23 1.23)"/>
+<use xlink:href="#grass" fill="#175247" transform="translate(107.3 413.1) rotate(-10) scale(0.81 0.81)"/>
+<use xlink:href="#grass" fill="#175247" transform="translate(57.2 407.9) rotate(-5) scale(0.83 0.83)"/>
+<use xlink:href="#grass" fill="#327158" transform="translate(3.9 417.5) rotate(4) scale(0.56 0.56)"/>
+<use xlink:href="#grass" fill="#668643" transform="translate(166.6 418.5) rotate(16) scale(0.58 0.58)"/>
+<use xlink:href="#grass" fill="#175247" transform="translate(146.6 412.9) rotate(2) scale(0.98 0.98)"/>
+<use xlink:href="#grass" fill="#668643" transform="translate(163.9 416.5) rotate(15) scale(0.79 0.79)"/>
+<use xlink:href="#grass" fill="#175247" transform="translate(8.9 399.4) rotate(20) scale(1.31 1.31)"/>
+<use xlink:href="#grass" fill="#175247" transform="translate(55.8 406.2) rotate(17) scale(0.93 0.93)"/>
+<path fill="none" d="M1030 365l-5 -23" stroke="#a0b04b" stroke-width="1.5" stroke-linecap="round"/>
+<use xlink:href="#crown0" fill="#fa6833" transform="translate(1024.1 341.3) rotate(0) scale(0.11 0.11)"/>
+<path fill="none" d="M1172 301l-5 -13" stroke="#a0b04b" stroke-width="1.5" stroke-linecap="round"/>
+<use xlink:href="#crown0" fill="#f4ce66" transform="translate(1165.8 288.6) rotate(0) scale(0.11 0.11)"/>
+<path fill="none" d="M1008 358l-5 -21" stroke="#a0b04b" stroke-width="1.5" stroke-linecap="round"/>
+<use xlink:href="#crown0" fill="#ffb636" transform="translate(1001.7 337.2) rotate(0) scale(0.11 0.11)"/>
+<path fill="none" d="M1061 342l-5 -21" stroke="#a0b04b" stroke-width="1.5" stroke-linecap="round"/>
+<use xlink:href="#crown0" fill="#f4ce66" transform="translate(1055.0 321.1) rotate(0) scale(0.11 0.11)"/>
+<path fill="none" d="M1085 351l-5 -19" stroke="#a0b04b" stroke-width="1.5" stroke-linecap="round"/>
+<use xlink:href="#crown0" fill="#f4ce66" transform="translate(1078.5 332.2) rotate(0) scale(0.11 0.11)"/>
+<path fill="none" d="M1073 334l-5 -13" stroke="#a0b04b" stroke-width="1.5" stroke-linecap="round"/>
+<use xlink:href="#crown0" fill="#fa6833" transform="translate(1066.7 320.4) rotate(0) scale(0.11 0.11)"/>
+<path fill="none" d="M1083 337l-5 -17" stroke="#a0b04b" stroke-width="1.5" stroke-linecap="round"/>
+<use xlink:href="#crown0" fill="#f4ce66" transform="translate(1076.5 320.7) rotate(0) scale(0.11 0.11)"/>
+<path fill="none" d="M1056 339l-5 -24" stroke="#a0b04b" stroke-width="1.5" stroke-linecap="round"/>
+<use xlink:href="#crown0" fill="#f4ce66" transform="translate(1049.7 314.5) rotate(0) scale(0.11 0.11)"/>
+<path fill="none" d="M1182 307l-5 -26" stroke="#a0b04b" stroke-width="1.5" stroke-linecap="round"/>
+<use xlink:href="#crown0" fill="#fa6833" transform="translate(1175.7 281.5) rotate(0) scale(0.11 0.11)"/>
+<path fill="none" d="M1186 302l-5 -15" stroke="#a0b04b" stroke-width="1.5" stroke-linecap="round"/>
+<use xlink:href="#crown0" fill="#ffb636" transform="translate(1179.8 287.3) rotate(0) scale(0.11 0.11)"/>
+<path fill="none" d="M1075 359l-5 -30" stroke="#a0b04b" stroke-width="1.5" stroke-linecap="round"/>
+<use xlink:href="#crown0" fill="#f4ce66" transform="translate(1068.9 328.7) rotate(0) scale(0.11 0.11)"/>
+<path fill="none" d="M1063 333l-5 -26" stroke="#a0b04b" stroke-width="1.5" stroke-linecap="round"/>
+<use xlink:href="#crown0" fill="#fa6833" transform="translate(1056.5 306.5) rotate(0) scale(0.11 0.11)"/>
+<path fill="none" d="M1040 341l-5 -15" stroke="#a0b04b" stroke-width="1.5" stroke-linecap="round"/>
+<use xlink:href="#crown0" fill="#f4ce66" transform="translate(1034.4 325.8) rotate(0) scale(0.11 0.11)"/>
+<path fill="none" d="M1083 339l-5 -16" stroke="#a0b04b" stroke-width="1.5" stroke-linecap="round"/>
+<use xlink:href="#crown0" fill="#fa6833" transform="translate(1076.9 323.7) rotate(0) scale(0.11 0.11)"/>
+<path fill="none" d="M130 409l-5 -15" stroke="#a0b04b" stroke-width="1.5" stroke-linecap="round"/>
+<use xlink:href="#crown0" fill="#f4ce66" transform="translate(124.2 394.7) rotate(0) scale(0.11 0.11)"/>
+<path fill="none" d="M16 411l-5 -17" stroke="#a0b04b" stroke-width="1.5" stroke-linecap="round"/>
+<use xlink:href="#crown0" fill="#ffb636" transform="translate(10.0 394.3) rotate(0) scale(0.11 0.11)"/>
+<path fill="none" d="M69 398l-5 -13" stroke="#a0b04b" stroke-width="1.5" stroke-linecap="round"/>
+<use xlink:href="#crown0" fill="#f4ce66" transform="translate(63.3 385.5) rotate(0) scale(0.11 0.11)"/>
+<path fill="none" d="M51 412l-5 -30" stroke="#a0b04b" stroke-width="1.5" stroke-linecap="round"/>
+<use xlink:href="#crown0" fill="#ffb636" transform="translate(44.9 381.3) rotate(0) scale(0.11 0.11)"/>
+<path fill="none" d="M70 416l-5 -15" stroke="#a0b04b" stroke-width="1.5" stroke-linecap="round"/>
+<use xlink:href="#crown0" fill="#ffb636" transform="translate(63.9 401.9) rotate(0) scale(0.11 0.11)"/>
+<path fill="none" d="M135 412l-5 -10" stroke="#a0b04b" stroke-width="1.5" stroke-linecap="round"/>
+<use xlink:href="#crown0" fill="#fa6833" transform="translate(129.2 402.1) rotate(0) scale(0.11 0.11)"/>
+</g><g id="traveller" transform="translate(859 318)">
+<path fill="#0a3832" d="M-8 0L-2 -15L-2 -23L5 -18L6 -4L10 -1L4 -1L0 -13L-5 0Z" />
+<path fill="#d9411f" d="M-7 -13L-4 -29L2 -32L6 -26L11 -21L15 -22L14 -18L9 -17L4 -21L6 -13Z" />
+<path fill="#0a3832" d="M-3 -32L-4 -37L0 -41L4 -38L3 -33L1 -30Z M-11 -16L-11 -26L-7 -29L-4 -28L-5 -17Z" />
+<path fill="#ea8329" d="M-11 -23L-9 -28L-5 -27L-6 -21Z M-7 -36L-2 -41L2 -41L4 -37L8 -36Z" />
+<path fill="#e45327" d="M3 -30Q-8 -29 -12 -33Q-19 -38 -29 -30Q-19 -34 -13 -30Q-8 -25 3 -30Z" />
+<path fill="none" d="M15 -23L13 0" stroke="#0a3832" stroke-width="1.5" stroke-linecap="round"/>
+<path fill="#bf8041" d="M-11 -1L10 -1L-42 4Z" />
+</g><rect width="1200" height="416" fill="url(#dots)" opacity=".048"/>
+<g id="wordmark" fill="#103e36">
+  <g id="acorn" transform="translate(83 97) rotate(-24)" fill="#195343">
+    <path d="M-12 0Q-13 13 0 19Q13 13 12 0Q1 3 -12 0Z M-15 -3Q-14 -14 0 -14Q14 -14 15 -3Q0 0 -15 -3Z"/>
+    <path d="M-1 -12Q0 -20 8 -21" fill="none" stroke="#195343" stroke-width="3" stroke-linecap="round"/>
+    <path d="M-9 2Q-8 11 -3 12Q-7 6 -6 3Z" fill="#fdf2d3"/>
+  </g>
+  <text x="115" y="104" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="bold" letter-spacing="5">AGENT SKILL</text>
+  <g font-family="Georgia,'Times New Roman',serif" font-size="94" letter-spacing="-4">
+    <text x="60" y="219" textLength="149" lengthAdjust="spacingAndGlyphs">Oak</text>
+    <text x="237" y="219" textLength="133" lengthAdjust="spacingAndGlyphs" font-style="italic">UX</text>
+    <text x="394" y="219" textLength="274" lengthAdjust="spacingAndGlyphs">Review</text>
+  </g>
+  <g id="annotation" fill="none" stroke="#da4d26" stroke-linecap="round">
+    <path d="M338 134C292 128 216 155 217 206C218 255 329 245 375 196C416 149 365 119 301 131" stroke-width="3.4"/>
+    <path d="M247 151C281 132 343 118 378 141C432 176 315 261 244 238" stroke-width="1.5"/>
+  </g>
+  <text x="66" y="296" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="31" font-weight="500" letter-spacing="6">产品体验评审与改进</text>
+</g>
+</g></svg>

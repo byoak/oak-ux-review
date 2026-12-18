@@ -1,0 +1,5 @@
+interface:
+  display_name: "Oak UX Review · 产品体验评审与改进"
+  short_description: "加权诊断 + 全量文案术语审查 + 分级处方 + 表格化总结，以标注截图和单一离线报告解释改动收益"
+  brand_color: "#135442"
+  default_prompt: "使用 $oak-ux-review 评估并优化当前项目的核心用户路径，先用表格给出包含全量文案与术语审查的加权诊断，再复审到 90 分并交付一份带前后标注的 HTML 报告。"

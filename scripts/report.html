@@ -1,0 +1,798 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>$title · 用户体验评审报告</title>
+
+  <style>
+    :root {
+      --page: #f4f6f8;
+      --paper: #fff;
+      --ink: #18293b;
+      --body: #34485a;
+      --muted: #526577;
+      --line: #d9e2e9;
+      --blue: #245986;
+      --before: #a34420;
+      --before-bg: #fff1e7;
+      --after: #146448;
+      --after-bg: #e7f5ed;
+      --radius: 12px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-padding-top: 16px; }
+    body {
+      margin: 0;
+      background: var(--page);
+      color: var(--ink);
+      font: 15px/1.55 system-ui, -apple-system, "Segoe UI",
+        "PingFang SC", "Microsoft YaHei", sans-serif;
+      overflow-wrap: anywhere;
+    }
+    h1, h2, h3, h4, p, figure, dl, dd { margin: 0; }
+    h1, h2, h3, h4 { line-height: 1.35; }
+    h1 { font-size: clamp(25px, 2.5vw, 36px); }
+    h2 { font-size: 20px; }
+    h3 { font-size: 16px; }
+    a, summary { color: var(--blue); }
+    a { text-underline-offset: 3px; }
+    button, summary { font: inherit; cursor: pointer; }
+    button { color: inherit; }
+    :focus-visible { outline: 3px solid #2672b0; outline-offset: 3px; }
+    [hidden] { display: none !important; }
+
+    .wrap {
+      width: min(1520px, 100%);
+      margin-inline: auto;
+      padding-inline: clamp(14px, 3vw, 44px);
+    }
+    .topbar { background: var(--paper); border-bottom: 1px solid var(--line); }
+    .topbar-inner, .section-head, .footer, .viewer-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px 16px;
+    }
+    .topbar-inner { padding-block: 12px; }
+    .brand { color: var(--ink); font-weight: 750; text-decoration: none; }
+    nav { display: flex; gap: 14px; flex-wrap: wrap; font-size: 13px; }
+    nav a { color: var(--muted); text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+    main { padding-block: 18px; }
+    .panel {
+      padding: clamp(14px, 1.6vw, 22px);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--paper);
+    }
+    .panel + .panel { margin-top: 14px; }
+    .section-head { margin-bottom: 12px; }
+    .hint, .eyebrow, .footer { color: var(--muted); font-size: 13px; }
+    .eyebrow { display: block; margin-bottom: 4px; }
+    .footer { padding-block: 0 22px; }
+    .skip {
+      position: absolute;
+      z-index: 5;
+      left: 10px;
+      top: -80px;
+      padding: 8px 12px;
+      background: white;
+    }
+    .skip:focus { top: 8px; }
+
+    /* 首屏：验收状态与自评分独立展示。 */
+    .overview {
+      display: grid;
+      grid-template-columns: minmax(0, 1.6fr) minmax(240px, .85fr);
+      gap: 16px 24px;
+    }
+    .task { margin-top: 5px; color: var(--body); }
+    .verdict { margin-top: 10px; }
+    .status {
+      display: inline-block;
+      margin-left: 6px;
+      padding: 2px 9px;
+      border-radius: 5px;
+      background: #eef2f5;
+      font-weight: 750;
+    }
+    .status.ok { background: var(--after-bg); color: var(--after); }
+    .status.warn { background: #fff2d6; color: #79520a; }
+    .scorebox { padding-left: 22px; border-left: 1px solid var(--line); }
+    .scoreline {
+      display: flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: clamp(27px, 2.6vw, 42px);
+      line-height: 1.25;
+    }
+    .scoreline strong, .scoremeta strong,
+    .dimensions > div > strong, .dimensions > div > p,
+    .dimensions > div > p b {
+      font-weight: 800;
+      font-variant-numeric: tabular-nums;
+    }
+    .scoreline .old { color: var(--muted); }
+    .scoreline .arrow { color: var(--muted); font-size: .65em; }
+    .scoremeta { margin-top: 4px; color: var(--muted); font-size: 13px; }
+    .scoremeta strong { color: var(--ink); }
+
+    /* 只加粗维度名和分数，不让权重、贡献说明抢重点。 */
+    .dimensions {
+      grid-column: 1 / -1;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      border-top: 1px solid var(--line);
+      padding-top: 14px;
+    }
+    .dimensions > div { min-width: 0; padding: 0 16px; color: var(--muted); font-size: 12px; }
+    .dimensions > div:first-child { padding-left: 0; }
+    .dimensions > div + div { border-left: 1px solid var(--line); }
+    .dimensions > div > strong { color: var(--ink); font-size: 17px; }
+    .dimensions > div > p { margin: 3px 0; color: var(--ink); font-size: 18px; }
+    .meter {
+      position: relative;
+      height: 5px;
+      margin: 7px 0 5px;
+      background: #e4ebe7;
+      border-radius: 4px;
+    }
+    .meter i {
+      display: block;
+      height: 100%;
+      background: #398567;
+      border-radius: inherit;
+    }
+    .meter u {
+      position: absolute;
+      top: -3px;
+      width: 2px;
+      height: 11px;
+      transform: translateX(-1px);
+      background: var(--before);
+    }
+
+    /* 同一个问题在摘要、截图旁注、完整处方中使用同一类型名。 */
+    .issue-type {
+      display: inline-block;
+      margin: 4px 0;
+      padding: 2px 7px;
+      border-radius: 4px;
+      background: #eaf1f8;
+      color: #294f73;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .issue-type.unknown { color: var(--muted); background: #f0f2f4; }
+    .changes { list-style: none; margin: 0; padding: 0; }
+    .changes li {
+      display: grid;
+      grid-template-columns: minmax(160px, 1fr) minmax(160px, 1.35fr) auto;
+      gap: 6px 14px;
+      align-items: baseline;
+      padding: 8px 0;
+    }
+    .changes li + li, .rx + .rx, .step + .step {
+      border-top: 1px solid var(--line);
+    }
+    .changes a { font-size: 13px; }
+    .change-result { color: var(--body); font-size: 14px; }
+    .change-result strong { color: var(--ink); margin-right: 6px; }
+
+    /* 报告内截图区与旁注约为 3:1。 */
+    .evidence article + article {
+      margin-top: 20px;
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
+    }
+    .evidence article > h3 small { margin-right: 8px; color: var(--muted); }
+    .evidence article > p { margin: 3px 0 9px; color: var(--muted); font-size: 13px; }
+    .compare-row {
+      display: grid;
+      grid-template-columns: minmax(0, 3fr) minmax(0, 1fr);
+      gap: 16px;
+      align-items: start;
+    }
+    .pair, .pair.narrow, .viewer-pair {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      align-items: start;
+    }
+    .pair figure, .viewer-pair figure { min-width: 0; }
+    .pair figcaption, .viewer-pair figcaption {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 3px 6px;
+      margin-bottom: 5px;
+      padding: 4px 8px;
+      border-left: 3px solid currentColor;
+      border-radius: 3px;
+      font-size: 13px;
+      font-weight: 750;
+    }
+    .before, .pair figure:first-child figcaption {
+      color: var(--before); background: var(--before-bg);
+    }
+    .after, .pair figure:nth-child(2) figcaption {
+      color: var(--after); background: var(--after-bg);
+    }
+    .pair figcaption span { font-weight: 450; font-size: 11px; }
+    .zoom {
+      display: block;
+      width: 100%;
+      padding: 0;
+      border: 1px solid #cbd6df;
+      border-radius: 6px;
+      overflow: hidden;
+      background: #f5f7fa;
+      cursor: zoom-in;
+    }
+    .zoom img, .viewer-pair img { display: block; width: 100%; height: auto; }
+    .evidence article > ol {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px 12px;
+      margin: 8px 0 0;
+      padding: 0;
+      list-style: none;
+      font-size: 12px;
+    }
+    .evidence article > ol b { margin-right: 4px; }
+    .side-note {
+      min-width: 0;
+      padding: 10px 12px;
+      border-left: 3px solid #afc2d1;
+      background: #f5f8fa;
+      font-size: 13px;
+    }
+    .side-note section + section {
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px solid var(--line);
+    }
+    .side-note h4 { font-size: 14px; }
+    .side-note dt, .rx dt { color: var(--muted); font-weight: 650; }
+    .side-note dd { margin-bottom: 6px; }
+    .side-note a { font-size: 12px; }
+
+    /* 每轮结论和处方常显，仅原始明细允许折叠。 */
+    .step {
+      display: grid;
+      grid-template-columns: 84px minmax(0, 1fr);
+      gap: 12px;
+      padding: 12px 0;
+    }
+    .step > strong b { font-size: 20px; }
+    .step p { margin: 5px 0; color: var(--muted); font-size: 13px; }
+    .step small { color: var(--blue); }
+    .step > div, .rx dd, .prose { white-space: pre-line; }
+    .rx { padding: 14px 0; }
+    .rx > small { color: var(--blue); font-weight: 700; }
+    .rx h3 { margin-top: 3px; }
+    .rx dl {
+      display: grid;
+      grid-template-columns: 84px minmax(0, 1fr);
+      gap: 5px 12px;
+      margin-top: 5px;
+    }
+    .rx:target { outline: 2px solid #a8c6df; outline-offset: 3px; }
+    details { margin-top: 10px; }
+    details p { margin: 5px 0; }
+    .scope-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .scope-grid h3 { margin-bottom: 5px; }
+
+    /* 文案与术语审查：完整清单，宽表在窄屏可横向滚动。 */
+    .copy-table-wrap { overflow-x: auto; margin-top: 8px; border: 1px solid var(--line); border-radius: 10px; background: #fff; }
+    .copy-table { width: 100%; border-collapse: collapse; font-size: 13px; line-height: 1.5; }
+    .copy-table th, .copy-table td { padding: 8px 10px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+    .copy-table th { background: #f5f8fa; color: var(--body); font-weight: 650; white-space: nowrap; }
+    .copy-table tr:last-child td { border-bottom: 0; }
+    #copy h3 { margin-top: 18px; }
+    #copy h4 { margin-top: 14px; }
+
+    /* 离线双图预览：整个对照组共用一个滚动区。 */
+    #viewer {
+      width: 97vw;
+      max-width: none;
+      max-height: 95vh;
+      padding: 0;
+      overflow: auto;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      color: var(--ink);
+      background: white;
+    }
+    #viewer:not([open]) { display: none; }
+    #viewer::backdrop { background: rgb(16 29 43 / 78%); }
+    .viewer-head {
+      position: sticky;
+      top: 0;
+      z-index: 1;
+      align-items: center;
+      padding: 10px 14px;
+      border-bottom: 1px solid var(--line);
+      background: white;
+    }
+    .viewer-actions { display: flex; gap: 8px; }
+    .viewer-actions button {
+      padding: 5px 10px;
+      border: 1px solid var(--line);
+      border-radius: 5px;
+      background: white;
+    }
+    .viewer-stage { max-height: 82vh; overflow: auto; background: #f5f7fa; }
+    .viewer-pair { gap: 12px; padding: 12px; }
+    .viewer-pair img { border: 1px solid var(--line); border-radius: 4px; }
+    .viewer-pair.expanded { width: var(--expanded-width); min-width: 100%; }
+
+    @media (max-width: 960px) {
+      .compare-row { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 650px) {
+      .overview, .scope-grid, .changes li { grid-template-columns: 1fr; }
+      .changes li { gap: 4px; }
+      .scorebox { border-left: 0; padding-left: 0; }
+      .dimensions { grid-template-columns: 1fr 1fr; row-gap: 12px; }
+      .dimensions > div:nth-child(odd) { padding-left: 0; border-left: 0; }
+      .pair, .pair.narrow { grid-template-columns: 1fr; }
+      .step { grid-template-columns: 58px minmax(0, 1fr); gap: 8px; }
+      .rx dl { grid-template-columns: 68px minmax(0, 1fr); }
+      /* 弹窗仍默认并排；需要读细字时用“放大细看”。 */
+      .viewer-pair { gap: 5px; padding: 5px; }
+    }
+    @media print {
+      @page { margin: 12mm; }
+      body, .topbar { background: white; }
+      nav, dialog, .skip, .footer a { display: none !important; }
+      .wrap { width: 100%; padding-inline: 0; }
+      .panel { border: 0; padding: 8px 0; }
+      .compare-row { display: block; }
+      .pair, .pair.narrow { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .pair figure, .step { break-inside: avoid; }
+      h2, h3, figcaption { break-after: avoid; }
+    }
+  </style>
+</head>
+
+<body>
+  <a class="skip" href="#overview">跳到评审结论</a>
+
+  <header class="topbar" id="top">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#top">用户体验评审报告</a>
+      <nav aria-label="报告导航">
+        <a href="#overview">评审概览</a>
+        <a href="#comparison">前后对照</a>
+        <a href="#history">复审记录</a>
+        <a href="#copy">文案与术语</a>
+        <a href="#issues">全部处方</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="panel overview" id="overview" aria-labelledby="project-title">
+      <div>
+        <span class="eyebrow">产品体验 / 任务复审</span>
+        <h1 id="project-title">$title</h1>
+        <p class="task"><strong>任务：</strong>$task</p>
+        <p class="verdict">
+          评审结论 <strong class="status $tone">$status</strong>
+        </p>
+      </div>
+
+      <div class="scorebox">
+        <span class="eyebrow">评审自评 · 百分制</span>
+        <div class="scoreline" aria-label="初评到末轮评分">
+          <strong class="old" data-score>$start</strong>
+          <span class="arrow" aria-hidden="true">→</span>
+          <strong data-score>$score</strong>
+        </div>
+        <p class="scoremeta">
+          变化 <strong data-delta>$delta</strong> 分　｜　目标 <strong>$target</strong>
+        </p>
+      </div>
+
+      <div class="dimensions" aria-label="四维评分：初评到末轮">$cards</div>
+    </section>
+
+    <section class="panel" aria-labelledby="changes-title">
+      <div class="section-head">
+        <h2 id="changes-title">关键改动与进展</h2>
+        <a class="hint" href="#issues">查看全部处方 ↓</a>
+      </div>
+      <ul class="changes" id="changes"></ul>
+      <p class="hint" id="changes-fallback">
+        问题、处理状态和验证结果见<a href="#issues">全部处方</a>。
+      </p>
+    </section>
+
+    <section class="panel" id="comparison" aria-labelledby="compare-title">
+      <div class="section-head">
+        <h2 id="compare-title">修改前后对照</h2>
+        <span class="hint">$count 组 · 点击任一截图，并排查看修改前后</span>
+      </div>
+      <div class="evidence" id="evidence">$images</div>
+    </section>
+
+    <section class="panel" id="history" aria-labelledby="history-title">
+      <div class="section-head">
+        <h2 id="history-title">复审记录</h2>
+        <span class="hint">各轮分数、改动和结论默认可见</span>
+      </div>
+      <div>$timeline</div>
+      $details
+    </section>
+
+    <section class="panel" id="copy" aria-labelledby="copy-title">
+      <div class="section-head">
+        <h2 id="copy-title">文案与术语审查</h2>
+        <span class="hint">全量清单：术语决定 → 逐页改写 → 保留词</span>
+      </div>
+      $copy
+    </section>
+
+    <section class="panel" id="issues" aria-labelledby="issues-title">
+      <div class="section-head">
+        <h2 id="issues-title">全部处方与验证结果</h2>
+        <span class="hint">改动方案不等于已经验证的结果</span>
+      </div>
+      <div id="issue-list">$issues</div>
+    </section>
+
+    <section class="panel" aria-label="评审范围与评分依据">
+      <div class="scope-grid">
+        <div>
+          <h3>评审范围</h3>
+          <p class="prose" id="scope">$scope</p>
+        </div>
+        <div>
+          <h3>验证边界</h3>
+          <p class="prose">$limits</p>
+        </div>
+      </div>
+      <details>
+        <summary>评分依据与权重</summary>
+        <p class="prose">$rationale</p>
+        <p class="hint">橙色刻度表示初评，绿色条表示末轮。</p>
+        <p class="hint">
+          完整分值：初评 $start，末轮 $score，变化 $delta 分。
+          首屏仅缩短数字显示，不改变验收判断。
+        </p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <span>$title · 用户体验评审报告</span>
+    <a href="#top">返回顶部 ↑</a>
+  </footer>
+
+  <dialog id="viewer" aria-labelledby="viewer-title">
+    <div class="viewer-head">
+      <strong id="viewer-title">修改前后对照</strong>
+      <div class="viewer-actions">
+        <button type="button" id="viewer-size" aria-pressed="false">放大细看</button>
+        <button type="button" id="viewer-close" autofocus>关闭 ×</button>
+      </div>
+    </div>
+    <div class="viewer-stage" id="viewer-stage">
+      <div class="viewer-pair" id="viewer-pair">
+        <figure>
+          <figcaption class="before">修改前</figcaption>
+          <img id="viewer-before" alt="修改前截图">
+        </figure>
+        <figure>
+          <figcaption class="after">修改后</figcaption>
+          <img id="viewer-after" alt="修改后截图">
+        </figure>
+      </div>
+    </div>
+  </dialog>
+
+  <script>
+    (function () {
+      'use strict';
+
+      function byId(id) {
+        return document.getElementById(id);
+      }
+
+      function make(tag, text, className) {
+        var node = document.createElement(tag);
+        if (text !== undefined) node.textContent = text;
+        if (className) node.className = className;
+        return node;
+      }
+
+      function anchor(text, id) {
+        var a = make('a', text);
+        a.href = '#' + id;
+        return a;
+      }
+
+      function brief(value, limit) {
+        var chars = Array.from((value || '').trim());
+        return chars.length > limit
+          ? chars.slice(0, limit).join('') + '…'
+          : chars.join('');
+      }
+
+      // 仅改变首屏展示精度；完整分值仍可在评分依据中查看。
+      document.querySelectorAll('[data-score], [data-delta]').forEach(function (n) {
+        var raw = n.textContent.trim();
+        var value = Number(raw);
+        if (!raw || !Number.isFinite(value)) return;
+        n.title = '完整值：' + raw;
+        var prefix = n.hasAttribute('data-delta') && value > 0 ? '+' : '';
+        n.textContent = prefix + value.toLocaleString('zh-CN', {
+          maximumFractionDigits: 2,
+          useGrouping: false
+        });
+      });
+
+      // 本次家教报告旧编号的显示映射。只改变展示，不改封存记录。
+      // 新报告优先采用显式标题：“创建后找回结果｜新卷未出现在列表”。
+      var legacyTypes = {
+        Q1:  ['创建后找回结果', /卷/],
+        Q2:  ['编辑后更新内容与校验', /题|校验/],
+        Q3:  ['切换学生与保留草稿', /学生|建议/],
+        Q4:  ['区分预览、下载与打印版本', /预览|版本|打印|教师版/],
+        Q5:  ['配置服务与理解术语', /配置|术语|模型|服务/],
+        Q6:  ['输入公式与配图', /公式|图片|配图|编辑器/],
+        Q7:  ['AI 修改对象与面板遮挡', /助手|AI|遮挡/i],
+        Q8:  ['保存学生档案与识别默认值', /学生|档案|保存/],
+        Q9:  ['跨入口导航与对象归属', /入卷|入口|状态|草稿/],
+        Q10: ['失败后的重试与恢复', /失败|错误|恢复|重试/],
+        Q11: ['控件辨识与成绩口径', /成绩|对比度|热区|控件/],
+        Q12: ['生成数量与输入边界', /数量|题量|范围|输入/]
+      };
+
+      var reportContext = [
+        byId('project-title').textContent,
+        document.querySelector('.task').textContent,
+        byId('scope').textContent
+      ].join(' ');
+
+      // 不只看“Q1”，避免把其他产品的 Q1 标成试卷问题。
+      var isLegacyReport =
+        /家教|jiajiao-prep/i.test(reportContext) &&
+        /备课|试卷/.test(reportContext);
+
+      function classify(raw, qid) {
+        var cut = raw.indexOf('｜');
+        if (cut > 0 && raw.slice(cut + 1).trim()) {
+          return {
+            type: raw.slice(0, cut).trim(),
+            title: raw.slice(cut + 1).trim()
+          };
+        }
+        var match = legacyTypes[qid];
+        return {
+          type: isLegacyReport && match && match[1].test(raw)
+            ? match[0]
+            : '未标注',
+          title: raw
+        };
+      }
+
+      function typeTag(r) {
+        return make(
+          'span',
+          '问题类型：' + r.type,
+          'issue-type' + (r.type === '未标注' ? ' unknown' : '')
+        );
+      }
+
+      // 读取现有处方 HTML。原始编号和跳转锚点保持不变。
+      var records = [];
+      var recordsByAnchor = new Map();
+
+      document.querySelectorAll('#issue-list article.rx[id]').forEach(function (card) {
+        var heading = card.querySelector('h3');
+        var metaNode = card.querySelector('small');
+        if (!heading) return;
+
+        var meta = metaNode ? metaNode.textContent.trim() : '';
+        var idMatch = (meta + ' ' + card.id).match(/\bQ\d+\b/i);
+        var qid = idMatch ? idMatch[0].toUpperCase() : '';
+        var info = classify(heading.textContent.trim(), qid);
+        var fields = new Map();
+
+        card.querySelectorAll('dt').forEach(function (dt) {
+          var dd = dt.nextElementSibling;
+          if (dd && dd.tagName === 'DD') {
+            var key = dt.textContent.trim().replace(/[：:]/g, '');
+            fields.set(key, dd.textContent.trim());
+          }
+        });
+
+        var lastDot = meta.lastIndexOf('·');
+        var priority = meta.match(/\bP[0-3]\b/i);
+        var r = {
+          anchor: card.id,
+          qid: qid,
+          title: info.title,
+          type: info.type,
+          state: lastDot >= 0 ? meta.slice(lastDot + 1).trim() : '',
+          priority: priority ? Number(priority[0].slice(1)) : 9,
+          fields: fields,
+          firstPair: '',
+          order: records.length
+        };
+
+        heading.textContent = r.title;
+        heading.after(typeTag(r));
+        records.push(r);
+        recordsByAnchor.set(r.anchor, r);
+      });
+
+      function displayTitle(r) {
+        return (r.qid ? r.qid + ' · ' : '') + r.title;
+      }
+
+      function addField(dl, label, value) {
+        if (!value) return;
+        dl.append(make('dt', label), make('dd', brief(value, 96)));
+      }
+
+      // 一个问题可以有多个截图标记；同一组旁注只显示一次。
+      var evidence = byId('evidence');
+
+      evidence.querySelectorAll('article').forEach(function (article, index) {
+        var pair = article.querySelector('.pair');
+        if (!pair) return;
+
+        if (!article.id) article.id = 'compare-' + (index + 1);
+        var related = new Set();
+
+        article.querySelectorAll('ol a[href^="#"]').forEach(function (a) {
+          var r = recordsByAnchor.get(a.hash.slice(1));
+          if (!r) return;
+          related.add(r);
+          if (!r.firstPair) r.firstPair = article.id;
+        });
+
+        if (!related.size) return;
+        var row = make('div', undefined, 'compare-row');
+        var aside = make('aside', undefined, 'side-note');
+        aside.setAttribute('aria-label', '本组问题类型与验证结果');
+
+        pair.before(row);
+        row.append(pair, aside);
+
+        related.forEach(function (r) {
+          var section = make('section');
+          var dl = make('dl');
+
+          section.append(make('h4', displayTitle(r)), typeTag(r));
+          addField(dl, '原有问题', r.fields.get('原有问题'));
+          addField(dl, '改动方案', r.fields.get('改动方案'));
+          addField(dl, r.state || '验证结果', r.fields.get('验证结果'));
+
+          section.append(dl, anchor('完整处方与验收条件 →', r.anchor));
+          aside.appendChild(section);
+        });
+      });
+
+      // 关键改动常显。优先呈现待验证和未处理 P0，不将方案冒充结果。
+      function attention(r) {
+        return /待验/.test(r.state) || (r.priority === 0 && /未处理/.test(r.state));
+      }
+
+      var selected = records
+        .filter(function (r) { return !/排除/.test(r.state); })
+        .sort(function (a, b) {
+          return Number(attention(b)) - Number(attention(a)) ||
+            a.priority - b.priority || a.order - b.order;
+        })
+        .slice(0, 3);
+
+      selected.forEach(function (r) {
+        var li = make('li');
+        var title = make('div');
+        var result = make('div', undefined, 'change-result');
+
+        title.append(make('strong', displayTitle(r)), make('br'), typeTag(r));
+        result.append(
+          make('strong', r.state || '状态未注明'),
+          document.createTextNode(
+            brief(r.fields.get('验证结果') || '暂无验证记录。', 85)
+          )
+        );
+        li.append(
+          title,
+          result,
+          anchor(r.firstPair ? '看对照 →' : '看处方 →', r.firstPair || r.anchor)
+        );
+        byId('changes').appendChild(li);
+      });
+
+      if (selected.length) byId('changes-fallback').hidden = true;
+
+      // 单个离线弹窗。只从刚点击的 .pair 取两张图，不跨组取图。
+      var viewer = byId('viewer');
+      var grid = byId('viewer-pair');
+      var stage = byId('viewer-stage');
+      var sizeButton = byId('viewer-size');
+      var largeImages = [byId('viewer-before'), byId('viewer-after')];
+      var lastTrigger = null;
+
+      function setExpanded(on) {
+        grid.classList.toggle('expanded', on);
+        sizeButton.textContent = on ? '适应窗口' : '放大细看';
+        sizeButton.setAttribute('aria-pressed', String(on));
+        if (!on) stage.scrollLeft = 0;
+      }
+
+      evidence.addEventListener('click', function (event) {
+        var button = event.target.closest('button.zoom');
+        if (!button || viewer.open || typeof viewer.showModal !== 'function') return;
+
+        var pair = button.closest('.pair');
+        if (!pair) return;
+
+        var images = pair.querySelectorAll('figure .zoom img');
+        if (images.length !== 2) return;
+
+        var article = pair.closest('article');
+        var heading = article && article.querySelector('h3');
+        byId('viewer-title').textContent = heading
+          ? '修改前后对照 · ' + heading.textContent.trim()
+          : '修改前后对照';
+
+        images.forEach(function (img, i) {
+          largeImages[i].src = img.currentSrc || img.src;
+          largeImages[i].alt =
+            (i === 0 ? '修改前：' : '修改后：') + (img.alt || '任务截图');
+        });
+
+        var imageWidth = Math.max(
+          images[0].naturalWidth,
+          images[1].naturalWidth,
+          Math.ceil(window.innerWidth * 0.72)
+        );
+        grid.style.setProperty('--expanded-width', (imageWidth * 2 + 36) + 'px');
+
+        lastTrigger = button;
+        setExpanded(false);
+        viewer.showModal();
+        stage.scrollTop = 0;
+        stage.scrollLeft = 0;
+      });
+
+      sizeButton.addEventListener('click', function () {
+        setExpanded(!grid.classList.contains('expanded'));
+      });
+
+      byId('viewer-close').addEventListener('click', function () {
+        viewer.close();
+      });
+
+      // 原生 dialog 支持 Esc。按钮关闭和 Esc 关闭都恢复键盘焦点。
+      viewer.addEventListener('close', function () {
+        largeImages.forEach(function (img) { img.removeAttribute('src'); });
+        if (lastTrigger) lastTrigger.focus({ preventScroll: true });
+      });
+
+      // 打印时展示证据，打印完恢复读者原来的展开状态。
+      var printClosed = [];
+      window.addEventListener('beforeprint', function () {
+        printClosed = Array.from(document.querySelectorAll('main details:not([open])'));
+        printClosed.forEach(function (d) { d.open = true; });
+      });
+      window.addEventListener('afterprint', function () {
+        printClosed.forEach(function (d) { d.open = false; });
+        printClosed = [];
+      });
+    }());
+  </script>
+</body>
+</html>

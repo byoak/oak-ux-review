@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图片压缩 · 图压</title>
+<style>
+  :root{--ink:#18212f;--muted:#667085;--line:#e4e8ef;--bg:#f3f5f8;--card:#ffffff;--blue:#2b62d9;--blue-dark:#1f4fbb;--green:#1c805b}
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{background:var(--bg);color:var(--ink);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+  .site-header{height:64px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 52px}
+  .brand{display:flex;align-items:center;gap:11px;font-size:19px;font-weight:800;letter-spacing:.5px}
+  .logo{width:34px;height:34px;border-radius:10px;background:linear-gradient(145deg,#3b76ef,#1e4cc0);color:#fff;display:grid;place-items:center;font-size:18px;font-weight:800}
+  .ver{font-size:12px;font-weight:600;color:#98a2b3;border:1px solid var(--line);border-radius:6px;padding:1px 7px;margin-left:2px}
+  .site-nav{display:flex;gap:26px;font-size:14px;color:#475467}
+  .site-nav a{color:inherit;text-decoration:none}
+  main{width:1020px;margin:0 auto;padding:34px 0 40px}
+  .hero h1{font-size:34px;line-height:1.25;margin:0 0 8px;letter-spacing:.5px}
+  .hero .sub{margin:0;color:var(--muted);font-size:15px}
+  .panel{margin-top:24px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px;display:grid;grid-template-columns:1fr 390px;gap:36px;box-shadow:0 1px 2px rgba(16,24,40,.03)}
+  .kicker{font-size:13px;font-weight:700;color:#475467;letter-spacing:.4px;margin-bottom:10px}
+  .dropzone{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;min-height:236px;border:1.5px dashed #c3ccda;border-radius:14px;background:#fafbfd;cursor:pointer;text-align:center;padding:24px}
+  .dropzone:hover{border-color:#9db5e8;background:#f7f9ff}
+  .dz-icon{width:46px;height:46px;border-radius:12px;background:#eef3fd;display:grid;place-items:center;color:var(--blue);margin-bottom:4px}
+  .dz-title{font-size:15px;font-weight:600}
+  .dz-title span{color:var(--blue)}
+  .dz-hint{font-size:13px;color:var(--muted)}
+  .filerow{display:flex;align-items:center;gap:14px;border:1px solid var(--line);border-radius:14px;padding:16px;background:#fbfcfe}
+  .thumb{width:74px;height:56px;border-radius:9px;overflow:hidden;background:#e9eef6;flex:none;display:grid;place-items:center}
+  .thumb img{width:100%;height:100%;object-fit:cover}
+  .fname{font-size:15px;font-weight:700;word-break:break-all}
+  .fmeta{font-size:13px;color:var(--muted);margin-top:2px}
+  .replace{margin-left:auto;font-size:13px;color:var(--blue);cursor:pointer;white-space:nowrap}
+  .note{margin-top:14px;border:1px solid var(--line);background:#f8fafc;border-radius:12px;padding:12px 14px;font-size:13px;line-height:1.6;color:#526074}
+  .note b{color:#344054}
+  .side h2{font-size:17px;margin:0 0 16px}
+  .field{margin-bottom:16px}
+  .field label,.field .lbl label{display:block;font-size:13.5px;font-weight:700;color:#344054;margin-bottom:7px}
+  .lbl{display:flex;align-items:center;justify-content:space-between}
+  .lbl .val{font:700 13px/1 ui-monospace,Consolas,monospace;color:var(--blue);background:#eef3fd;border-radius:6px;padding:5px 8px}
+  input[type=range]{width:100%;accent-color:var(--blue)}
+  select{width:100%;height:40px;border:1px solid #d3dae5;border-radius:9px;background:#fff;padding:0 11px;font:14px inherit;color:var(--ink)}
+  .hint{font-size:12.5px;color:var(--muted);margin-top:5px}
+  .checks{display:flex;flex-direction:column;gap:9px;margin:2px 0 18px;font-size:13.5px;color:#344054}
+  .checks label{display:flex;align-items:center;gap:8px;cursor:pointer}
+  input[type=checkbox]{accent-color:var(--blue);width:16px;height:16px;margin:0}
+  .primary{border:0;border-radius:11px;background:var(--blue);color:#fff;font:700 15px inherit;height:46px;padding:0 20px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+  .primary:hover{background:var(--blue-dark)}
+  .primary:disabled{opacity:.55;cursor:default}
+  .side .primary{width:100%}
+  .result{margin-top:16px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 22px;box-shadow:0 1px 2px rgba(16,24,40,.03)}
+  .result-head{display:flex;align-items:center;gap:8px;font-size:14px;color:#344054}
+  .result-head .dot{width:9px;height:9px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px #e3f3ec}
+  .result-head strong{font-size:14.5px}
+  .result-head .meta{margin-left:auto;color:var(--muted);font:12.5px ui-monospace,Consolas,monospace}
+  .result-row{display:flex;align-items:center;gap:13px;margin-top:14px;padding-top:14px;border-top:1px solid var(--line)}
+  .file-ic{width:40px;height:40px;border-radius:9px;background:#eef3fd;color:var(--blue);display:grid;place-items:center;font:700 11px ui-monospace,Consolas,monospace;flex:none}
+  .secondary{height:38px;border-radius:9px;border:1px solid #cfd8e6;background:#fff;color:#25324a;font:700 13.5px inherit;padding:0 18px;cursor:pointer;margin-left:auto;white-space:nowrap}
+  [hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="brand"><span class="logo">压</span><span>图压</span><span class="ver">v0.4.0</span></div>
+  <nav class="site-nav"><a href="#">使用文档</a><a href="#">GitHub</a></nav>
+</header>
+<main>
+  <div class="hero">
+    <h1>图片压缩</h1>
+    <p class="sub" data-mark="sub">基于 MozJPEG / libwebp 的本地图像编码工具，全部处理在浏览器完成。</p>
+  </div>
+
+  <section class="panel" aria-label="压缩设置">
+    <div class="left">
+      <div class="kicker">源文件</div>
+      <label class="dropzone" id="drop" for="file">
+        <input id="file" type="file" accept="image/*" hidden>
+        <span class="dz-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4"/><path d="m7 9 5-5 5 5"/><path d="M20 16v3a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-3"/></svg></span>
+        <span class="dz-title">拖拽文件到此处，或 <span>点击选择</span></span>
+        <span class="dz-hint">支持 JPEG / PNG / WebP · 单文件 ≤ 20 MB</span>
+      </label>
+      <div class="filerow" id="filerow" data-mark="file" hidden>
+        <div class="thumb"><img id="thumb" alt=""></div>
+        <div><div class="fname" id="inname"></div><div class="fmeta" id="inmeta"></div></div>
+        <label class="replace" for="file">更换文件</label>
+      </div>
+      <div class="note" data-mark="note"><b>输出说明：</b>PNG 透明通道会转为 WebP 输出；CMYK 色彩空间将自动转换为 sRGB。</div>
+    </div>
+
+    <div class="side">
+      <h2 data-mark="params">编码参数</h2>
+      <div class="field">
+        <div class="lbl"><label for="q" data-mark="qlabel">质量系数 Q</label><span class="val" id="qval">78</span></div>
+        <input id="q" type="range" min="1" max="100" value="78" data-mark="quality">
+        <div class="hint">1–100，数值越低压缩越强</div>
+      </div>
+      <div class="field">
+        <label for="codec">输出编码</label>
+        <select id="codec"><option>自动（MozJPEG / libwebp）</option><option>JPEG</option><option>WebP</option></select>
+      </div>
+      <div class="field">
+        <label for="chroma">色度抽样</label>
+        <select id="chroma"><option>4:2:0（默认）</option><option>4:4:4</option></select>
+      </div>
+      <div class="checks">
+        <label><input type="checkbox" checked> 保留 EXIF 元数据</label>
+        <label><input type="checkbox"> 剥离 ICC 色彩配置</label>
+      </div>
+      <button class="primary" id="go" data-mark="go">开始编码</button>
+    </div>
+  </section>
+
+  <section class="result" id="result" data-mark="result" hidden>
+    <div class="result-head"><span class="dot"></span><strong>编码完成</strong><span>· 1 项输出</span><span class="meta" id="elapsed"></span></div>
+    <div class="result-row">
+      <div class="file-ic">JPG</div>
+      <div><div class="fname" id="outname"></div><div class="fmeta" id="outmeta"></div></div>
+      <button class="secondary" id="export">导出</button>
+    </div>
+  </section>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const fmt = n => n >= 1048576 ? (n / 1048576).toFixed(1) + ' MB' : Math.max(1, Math.round(n / 1024)) + ' KB';
+let picked = null, outBlob = null;
+// Read the APP1/Exif segment from a JPEG without decoding the whole file.
+async function readExif(file) {
+  const b = new Uint8Array(await file.arrayBuffer());
+  if (b[0] !== 0xFF || b[1] !== 0xD8) return null;
+  let i = 2;
+  while (i + 4 < b.length && b[i] === 0xFF) {
+    const m = b[i + 1], len = (b[i + 2] << 8) + b[i + 3];
+    if (m === 0xE1 && b[i + 4] === 0x45 && b[i + 5] === 0x78 && b[i + 6] === 0x69 && b[i + 7] === 0x66)
+      return b.slice(i, i + 2 + len);
+    if (m === 0xDA) break;
+    i += 2 + len;
+  }
+  return null;
+}
+async function addExif(blob, exif) {
+  if (!exif) return blob;
+  const b = new Uint8Array(await blob.arrayBuffer());
+  return new Blob([b.slice(0, 2), exif, b.slice(2)], { type: 'image/jpeg' });
+}
+$('q').addEventListener('input', () => $('qval').textContent = $('q').value);
+
+$('file').addEventListener('change', e => {
+  const f = e.target.files[0]; if (!f) return;
+  const img = new Image();
+  img.onload = () => {
+    picked = { file: f, img, exif: readExif(f) };
+    $('thumb').src = img.src;
+    $('inname').textContent = f.name;
+    $('inmeta').textContent = `${fmt(f.size)} · ${img.naturalWidth} × ${img.naturalHeight} px`;
+    $('drop').hidden = true; $('filerow').hidden = false;
+    $('result').hidden = true;
+    URL.revokeObjectURL(img.src);
+  };
+  img.src = URL.createObjectURL(f);
+});
+
+$('go').addEventListener('click', async () => {
+  if (!picked) { $('file').click(); return; }
+  const t0 = performance.now();
+  const { img, file } = picked;
+  const keepExif = document.querySelector('.checks input[type=checkbox]').checked;
+  const exif = await picked.exif;
+  const canvas = document.createElement('canvas'); canvas.width = img.naturalWidth; canvas.height = img.naturalHeight;
+  canvas.getContext('2d').drawImage(img, 0, 0);
+  canvas.toBlob(async raw => {
+    outBlob = keepExif ? await addExif(raw, exif) : raw;
+    const base = file.name.replace(/\.[^.]+$/, '');
+    $('elapsed').textContent = `耗时 ${Math.max(1, Math.round(performance.now() - t0))} ms`;
+    $('outname').textContent = `${base}.min.jpg`;
+    $('outmeta').textContent = `输出 ${fmt(outBlob.size)} · image/jpeg`;
+    $('result').hidden = false;
+  }, 'image/jpeg', Number($('q').value) / 100);
+});
+
+$('export').addEventListener('click', () => {
+  if (!outBlob) return;
+  const a = document.createElement('a'); a.href = URL.createObjectURL(outBlob); a.download = $('outname').textContent; a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+});
+</script>
+</body>
+</html>
