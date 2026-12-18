@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 1200 760" role="img" aria-labelledby="rubricTitle rubricDesc">
+  <title id="rubricTitle">Oak UX Review 的评审闭环与通过门槛</title>
+  <desc id="rubricDesc">四步：走查、诊断定级、授权改版、复测对比。默认权重视觉 30%、交互 25%、认知 30%、情感 15%。通过门槛为 90/100，且没有未解决的 P0。</desc>
+  <g id="board">
+    <rect x="2" y="2" width="1196" height="756" rx="28" fill="#FBF8F1" stroke="#E4D5C3" stroke-width="2"/>
+  </g>
+  <g id="heading">
+    <text x="64" y="72" fill="#234B3A" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', 'WenQuanYi Micro Hei', sans-serif" font-size="36" font-weight="700">四步闭环</text>
+    <path d="M66 90 H214" stroke="#D9483B" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g id="flow" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', 'WenQuanYi Micro Hei', sans-serif">
+    <g id="connectors" fill="none" stroke="#CDBFAE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M190 196 H412"/>
+      <path d="M400 188 L414 196 L400 204"/>
+      <path d="M490 196 H712"/>
+      <path d="M700 188 L714 196 L700 204"/>
+      <path d="M790 196 H1012"/>
+      <path d="M1000 188 L1014 196 L1000 204"/>
+    </g>
+    <g id="step-walk" text-anchor="middle">
+      <circle cx="150" cy="196" r="32" fill="#234B3A"/>
+      <text x="150" y="206" fill="#FFFFFF" font-size="26" font-weight="700">1</text>
+      <text x="150" y="272" fill="#234B3A" font-size="28" font-weight="700">走查</text>
+      <text x="150" y="308" fill="#5C5148" font-size="22">沿真实任务路径</text>
+      <text x="150" y="340" fill="#5C5148" font-size="22">记下可见事实</text>
+    </g>
+    <g id="step-grade" text-anchor="middle">
+      <circle cx="450" cy="196" r="32" fill="#234B3A"/>
+      <text x="450" y="206" fill="#FFFFFF" font-size="26" font-weight="700">2</text>
+      <text x="450" y="272" fill="#234B3A" font-size="28" font-weight="700">诊断定级</text>
+      <text x="450" y="308" fill="#5C5148" font-size="22">P0 阻断 · P1 绕路</text>
+      <text x="450" y="340" fill="#5C5148" font-size="22">P2 摩擦 · P3 打磨</text>
+    </g>
+    <g id="step-revise" text-anchor="middle">
+      <circle cx="750" cy="196" r="32" fill="#234B3A"/>
+      <text x="750" y="206" fill="#FFFFFF" font-size="26" font-weight="700">3</text>
+      <text x="750" y="272" fill="#234B3A" font-size="28" font-weight="700">授权改版</text>
+      <text x="750" y="308" fill="#5C5148" font-size="22">先封存同条件前图</text>
+      <text x="750" y="340" fill="#5C5148" font-size="22">再改界面</text>
+    </g>
+    <g id="step-retest" text-anchor="middle">
+      <circle cx="1050" cy="196" r="32" fill="#234B3A"/>
+      <text x="1050" y="206" fill="#FFFFFF" font-size="26" font-weight="700">4</text>
+      <text x="1050" y="272" fill="#234B3A" font-size="28" font-weight="700">复测对比</text>
+      <text x="1050" y="308" fill="#5C5148" font-size="22">同条件截前后图</text>
+      <text x="1050" y="340" fill="#5C5148" font-size="22">按编号对照结果</text>
+    </g>
+  </g>
+  <path id="divider" d="M64 384 H1136" stroke="#E4D5C3" stroke-width="1.5"/>
+  <g id="weights" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', 'WenQuanYi Micro Hei', sans-serif">
+    <text x="64" y="448" fill="#234B3A" font-size="26" font-weight="700">默认权重</text>
+    <g id="weight-visual">
+      <text x="64" y="512" fill="#234B3A" font-size="22" font-weight="700">视觉</text>
+      <rect x="148" y="494" width="480" height="18" rx="9" fill="#234B3A"/>
+      <text x="648" y="512" fill="#234B3A" font-size="22" font-weight="700">30%</text>
+    </g>
+    <g id="weight-interaction">
+      <text x="64" y="568" fill="#234B3A" font-size="22" font-weight="700">交互</text>
+      <rect x="148" y="550" width="400" height="18" rx="9" fill="#234B3A"/>
+      <text x="648" y="568" fill="#234B3A" font-size="22" font-weight="700">25%</text>
+    </g>
+    <g id="weight-cognitive">
+      <text x="64" y="624" fill="#234B3A" font-size="22" font-weight="700">认知</text>
+      <rect x="148" y="606" width="480" height="18" rx="9" fill="#234B3A"/>
+      <text x="648" y="624" fill="#234B3A" font-size="22" font-weight="700">30%</text>
+    </g>
+    <g id="weight-affect">
+      <text x="64" y="680" fill="#234B3A" font-size="22" font-weight="700">情感</text>
+      <rect x="148" y="662" width="240" height="18" rx="9" fill="#234B3A"/>
+      <text x="648" y="680" fill="#234B3A" font-size="22" font-weight="700">15%</text>
+    </g>
+  </g>
+  <g id="gate" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', 'WenQuanYi Micro Hei', sans-serif">
+    <rect x="784" y="424" width="352" height="280" rx="20" fill="#234B3A"/>
+    <text x="816" y="472" fill="#F4EDE2" font-size="22" font-weight="700">通过门槛</text>
+    <text x="816" y="560" fill="#FFFFFF" font-size="80" font-weight="700">90</text>
+    <text x="916" y="560" fill="#F4EDE2" font-size="28" font-weight="700">/ 100</text>
+    <rect x="816" y="584" width="168" height="40" rx="20" fill="#D9483B"/>
+    <text x="900" y="611" text-anchor="middle" fill="#FFFFFF" font-size="22" font-weight="700">零未解 P0</text>
+    <text x="816" y="666" fill="#E7F0EA" font-size="22">未验证或回归失败，不通过</text>
+  </g>
+</svg>
