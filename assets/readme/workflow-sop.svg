@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 1200 560" role="img" aria-labelledby="sopTitle sopDesc">
+  <title id="sopTitle">SOP</title>
+  <desc id="sopDesc">AI 模拟真实身份体验，找出卡住的地方，改完前后对照。</desc>
+  <rect x="2" y="2" width="1196" height="556" rx="28" fill="#FBF8F1" stroke="#E4D5C3" stroke-width="2"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', 'Noto Sans CJK SC', sans-serif">
+    <text x="56" y="72" fill="#234B3A" font-size="36" font-weight="700">SOP</text>
+    <path d="M58 90 H118" stroke="#D9483B" stroke-width="5" stroke-linecap="round"/>
+    <text x="56" y="122" fill="#5C5148" font-size="22">先站在真正用这个页面的人那边，从他要办成的事开始。</text>
+  </g>
+  <g fill="none" stroke="#CDBFAE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M384 292 H422"/><path d="M414 284 L422 292 L414 300"/>
+    <path d="M776 292 H814"/><path d="M806 284 L814 292 L806 300"/>
+  </g>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', 'Noto Sans CJK SC', sans-serif">
+    <rect x="48" y="150" width="320" height="284" rx="20" fill="#234B3A"/>
+    <circle cx="104" cy="202" r="28" fill="#D9483B"/>
+    <text x="104" y="210" text-anchor="middle" fill="#FFFFFF" font-size="22" font-weight="700">01</text>
+    <rect x="256" y="184" width="80" height="36" rx="18" fill="#FBF8F1"/>
+    <text x="296" y="209" text-anchor="middle" fill="#234B3A" font-size="18" font-weight="700">起点</text>
+    <text x="76" y="276" fill="#FBF8F1" font-size="26" font-weight="700">AI 模拟真实身份体验</text>
+    <text x="76" y="322" fill="#D8E3DB" font-size="20">用真实身份（小说作者/</text>
+    <text x="76" y="354" fill="#D8E3DB" font-size="20">客服/销售等身份）</text>
+    <text x="76" y="386" fill="#D8E3DB" font-size="20">把一件事从头做到尾。</text>
+
+    <rect x="440" y="150" width="320" height="284" rx="20" fill="#FFFFFF" stroke="#E4D5C3" stroke-width="1.5"/>
+    <circle cx="496" cy="202" r="28" fill="#D9483B"/>
+    <text x="496" y="210" text-anchor="middle" fill="#FFFFFF" font-size="22" font-weight="700">02</text>
+    <text x="468" y="276" fill="#234B3A" font-size="26" font-weight="700">找出卡住的地方</text>
+    <text x="468" y="322" fill="#5C5148" font-size="20">记下哪里犹豫、绕路，</text>
+    <text x="468" y="354" fill="#5C5148" font-size="20">或者看不懂。</text>
+    <text x="468" y="386" fill="#5C5148" font-size="20">按轻重排出先改什么。</text>
+
+    <rect x="832" y="150" width="320" height="284" rx="20" fill="#FFFFFF" stroke="#E4D5C3" stroke-width="1.5"/>
+    <circle cx="888" cy="202" r="28" fill="#D9483B"/>
+    <text x="888" y="210" text-anchor="middle" fill="#FFFFFF" font-size="22" font-weight="700">03</text>
+    <text x="860" y="276" fill="#234B3A" font-size="26" font-weight="700">改完前后对照</text>
+    <text x="860" y="322" fill="#5C5148" font-size="20">用同样的条件</text>
+    <text x="860" y="354" fill="#5C5148" font-size="20">再走一遍。</text>
+    <text x="860" y="386" fill="#5C5148" font-size="20">看是不是真的好了。</text>
+
+    <rect x="48" y="462" width="1104" height="62" rx="18" fill="#FFFFFF" stroke="#E4D5C3" stroke-width="1.5"/>
+    <circle cx="84" cy="493" r="7" fill="#D9483B"/>
+    <text x="106" y="501" fill="#234B3A" font-size="22"><tspan font-weight="700">只想知道问题</tspan>：做到第 2 步，给你一份问题说明</text>
+    <text x="640" y="501" fill="#234B3A" font-size="22"><tspan font-weight="700">同意修改</tspan>：做到第 3 步，给你一份前后对照</text>
+  </g>
+</svg>
